@@ -38,6 +38,7 @@
     "Windows.System.VirtualKeyModifiers",
     "Windows.UI.StartScreen",
     "Windows.UI.Text",
+    "Windows.UI.ViewManagement.UISettings",
     "Windows.Web.Http.HttpClient"
   ],
   "exclude": [

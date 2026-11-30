@@ -4,6 +4,147 @@ import Foundation
 @_spi(WinRTInternal) @_spi(WinRTImplements) import WindowsFoundation
 import CWinRT
 
+// MARK: - HandPreference
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.handpreference)
+public typealias HandPreference = __x_ABI_CWindows_CUI_CViewManagement_CHandPreference
+
+extension UWP.HandPreference {
+    public static var leftHanded : UWP.HandPreference {
+        __x_ABI_CWindows_CUI_CViewManagement_CHandPreference_LeftHanded
+    }
+    public static var rightHanded : UWP.HandPreference {
+        __x_ABI_CWindows_CUI_CViewManagement_CHandPreference_RightHanded
+    }
+}
+extension UWP.HandPreference: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - UIColorType
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uicolortype)
+public typealias UIColorType = __x_ABI_CWindows_CUI_CViewManagement_CUIColorType
+
+extension UWP.UIColorType {
+    public static var background : UWP.UIColorType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIColorType_Background
+    }
+    public static var foreground : UWP.UIColorType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIColorType_Foreground
+    }
+    public static var accentDark3 : UWP.UIColorType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIColorType_AccentDark3
+    }
+    public static var accentDark2 : UWP.UIColorType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIColorType_AccentDark2
+    }
+    public static var accentDark1 : UWP.UIColorType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIColorType_AccentDark1
+    }
+    public static var accent : UWP.UIColorType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIColorType_Accent
+    }
+    public static var accentLight1 : UWP.UIColorType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIColorType_AccentLight1
+    }
+    public static var accentLight2 : UWP.UIColorType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIColorType_AccentLight2
+    }
+    public static var accentLight3 : UWP.UIColorType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIColorType_AccentLight3
+    }
+    public static var complement : UWP.UIColorType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIColorType_Complement
+    }
+}
+extension UWP.UIColorType: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - UIElementType
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uielementtype)
+public typealias UIElementType = __x_ABI_CWindows_CUI_CViewManagement_CUIElementType
+
+extension UWP.UIElementType {
+    public static var activeCaption : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_ActiveCaption
+    }
+    public static var background : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_Background
+    }
+    public static var buttonFace : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_ButtonFace
+    }
+    public static var buttonText : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_ButtonText
+    }
+    public static var captionText : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_CaptionText
+    }
+    public static var grayText : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_GrayText
+    }
+    public static var highlight : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_Highlight
+    }
+    public static var highlightText : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_HighlightText
+    }
+    public static var hotlight : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_Hotlight
+    }
+    public static var inactiveCaption : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_InactiveCaption
+    }
+    public static var inactiveCaptionText : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_InactiveCaptionText
+    }
+    public static var window : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_Window
+    }
+    public static var windowText : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_WindowText
+    }
+    public static var accentColor : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_AccentColor
+    }
+    public static var textHigh : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_TextHigh
+    }
+    public static var textMedium : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_TextMedium
+    }
+    public static var textLow : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_TextLow
+    }
+    public static var textContrastWithHigh : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_TextContrastWithHigh
+    }
+    public static var nonTextHigh : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_NonTextHigh
+    }
+    public static var nonTextMediumHigh : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_NonTextMediumHigh
+    }
+    public static var nonTextMedium : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_NonTextMedium
+    }
+    public static var nonTextMediumLow : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_NonTextMediumLow
+    }
+    public static var nonTextLow : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_NonTextLow
+    }
+    public static var pageBackground : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_PageBackground
+    }
+    public static var popupBackground : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_PopupBackground
+    }
+    public static var overlayOutsidePopup : UWP.UIElementType {
+        __x_ABI_CWindows_CUI_CViewManagement_CUIElementType_OverlayOutsidePopup
+    }
+}
+extension UWP.UIElementType: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - ViewSizePreference
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.viewsizepreference)
@@ -129,6 +270,508 @@ extension __ABI_Windows_UI_ViewManagement {
             }
             return .init(from: value)
         }
+
+    }
+
+}
+// MARK: - UISettings
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings)
+public final class UISettings : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_UI_ViewManagement.IUISettings
+    private typealias CABI = __x_ABI_CWindows_CUI_CViewManagement_CIUISettings
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Windows.UI.ViewManagement.UISettings")
+    override public init() {
+        super.init(try! Self._defaultFactory.ActivateInstance())
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.uielementcolor)
+    public func uiElementColor(_ desiredElement: UIElementType) throws -> UWP.Color {
+        try _default.UIElementColor(desiredElement)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.animationsenabled)
+    public var animationsEnabled : Bool {
+        get { try! _default.get_AnimationsEnabled() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.caretblinkrate)
+    public var caretBlinkRate : UInt32 {
+        get { try! _default.get_CaretBlinkRate() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.caretbrowsingenabled)
+    public var caretBrowsingEnabled : Bool {
+        get { try! _default.get_CaretBrowsingEnabled() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.caretwidth)
+    public var caretWidth : UInt32 {
+        get { try! _default.get_CaretWidth() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.cursorsize)
+    public var cursorSize : WindowsFoundation.Size {
+        get { try! _default.get_CursorSize() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.doubleclicktime)
+    public var doubleClickTime : UInt32 {
+        get { try! _default.get_DoubleClickTime() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.handpreference)
+    public var handPreference : HandPreference {
+        get { try! _default.get_HandPreference() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.messageduration)
+    public var messageDuration : UInt32 {
+        get { try! _default.get_MessageDuration() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.mousehovertime)
+    public var mouseHoverTime : UInt32 {
+        get { try! _default.get_MouseHoverTime() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.scrollbararrowsize)
+    public var scrollBarArrowSize : WindowsFoundation.Size {
+        get { try! _default.get_ScrollBarArrowSize() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.scrollbarsize)
+    public var scrollBarSize : WindowsFoundation.Size {
+        get { try! _default.get_ScrollBarSize() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.scrollbarthumbboxsize)
+    public var scrollBarThumbBoxSize : WindowsFoundation.Size {
+        get { try! _default.get_ScrollBarThumbBoxSize() }
+    }
+
+    private lazy var _IUISettings2: __ABI_Windows_UI_ViewManagement.IUISettings2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.textscalefactor)
+    public var textScaleFactor : Double {
+        get { try! _IUISettings2.get_TextScaleFactor() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.textscalefactorchanged)
+    public lazy var textScaleFactorChanged : Event<TypedEventHandler<UISettings?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IUISettings2 else { return .init() }
+          return try! this.add_TextScaleFactorChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IUISettings2.remove_TextScaleFactorChanged($0)
+       }
+      )
+    }()
+
+    private lazy var _IUISettings3: __ABI_Windows_UI_ViewManagement.IUISettings3! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.getcolorvalue)
+    public func getColorValue(_ desiredColor: UIColorType) throws -> UWP.Color {
+        try _IUISettings3.GetColorValue(desiredColor)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.colorvalueschanged)
+    public lazy var colorValuesChanged : Event<TypedEventHandler<UISettings?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IUISettings3 else { return .init() }
+          return try! this.add_ColorValuesChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IUISettings3.remove_ColorValuesChanged($0)
+       }
+      )
+    }()
+
+    private lazy var _IUISettings4: __ABI_Windows_UI_ViewManagement.IUISettings4! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.advancedeffectsenabled)
+    public var advancedEffectsEnabled : Bool {
+        get { try! _IUISettings4.get_AdvancedEffectsEnabled() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.advancedeffectsenabledchanged)
+    public lazy var advancedEffectsEnabledChanged : Event<TypedEventHandler<UISettings?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IUISettings4 else { return .init() }
+          return try! this.add_AdvancedEffectsEnabledChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IUISettings4.remove_AdvancedEffectsEnabledChanged($0)
+       }
+      )
+    }()
+
+    private lazy var _IUISettings5: __ABI_Windows_UI_ViewManagement.IUISettings5! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.autohidescrollbars)
+    public var autoHideScrollBars : Bool {
+        get { try! _IUISettings5.get_AutoHideScrollBars() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettings.autohidescrollbarschanged)
+    public lazy var autoHideScrollBarsChanged : Event<TypedEventHandler<UISettings?, UISettingsAutoHideScrollBarsChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IUISettings5 else { return .init() }
+          return try! this.add_AutoHideScrollBarsChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IUISettings5.remove_AutoHideScrollBarsChanged($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+        _IUISettings2 = nil
+        _IUISettings3 = nil
+        _IUISettings4 = nil
+        _IUISettings5 = nil
+    }
+}
+
+// MARK: - UISettings Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_UI_ViewManagement {
+    public enum UISettingsBridge: AbiBridge {
+        public typealias SwiftProjection = UISettings
+        public typealias CABI = __x_ABI_CWindows_CUI_CViewManagement_CIUISettings
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CUI_CViewManagement_CIUISettings>?) -> UISettings? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class UISettingsMaker: MakeFromAbi {
+    public typealias SwiftType = UISettings
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return UISettings(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_UI_ViewManagement {
+    private static let IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettings: WindowsFoundation.IID = .init(
+        Data1: 0x85361600, Data2: 0x1C63, Data3: 0x4627, Data4: ( 0xBC,0xB1,0x3A,0x89,0xE0,0xBC,0x9C,0x55 ) // 85361600-1C63-4627-BCB1-3A89E0BC9C55
+    ) 
+
+    public class IUISettings: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettings }
+
+        public func get_HandPreference() throws -> UWP.HandPreference {
+            var value: __x_ABI_CWindows_CUI_CViewManagement_CHandPreference = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HandPreference(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_CursorSize() throws -> WindowsFoundation.Size {
+            var value: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CursorSize(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_ScrollBarSize() throws -> WindowsFoundation.Size {
+            var value: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ScrollBarSize(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_ScrollBarArrowSize() throws -> WindowsFoundation.Size {
+            var value: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ScrollBarArrowSize(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_ScrollBarThumbBoxSize() throws -> WindowsFoundation.Size {
+            var value: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ScrollBarThumbBoxSize(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_MessageDuration() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MessageDuration(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_AnimationsEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AnimationsEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_CaretBrowsingEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CaretBrowsingEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_CaretBlinkRate() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CaretBlinkRate(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_CaretWidth() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CaretWidth(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_DoubleClickTime() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DoubleClickTime(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_MouseHoverTime() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MouseHoverTime(pThis, &value))
+            }
+            return value
+        }
+
+        public func UIElementColor(_ desiredElement: UWP.UIElementType) throws -> UWP.Color {
+            var value: __x_ABI_CWindows_CUI_CColor = .init()
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.UIElementColor(pThis, desiredElement, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettings2: WindowsFoundation.IID = .init(
+        Data1: 0xBAD82401, Data2: 0x2721, Data3: 0x44F9, Data4: ( 0xBB,0x91,0x2B,0xB2,0x28,0xBE,0x44,0x2F ) // BAD82401-2721-44F9-BB91-2BB228BE442F
+    ) 
+
+    public class IUISettings2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettings2 }
+
+        public func get_TextScaleFactor() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_TextScaleFactor(pThis, &value))
+            }
+            return value
+        }
+
+        public func add_TextScaleFactorChanged(_ handler: TypedEventHandler<UWP.UISettings?, Any?>?) throws -> EventRegistrationToken {
+            var cookie: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CUI__CViewManagement__CUISettings_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_TextScaleFactorChanged(pThis, _handler, &cookie))
+            }
+            return cookie
+        }
+
+        public func remove_TextScaleFactorChanged(_ cookie: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_TextScaleFactorChanged(pThis, cookie))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettings3: WindowsFoundation.IID = .init(
+        Data1: 0x03021BE4, Data2: 0x5254, Data3: 0x4781, Data4: ( 0x81,0x94,0x51,0x68,0xF7,0xD0,0x6D,0x7B ) // 03021BE4-5254-4781-8194-5168F7D06D7B
+    ) 
+
+    public class IUISettings3: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettings3 }
+
+        public func GetColorValue(_ desiredColor: UWP.UIColorType) throws -> UWP.Color {
+            var value: __x_ABI_CWindows_CUI_CColor = .init()
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.GetColorValue(pThis, desiredColor, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func add_ColorValuesChanged(_ handler: TypedEventHandler<UWP.UISettings?, Any?>?) throws -> EventRegistrationToken {
+            var cookie: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CUI__CViewManagement__CUISettings_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_ColorValuesChanged(pThis, _handler, &cookie))
+            }
+            return cookie
+        }
+
+        public func remove_ColorValuesChanged(_ cookie: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_ColorValuesChanged(pThis, cookie))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettings4: WindowsFoundation.IID = .init(
+        Data1: 0x52BB3002, Data2: 0x919B, Data3: 0x4D6B, Data4: ( 0x9B,0x78,0x8D,0xD6,0x6F,0xF4,0xB9,0x3B ) // 52BB3002-919B-4D6B-9B78-8DD66FF4B93B
+    ) 
+
+    public class IUISettings4: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettings4 }
+
+        public func get_AdvancedEffectsEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AdvancedEffectsEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func add_AdvancedEffectsEnabledChanged(_ handler: TypedEventHandler<UWP.UISettings?, Any?>?) throws -> EventRegistrationToken {
+            var cookie: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CUI__CViewManagement__CUISettings_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_AdvancedEffectsEnabledChanged(pThis, _handler, &cookie))
+            }
+            return cookie
+        }
+
+        public func remove_AdvancedEffectsEnabledChanged(_ cookie: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_AdvancedEffectsEnabledChanged(pThis, cookie))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettings5: WindowsFoundation.IID = .init(
+        Data1: 0x5349D588, Data2: 0x0CB5, Data3: 0x5F05, Data4: ( 0xBD,0x34,0x70,0x6B,0x32,0x31,0xF0,0xBD ) // 5349D588-0CB5-5F05-BD34-706B3231F0BD
+    ) 
+
+    public class IUISettings5: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettings5 }
+
+        public func get_AutoHideScrollBars() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AutoHideScrollBars(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func add_AutoHideScrollBarsChanged(_ handler: TypedEventHandler<UWP.UISettings?, UWP.UISettingsAutoHideScrollBarsChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CUI__CViewManagement__CUISettings___x_ABI_CWindows__CUI__CViewManagement__CUISettingsAutoHideScrollBarsChangedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_AutoHideScrollBarsChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_AutoHideScrollBarsChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CUI_CViewManagement_CIUISettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_AutoHideScrollBarsChanged(pThis, token))
+            }
+        }
+
+    }
+
+}
+// MARK: - UISettingsAutoHideScrollBarsChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.ui.viewmanagement.uisettingsautohidescrollbarschangedeventargs)
+public final class UISettingsAutoHideScrollBarsChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_UI_ViewManagement.IUISettingsAutoHideScrollBarsChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CUI_CViewManagement_CIUISettingsAutoHideScrollBarsChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - UISettingsAutoHideScrollBarsChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_UI_ViewManagement {
+    public enum UISettingsAutoHideScrollBarsChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = UISettingsAutoHideScrollBarsChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CUI_CViewManagement_CIUISettingsAutoHideScrollBarsChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CUI_CViewManagement_CIUISettingsAutoHideScrollBarsChangedEventArgs>?) -> UISettingsAutoHideScrollBarsChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class UISettingsAutoHideScrollBarsChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = UISettingsAutoHideScrollBarsChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return UISettingsAutoHideScrollBarsChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_UI_ViewManagement {
+    private static let IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettingsAutoHideScrollBarsChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x87AFD4B2, Data2: 0x9146, Data3: 0x5F02, Data4: ( 0x8F,0x6B,0x06,0xD4,0x54,0x17,0x4C,0x0F ) // 87AFD4B2-9146-5F02-8F6B-06D454174C0F
+    ) 
+
+    public class IUISettingsAutoHideScrollBarsChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CUI_CViewManagement_CIUISettingsAutoHideScrollBarsChangedEventArgs }
 
     }
 
