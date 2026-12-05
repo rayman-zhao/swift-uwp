@@ -4,6 +4,759 @@ import Foundation
 @_spi(WinRTInternal) @_spi(WinRTImplements) import WindowsFoundation
 import CWinRT
 
+// MARK: - AppBroadcastCameraCaptureState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastcameracapturestate)
+public typealias AppBroadcastCameraCaptureState = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraCaptureState
+
+extension UWP.AppBroadcastCameraCaptureState {
+    public static var stopped : UWP.AppBroadcastCameraCaptureState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraCaptureState_Stopped
+    }
+    public static var started : UWP.AppBroadcastCameraCaptureState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraCaptureState_Started
+    }
+    public static var failed : UWP.AppBroadcastCameraCaptureState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraCaptureState_Failed
+    }
+}
+extension UWP.AppBroadcastCameraCaptureState: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastCameraOverlayLocation
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastcameraoverlaylocation)
+public typealias AppBroadcastCameraOverlayLocation = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlayLocation
+
+extension UWP.AppBroadcastCameraOverlayLocation {
+    public static var topLeft : UWP.AppBroadcastCameraOverlayLocation {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlayLocation_TopLeft
+    }
+    public static var topCenter : UWP.AppBroadcastCameraOverlayLocation {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlayLocation_TopCenter
+    }
+    public static var topRight : UWP.AppBroadcastCameraOverlayLocation {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlayLocation_TopRight
+    }
+    public static var middleLeft : UWP.AppBroadcastCameraOverlayLocation {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlayLocation_MiddleLeft
+    }
+    public static var middleCenter : UWP.AppBroadcastCameraOverlayLocation {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlayLocation_MiddleCenter
+    }
+    public static var middleRight : UWP.AppBroadcastCameraOverlayLocation {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlayLocation_MiddleRight
+    }
+    public static var bottomLeft : UWP.AppBroadcastCameraOverlayLocation {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlayLocation_BottomLeft
+    }
+    public static var bottomCenter : UWP.AppBroadcastCameraOverlayLocation {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlayLocation_BottomCenter
+    }
+    public static var bottomRight : UWP.AppBroadcastCameraOverlayLocation {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlayLocation_BottomRight
+    }
+}
+extension UWP.AppBroadcastCameraOverlayLocation: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastCameraOverlaySize
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastcameraoverlaysize)
+public typealias AppBroadcastCameraOverlaySize = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlaySize
+
+extension UWP.AppBroadcastCameraOverlaySize {
+    public static var small : UWP.AppBroadcastCameraOverlaySize {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlaySize_Small
+    }
+    public static var medium : UWP.AppBroadcastCameraOverlaySize {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlaySize_Medium
+    }
+    public static var large : UWP.AppBroadcastCameraOverlaySize {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlaySize_Large
+    }
+}
+extension UWP.AppBroadcastCameraOverlaySize: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastCaptureTargetType
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastcapturetargettype)
+public typealias AppBroadcastCaptureTargetType = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCaptureTargetType
+
+extension UWP.AppBroadcastCaptureTargetType {
+    public static var appView : UWP.AppBroadcastCaptureTargetType {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCaptureTargetType_AppView
+    }
+    public static var entireDisplay : UWP.AppBroadcastCaptureTargetType {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCaptureTargetType_EntireDisplay
+    }
+}
+extension UWP.AppBroadcastCaptureTargetType: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastExitBroadcastModeReason
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastexitbroadcastmodereason)
+public typealias AppBroadcastExitBroadcastModeReason = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastExitBroadcastModeReason
+
+extension UWP.AppBroadcastExitBroadcastModeReason {
+    public static var normalExit : UWP.AppBroadcastExitBroadcastModeReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastExitBroadcastModeReason_NormalExit
+    }
+    public static var userCanceled : UWP.AppBroadcastExitBroadcastModeReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastExitBroadcastModeReason_UserCanceled
+    }
+    public static var authorizationFail : UWP.AppBroadcastExitBroadcastModeReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastExitBroadcastModeReason_AuthorizationFail
+    }
+    public static var foregroundAppActivated : UWP.AppBroadcastExitBroadcastModeReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastExitBroadcastModeReason_ForegroundAppActivated
+    }
+}
+extension UWP.AppBroadcastExitBroadcastModeReason: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastMicrophoneCaptureState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastmicrophonecapturestate)
+public typealias AppBroadcastMicrophoneCaptureState = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastMicrophoneCaptureState
+
+extension UWP.AppBroadcastMicrophoneCaptureState {
+    public static var stopped : UWP.AppBroadcastMicrophoneCaptureState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastMicrophoneCaptureState_Stopped
+    }
+    public static var started : UWP.AppBroadcastMicrophoneCaptureState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastMicrophoneCaptureState_Started
+    }
+    public static var failed : UWP.AppBroadcastMicrophoneCaptureState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastMicrophoneCaptureState_Failed
+    }
+}
+extension UWP.AppBroadcastMicrophoneCaptureState: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastPlugInState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpluginstate)
+public typealias AppBroadcastPlugInState = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPlugInState
+
+extension UWP.AppBroadcastPlugInState {
+    public static var unknown : UWP.AppBroadcastPlugInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPlugInState_Unknown
+    }
+    public static var initialized : UWP.AppBroadcastPlugInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPlugInState_Initialized
+    }
+    public static var microsoftSignInRequired : UWP.AppBroadcastPlugInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPlugInState_MicrosoftSignInRequired
+    }
+    public static var oauthSignInRequired : UWP.AppBroadcastPlugInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPlugInState_OAuthSignInRequired
+    }
+    public static var providerSignInRequired : UWP.AppBroadcastPlugInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPlugInState_ProviderSignInRequired
+    }
+    public static var inBandwidthTest : UWP.AppBroadcastPlugInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPlugInState_InBandwidthTest
+    }
+    public static var readyToBroadcast : UWP.AppBroadcastPlugInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPlugInState_ReadyToBroadcast
+    }
+}
+extension UWP.AppBroadcastPlugInState: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastPreviewState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstate)
+public typealias AppBroadcastPreviewState = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPreviewState
+
+extension UWP.AppBroadcastPreviewState {
+    public static var started : UWP.AppBroadcastPreviewState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPreviewState_Started
+    }
+    public static var stopped : UWP.AppBroadcastPreviewState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPreviewState_Stopped
+    }
+    public static var failed : UWP.AppBroadcastPreviewState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPreviewState_Failed
+    }
+}
+extension UWP.AppBroadcastPreviewState: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastSignInResult
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastsigninresult)
+public typealias AppBroadcastSignInResult = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInResult
+
+extension UWP.AppBroadcastSignInResult {
+    public static var success : UWP.AppBroadcastSignInResult {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInResult_Success
+    }
+    public static var authenticationFailed : UWP.AppBroadcastSignInResult {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInResult_AuthenticationFailed
+    }
+    public static var unauthorized : UWP.AppBroadcastSignInResult {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInResult_Unauthorized
+    }
+    public static var serviceUnavailable : UWP.AppBroadcastSignInResult {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInResult_ServiceUnavailable
+    }
+    public static var unknown : UWP.AppBroadcastSignInResult {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInResult_Unknown
+    }
+}
+extension UWP.AppBroadcastSignInResult: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastSignInState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastsigninstate)
+public typealias AppBroadcastSignInState = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInState
+
+extension UWP.AppBroadcastSignInState {
+    public static var notSignedIn : UWP.AppBroadcastSignInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInState_NotSignedIn
+    }
+    public static var microsoftSignInInProgress : UWP.AppBroadcastSignInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInState_MicrosoftSignInInProgress
+    }
+    public static var microsoftSignInComplete : UWP.AppBroadcastSignInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInState_MicrosoftSignInComplete
+    }
+    public static var oauthSignInInProgress : UWP.AppBroadcastSignInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInState_OAuthSignInInProgress
+    }
+    public static var oauthSignInComplete : UWP.AppBroadcastSignInState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInState_OAuthSignInComplete
+    }
+}
+extension UWP.AppBroadcastSignInState: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastStreamState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamstate)
+public typealias AppBroadcastStreamState = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastStreamState
+
+extension UWP.AppBroadcastStreamState {
+    public static var initializing : UWP.AppBroadcastStreamState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastStreamState_Initializing
+    }
+    public static var streamReady : UWP.AppBroadcastStreamState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastStreamState_StreamReady
+    }
+    public static var started : UWP.AppBroadcastStreamState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastStreamState_Started
+    }
+    public static var paused : UWP.AppBroadcastStreamState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastStreamState_Paused
+    }
+    public static var terminated : UWP.AppBroadcastStreamState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastStreamState_Terminated
+    }
+}
+extension UWP.AppBroadcastStreamState: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastTerminationReason
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastterminationreason)
+public typealias AppBroadcastTerminationReason = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason
+
+extension UWP.AppBroadcastTerminationReason {
+    public static var normalTermination : UWP.AppBroadcastTerminationReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason_NormalTermination
+    }
+    public static var lostConnectionToService : UWP.AppBroadcastTerminationReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason_LostConnectionToService
+    }
+    public static var noNetworkConnectivity : UWP.AppBroadcastTerminationReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason_NoNetworkConnectivity
+    }
+    public static var serviceAbort : UWP.AppBroadcastTerminationReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason_ServiceAbort
+    }
+    public static var serviceError : UWP.AppBroadcastTerminationReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason_ServiceError
+    }
+    public static var serviceUnavailable : UWP.AppBroadcastTerminationReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason_ServiceUnavailable
+    }
+    public static var internalError : UWP.AppBroadcastTerminationReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason_InternalError
+    }
+    public static var unsupportedFormat : UWP.AppBroadcastTerminationReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason_UnsupportedFormat
+    }
+    public static var backgroundTaskTerminated : UWP.AppBroadcastTerminationReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason_BackgroundTaskTerminated
+    }
+    public static var backgroundTaskUnresponsive : UWP.AppBroadcastTerminationReason {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason_BackgroundTaskUnresponsive
+    }
+}
+extension UWP.AppBroadcastTerminationReason: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastVideoEncodingBitrateMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastvideoencodingbitratemode)
+public typealias AppBroadcastVideoEncodingBitrateMode = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastVideoEncodingBitrateMode
+
+extension UWP.AppBroadcastVideoEncodingBitrateMode {
+    public static var custom : UWP.AppBroadcastVideoEncodingBitrateMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastVideoEncodingBitrateMode_Custom
+    }
+    public static var auto : UWP.AppBroadcastVideoEncodingBitrateMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastVideoEncodingBitrateMode_Auto
+    }
+}
+extension UWP.AppBroadcastVideoEncodingBitrateMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppBroadcastVideoEncodingResolutionMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastvideoencodingresolutionmode)
+public typealias AppBroadcastVideoEncodingResolutionMode = __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastVideoEncodingResolutionMode
+
+extension UWP.AppBroadcastVideoEncodingResolutionMode {
+    public static var custom : UWP.AppBroadcastVideoEncodingResolutionMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastVideoEncodingResolutionMode_Custom
+    }
+    public static var auto : UWP.AppBroadcastVideoEncodingResolutionMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastVideoEncodingResolutionMode_Auto
+    }
+}
+extension UWP.AppBroadcastVideoEncodingResolutionMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppCaptureHistoricalBufferLengthUnit
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturehistoricalbufferlengthunit)
+public typealias AppCaptureHistoricalBufferLengthUnit = __x_ABI_CWindows_CMedia_CCapture_CAppCaptureHistoricalBufferLengthUnit
+
+extension UWP.AppCaptureHistoricalBufferLengthUnit {
+    public static var megabytes : UWP.AppCaptureHistoricalBufferLengthUnit {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureHistoricalBufferLengthUnit_Megabytes
+    }
+    public static var seconds : UWP.AppCaptureHistoricalBufferLengthUnit {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureHistoricalBufferLengthUnit_Seconds
+    }
+}
+extension UWP.AppCaptureHistoricalBufferLengthUnit: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppCaptureMetadataPriority
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatapriority)
+public typealias AppCaptureMetadataPriority = __x_ABI_CWindows_CMedia_CCapture_CAppCaptureMetadataPriority
+
+extension UWP.AppCaptureMetadataPriority {
+    public static var informational : UWP.AppCaptureMetadataPriority {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureMetadataPriority_Informational
+    }
+    public static var important : UWP.AppCaptureMetadataPriority {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureMetadataPriority_Important
+    }
+}
+extension UWP.AppCaptureMetadataPriority: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppCaptureMicrophoneCaptureState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemicrophonecapturestate)
+public typealias AppCaptureMicrophoneCaptureState = __x_ABI_CWindows_CMedia_CCapture_CAppCaptureMicrophoneCaptureState
+
+extension UWP.AppCaptureMicrophoneCaptureState {
+    public static var stopped : UWP.AppCaptureMicrophoneCaptureState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureMicrophoneCaptureState_Stopped
+    }
+    public static var started : UWP.AppCaptureMicrophoneCaptureState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureMicrophoneCaptureState_Started
+    }
+    public static var failed : UWP.AppCaptureMicrophoneCaptureState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureMicrophoneCaptureState_Failed
+    }
+}
+extension UWP.AppCaptureMicrophoneCaptureState: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppCaptureRecordingState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordingstate)
+public typealias AppCaptureRecordingState = __x_ABI_CWindows_CMedia_CCapture_CAppCaptureRecordingState
+
+extension UWP.AppCaptureRecordingState {
+    public static var inProgress : UWP.AppCaptureRecordingState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureRecordingState_InProgress
+    }
+    public static var completed : UWP.AppCaptureRecordingState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureRecordingState_Completed
+    }
+    public static var failed : UWP.AppCaptureRecordingState {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureRecordingState_Failed
+    }
+}
+extension UWP.AppCaptureRecordingState: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppCaptureVideoEncodingBitrateMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturevideoencodingbitratemode)
+public typealias AppCaptureVideoEncodingBitrateMode = __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingBitrateMode
+
+extension UWP.AppCaptureVideoEncodingBitrateMode {
+    public static var custom : UWP.AppCaptureVideoEncodingBitrateMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingBitrateMode_Custom
+    }
+    public static var high : UWP.AppCaptureVideoEncodingBitrateMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingBitrateMode_High
+    }
+    public static var standard : UWP.AppCaptureVideoEncodingBitrateMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingBitrateMode_Standard
+    }
+}
+extension UWP.AppCaptureVideoEncodingBitrateMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppCaptureVideoEncodingFrameRateMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturevideoencodingframeratemode)
+public typealias AppCaptureVideoEncodingFrameRateMode = __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingFrameRateMode
+
+extension UWP.AppCaptureVideoEncodingFrameRateMode {
+    public static var standard : UWP.AppCaptureVideoEncodingFrameRateMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingFrameRateMode_Standard
+    }
+    public static var high : UWP.AppCaptureVideoEncodingFrameRateMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingFrameRateMode_High
+    }
+}
+extension UWP.AppCaptureVideoEncodingFrameRateMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AppCaptureVideoEncodingResolutionMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturevideoencodingresolutionmode)
+public typealias AppCaptureVideoEncodingResolutionMode = __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingResolutionMode
+
+extension UWP.AppCaptureVideoEncodingResolutionMode {
+    public static var custom : UWP.AppCaptureVideoEncodingResolutionMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingResolutionMode_Custom
+    }
+    public static var high : UWP.AppCaptureVideoEncodingResolutionMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingResolutionMode_High
+    }
+    public static var standard : UWP.AppCaptureVideoEncodingResolutionMode {
+        __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingResolutionMode_Standard
+    }
+}
+extension UWP.AppCaptureVideoEncodingResolutionMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - CameraCaptureUIMaxPhotoResolution
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuimaxphotoresolution)
+public typealias CameraCaptureUIMaxPhotoResolution = __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxPhotoResolution
+
+extension UWP.CameraCaptureUIMaxPhotoResolution {
+    public static var highestAvailable : UWP.CameraCaptureUIMaxPhotoResolution {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxPhotoResolution_HighestAvailable
+    }
+    public static var verySmallQvga : UWP.CameraCaptureUIMaxPhotoResolution {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxPhotoResolution_VerySmallQvga
+    }
+    public static var smallVga : UWP.CameraCaptureUIMaxPhotoResolution {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxPhotoResolution_SmallVga
+    }
+    public static var mediumXga : UWP.CameraCaptureUIMaxPhotoResolution {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxPhotoResolution_MediumXga
+    }
+    public static var large3M : UWP.CameraCaptureUIMaxPhotoResolution {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxPhotoResolution_Large3M
+    }
+    public static var veryLarge5M : UWP.CameraCaptureUIMaxPhotoResolution {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxPhotoResolution_VeryLarge5M
+    }
+}
+extension UWP.CameraCaptureUIMaxPhotoResolution: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - CameraCaptureUIMaxVideoResolution
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuimaxvideoresolution)
+public typealias CameraCaptureUIMaxVideoResolution = __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxVideoResolution
+
+extension UWP.CameraCaptureUIMaxVideoResolution {
+    public static var highestAvailable : UWP.CameraCaptureUIMaxVideoResolution {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxVideoResolution_HighestAvailable
+    }
+    public static var lowDefinition : UWP.CameraCaptureUIMaxVideoResolution {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxVideoResolution_LowDefinition
+    }
+    public static var standardDefinition : UWP.CameraCaptureUIMaxVideoResolution {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxVideoResolution_StandardDefinition
+    }
+    public static var highDefinition : UWP.CameraCaptureUIMaxVideoResolution {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxVideoResolution_HighDefinition
+    }
+}
+extension UWP.CameraCaptureUIMaxVideoResolution: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - CameraCaptureUIMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuimode)
+public typealias CameraCaptureUIMode = __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMode
+
+extension UWP.CameraCaptureUIMode {
+    public static var photoOrVideo : UWP.CameraCaptureUIMode {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMode_PhotoOrVideo
+    }
+    public static var photo : UWP.CameraCaptureUIMode {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMode_Photo
+    }
+    public static var video : UWP.CameraCaptureUIMode {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMode_Video
+    }
+}
+extension UWP.CameraCaptureUIMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - CameraCaptureUIPhotoFormat
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuiphotoformat)
+public typealias CameraCaptureUIPhotoFormat = __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIPhotoFormat
+
+extension UWP.CameraCaptureUIPhotoFormat {
+    public static var jpeg : UWP.CameraCaptureUIPhotoFormat {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIPhotoFormat_Jpeg
+    }
+    public static var png : UWP.CameraCaptureUIPhotoFormat {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIPhotoFormat_Png
+    }
+    public static var jpegXR : UWP.CameraCaptureUIPhotoFormat {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIPhotoFormat_JpegXR
+    }
+}
+extension UWP.CameraCaptureUIPhotoFormat: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - CameraCaptureUIVideoFormat
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuivideoformat)
+public typealias CameraCaptureUIVideoFormat = __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIVideoFormat
+
+extension UWP.CameraCaptureUIVideoFormat {
+    public static var mp4 : UWP.CameraCaptureUIVideoFormat {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIVideoFormat_Mp4
+    }
+    public static var wmv : UWP.CameraCaptureUIVideoFormat {
+        __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIVideoFormat_Wmv
+    }
+}
+extension UWP.CameraCaptureUIVideoFormat: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - ForegroundActivationArgument
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.foregroundactivationargument)
+public typealias ForegroundActivationArgument = __x_ABI_CWindows_CMedia_CCapture_CForegroundActivationArgument
+
+extension UWP.ForegroundActivationArgument {
+    public static var signInRequired : UWP.ForegroundActivationArgument {
+        __x_ABI_CWindows_CMedia_CCapture_CForegroundActivationArgument_SignInRequired
+    }
+    public static var moreSettings : UWP.ForegroundActivationArgument {
+        __x_ABI_CWindows_CMedia_CCapture_CForegroundActivationArgument_MoreSettings
+    }
+}
+extension UWP.ForegroundActivationArgument: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - GameBarCommand
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarcommand)
+public typealias GameBarCommand = __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand
+
+extension UWP.GameBarCommand {
+    public static var openGameBar : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_OpenGameBar
+    }
+    public static var recordHistoricalBuffer : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_RecordHistoricalBuffer
+    }
+    public static var toggleStartStopRecord : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_ToggleStartStopRecord
+    }
+    public static var startRecord : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_StartRecord
+    }
+    public static var stopRecord : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_StopRecord
+    }
+    public static var takeScreenshot : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_TakeScreenshot
+    }
+    public static var startBroadcast : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_StartBroadcast
+    }
+    public static var stopBroadcast : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_StopBroadcast
+    }
+    public static var pauseBroadcast : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_PauseBroadcast
+    }
+    public static var resumeBroadcast : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_ResumeBroadcast
+    }
+    public static var toggleStartStopBroadcast : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_ToggleStartStopBroadcast
+    }
+    public static var toggleMicrophoneCapture : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_ToggleMicrophoneCapture
+    }
+    public static var toggleCameraCapture : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_ToggleCameraCapture
+    }
+    public static var toggleRecordingIndicator : UWP.GameBarCommand {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand_ToggleRecordingIndicator
+    }
+}
+extension UWP.GameBarCommand: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - GameBarCommandOrigin
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarcommandorigin)
+public typealias GameBarCommandOrigin = __x_ABI_CWindows_CMedia_CCapture_CGameBarCommandOrigin
+
+extension UWP.GameBarCommandOrigin {
+    public static var shortcutKey : UWP.GameBarCommandOrigin {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommandOrigin_ShortcutKey
+    }
+    public static var cortana : UWP.GameBarCommandOrigin {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommandOrigin_Cortana
+    }
+    public static var appCommand : UWP.GameBarCommandOrigin {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarCommandOrigin_AppCommand
+    }
+}
+extension UWP.GameBarCommandOrigin: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - GameBarServicesDisplayMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicesdisplaymode)
+public typealias GameBarServicesDisplayMode = __x_ABI_CWindows_CMedia_CCapture_CGameBarServicesDisplayMode
+
+extension UWP.GameBarServicesDisplayMode {
+    public static var windowed : UWP.GameBarServicesDisplayMode {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarServicesDisplayMode_Windowed
+    }
+    public static var fullScreenExclusive : UWP.GameBarServicesDisplayMode {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarServicesDisplayMode_FullScreenExclusive
+    }
+}
+extension UWP.GameBarServicesDisplayMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - GameBarTargetCapturePolicy
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebartargetcapturepolicy)
+public typealias GameBarTargetCapturePolicy = __x_ABI_CWindows_CMedia_CCapture_CGameBarTargetCapturePolicy
+
+extension UWP.GameBarTargetCapturePolicy {
+    public static var enabledBySystem : UWP.GameBarTargetCapturePolicy {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarTargetCapturePolicy_EnabledBySystem
+    }
+    public static var enabledByUser : UWP.GameBarTargetCapturePolicy {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarTargetCapturePolicy_EnabledByUser
+    }
+    public static var notEnabled : UWP.GameBarTargetCapturePolicy {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarTargetCapturePolicy_NotEnabled
+    }
+    public static var prohibitedBySystem : UWP.GameBarTargetCapturePolicy {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarTargetCapturePolicy_ProhibitedBySystem
+    }
+    public static var prohibitedByPublisher : UWP.GameBarTargetCapturePolicy {
+        __x_ABI_CWindows_CMedia_CCapture_CGameBarTargetCapturePolicy_ProhibitedByPublisher
+    }
+}
+extension UWP.GameBarTargetCapturePolicy: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - KnownVideoProfile
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.knownvideoprofile)
+public typealias KnownVideoProfile = __x_ABI_CWindows_CMedia_CCapture_CKnownVideoProfile
+
+extension UWP.KnownVideoProfile {
+    public static var videoRecording : UWP.KnownVideoProfile {
+        __x_ABI_CWindows_CMedia_CCapture_CKnownVideoProfile_VideoRecording
+    }
+    public static var highQualityPhoto : UWP.KnownVideoProfile {
+        __x_ABI_CWindows_CMedia_CCapture_CKnownVideoProfile_HighQualityPhoto
+    }
+    public static var balancedVideoAndPhoto : UWP.KnownVideoProfile {
+        __x_ABI_CWindows_CMedia_CCapture_CKnownVideoProfile_BalancedVideoAndPhoto
+    }
+    public static var videoConferencing : UWP.KnownVideoProfile {
+        __x_ABI_CWindows_CMedia_CCapture_CKnownVideoProfile_VideoConferencing
+    }
+    public static var photoSequence : UWP.KnownVideoProfile {
+        __x_ABI_CWindows_CMedia_CCapture_CKnownVideoProfile_PhotoSequence
+    }
+    public static var highFrameRate : UWP.KnownVideoProfile {
+        __x_ABI_CWindows_CMedia_CCapture_CKnownVideoProfile_HighFrameRate
+    }
+    public static var variablePhotoSequence : UWP.KnownVideoProfile {
+        __x_ABI_CWindows_CMedia_CCapture_CKnownVideoProfile_VariablePhotoSequence
+    }
+    public static var hdrWithWcgVideo : UWP.KnownVideoProfile {
+        __x_ABI_CWindows_CMedia_CCapture_CKnownVideoProfile_HdrWithWcgVideo
+    }
+    public static var hdrWithWcgPhoto : UWP.KnownVideoProfile {
+        __x_ABI_CWindows_CMedia_CCapture_CKnownVideoProfile_HdrWithWcgPhoto
+    }
+    public static var videoHdr8 : UWP.KnownVideoProfile {
+        __x_ABI_CWindows_CMedia_CCapture_CKnownVideoProfile_VideoHdr8
+    }
+}
+extension UWP.KnownVideoProfile: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - MediaCaptureDeviceExclusiveControlStatus
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturedeviceexclusivecontrolstatus)
+public typealias MediaCaptureDeviceExclusiveControlStatus = __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureDeviceExclusiveControlStatus
+
+extension UWP.MediaCaptureDeviceExclusiveControlStatus {
+    public static var exclusiveControlAvailable : UWP.MediaCaptureDeviceExclusiveControlStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureDeviceExclusiveControlStatus_ExclusiveControlAvailable
+    }
+    public static var sharedReadOnlyAvailable : UWP.MediaCaptureDeviceExclusiveControlStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureDeviceExclusiveControlStatus_SharedReadOnlyAvailable
+    }
+}
+extension UWP.MediaCaptureDeviceExclusiveControlStatus: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - MediaCaptureMemoryPreference
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturememorypreference)
+public typealias MediaCaptureMemoryPreference = __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureMemoryPreference
+
+extension UWP.MediaCaptureMemoryPreference {
+    public static var auto : UWP.MediaCaptureMemoryPreference {
+        __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureMemoryPreference_Auto
+    }
+    public static var cpu : UWP.MediaCaptureMemoryPreference {
+        __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureMemoryPreference_Cpu
+    }
+}
+extension UWP.MediaCaptureMemoryPreference: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - MediaCaptureSharingMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesharingmode)
+public typealias MediaCaptureSharingMode = __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureSharingMode
+
+extension UWP.MediaCaptureSharingMode {
+    public static var exclusiveControl : UWP.MediaCaptureSharingMode {
+        __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureSharingMode_ExclusiveControl
+    }
+    public static var sharedReadOnly : UWP.MediaCaptureSharingMode {
+        __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureSharingMode_SharedReadOnly
+    }
+}
+extension UWP.MediaCaptureSharingMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - MediaCaptureThermalStatus
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturethermalstatus)
+public typealias MediaCaptureThermalStatus = __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureThermalStatus
+
+extension UWP.MediaCaptureThermalStatus {
+    public static var normal : UWP.MediaCaptureThermalStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureThermalStatus_Normal
+    }
+    public static var overheated : UWP.MediaCaptureThermalStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureThermalStatus_Overheated
+    }
+}
+extension UWP.MediaCaptureThermalStatus: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - MediaCategory
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacategory)
@@ -49,6 +802,24 @@ extension UWP.MediaStreamType {
 }
 extension UWP.MediaStreamType: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - PhotoCaptureSource
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.photocapturesource)
+public typealias PhotoCaptureSource = __x_ABI_CWindows_CMedia_CCapture_CPhotoCaptureSource
+
+extension UWP.PhotoCaptureSource {
+    public static var auto : UWP.PhotoCaptureSource {
+        __x_ABI_CWindows_CMedia_CCapture_CPhotoCaptureSource_Auto
+    }
+    public static var videoPreview : UWP.PhotoCaptureSource {
+        __x_ABI_CWindows_CMedia_CCapture_CPhotoCaptureSource_VideoPreview
+    }
+    public static var photo : UWP.PhotoCaptureSource {
+        __x_ABI_CWindows_CMedia_CCapture_CPhotoCaptureSource_Photo
+    }
+}
+extension UWP.PhotoCaptureSource: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - PowerlineFrequency
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.powerlinefrequency)
@@ -70,6 +841,11622 @@ extension UWP.PowerlineFrequency {
 }
 extension UWP.PowerlineFrequency: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - StreamingCaptureMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.streamingcapturemode)
+public typealias StreamingCaptureMode = __x_ABI_CWindows_CMedia_CCapture_CStreamingCaptureMode
+
+extension UWP.StreamingCaptureMode {
+    public static var audioAndVideo : UWP.StreamingCaptureMode {
+        __x_ABI_CWindows_CMedia_CCapture_CStreamingCaptureMode_AudioAndVideo
+    }
+    public static var audio : UWP.StreamingCaptureMode {
+        __x_ABI_CWindows_CMedia_CCapture_CStreamingCaptureMode_Audio
+    }
+    public static var video : UWP.StreamingCaptureMode {
+        __x_ABI_CWindows_CMedia_CCapture_CStreamingCaptureMode_Video
+    }
+}
+extension UWP.StreamingCaptureMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - VideoDeviceCharacteristic
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.videodevicecharacteristic)
+public typealias VideoDeviceCharacteristic = __x_ABI_CWindows_CMedia_CCapture_CVideoDeviceCharacteristic
+
+extension UWP.VideoDeviceCharacteristic {
+    public static var allStreamsIndependent : UWP.VideoDeviceCharacteristic {
+        __x_ABI_CWindows_CMedia_CCapture_CVideoDeviceCharacteristic_AllStreamsIndependent
+    }
+    public static var previewRecordStreamsIdentical : UWP.VideoDeviceCharacteristic {
+        __x_ABI_CWindows_CMedia_CCapture_CVideoDeviceCharacteristic_PreviewRecordStreamsIdentical
+    }
+    public static var previewPhotoStreamsIdentical : UWP.VideoDeviceCharacteristic {
+        __x_ABI_CWindows_CMedia_CCapture_CVideoDeviceCharacteristic_PreviewPhotoStreamsIdentical
+    }
+    public static var recordPhotoStreamsIdentical : UWP.VideoDeviceCharacteristic {
+        __x_ABI_CWindows_CMedia_CCapture_CVideoDeviceCharacteristic_RecordPhotoStreamsIdentical
+    }
+    public static var allStreamsIdentical : UWP.VideoDeviceCharacteristic {
+        __x_ABI_CWindows_CMedia_CCapture_CVideoDeviceCharacteristic_AllStreamsIdentical
+    }
+}
+extension UWP.VideoDeviceCharacteristic: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - VideoRotation
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.videorotation)
+public typealias VideoRotation = __x_ABI_CWindows_CMedia_CCapture_CVideoRotation
+
+extension UWP.VideoRotation {
+    public static var none : UWP.VideoRotation {
+        __x_ABI_CWindows_CMedia_CCapture_CVideoRotation_None
+    }
+    public static var clockwise90Degrees : UWP.VideoRotation {
+        __x_ABI_CWindows_CMedia_CCapture_CVideoRotation_Clockwise90Degrees
+    }
+    public static var clockwise180Degrees : UWP.VideoRotation {
+        __x_ABI_CWindows_CMedia_CCapture_CVideoRotation_Clockwise180Degrees
+    }
+    public static var clockwise270Degrees : UWP.VideoRotation {
+        __x_ABI_CWindows_CMedia_CCapture_CVideoRotation_Clockwise270Degrees
+    }
+}
+extension UWP.VideoRotation: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - WhiteBalanceGain
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.whitebalancegain)
+public struct WhiteBalanceGain: Hashable, Codable, Sendable {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.whitebalancegain.r)
+    public var r: Double = 0.0
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.whitebalancegain.g)
+    public var g: Double = 0.0
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.whitebalancegain.b)
+    public var b: Double = 0.0
+    public init() {}
+    public init(r: Double, g: Double, b: Double) {
+        self.r = r
+        self.g = g
+        self.b = b
+    }
+}
+
+// MARK: - WhiteBalanceGain Internals
+
+@_spi(WinRTInternal)
+extension WhiteBalanceGain: WinRTBridgeable {
+    public typealias ABI = __x_ABI_CWindows_CMedia_CCapture_CWhiteBalanceGain
+    public static func from(abi: ABI) -> Self {
+        .init(r: abi.R, g: abi.G, b: abi.B)
+    }
+    public func toABI() -> ABI {
+        .from(swift: self)
+    }
+}
+
+extension __x_ABI_CWindows_CMedia_CCapture_CWhiteBalanceGain {
+    public static func from(swift: UWP.WhiteBalanceGain) -> __x_ABI_CWindows_CMedia_CCapture_CWhiteBalanceGain {
+        .init(R: swift.r, G: swift.g, B: swift.b)
+    }
+}
+// MARK: - MediaCaptureFailedEventHandler
+
+public typealias MediaCaptureFailedEventHandler = @Sendable (MediaCapture?, MediaCaptureFailedEventArgs?) throws -> ()
+
+// MARK: - MediaCaptureFailedEventHandler Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public class MediaCaptureFailedEventHandlerBridge : WinRTDelegateBridge {
+        public typealias Handler = MediaCaptureFailedEventHandler
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventHandler
+        public typealias SwiftABI = __ABI_Windows_Media_Capture.MediaCaptureFailedEventHandler
+
+        public static func from(abi: consuming ComPtr<CABI>?) -> Handler? {
+            guard let abi = abi else { return nil }
+            let _default = SwiftABI(abi)
+            let handler: Handler = { (sender, errorEventArgs) in
+                try _default.Invoke(sender, errorEventArgs)
+            }
+            return handler
+        }
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventHandler: WindowsFoundation.IID = .init(
+        Data1: 0x2014EFFB, Data2: 0x5CD8, Data3: 0x4F08, Data4: ( 0xA3,0x14,0x0D,0x36,0x0D,0xA5,0x9F,0x14 ) // 2014EFFB-5CD8-4F08-A314-0D360DA59F14
+    ) 
+
+    public class MediaCaptureFailedEventHandler: WindowsFoundation.IUnknown, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventHandler }
+
+        open func Invoke(_ sender: UWP.MediaCapture?, _ errorEventArgs: UWP.MediaCaptureFailedEventArgs?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventHandler.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Invoke(pThis, RawPointer(sender), RawPointer(errorEventArgs)))
+            }
+        }
+
+    }
+
+
+    typealias MediaCaptureFailedEventHandlerWrapper = InterfaceWrapperBase<__IMPL_Windows_Media_Capture.MediaCaptureFailedEventHandlerBridge>
+    internal static nonisolated(unsafe) var MediaCaptureFailedEventHandlerVTable: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventHandlerVtbl = .init(
+        QueryInterface: { MediaCaptureFailedEventHandlerWrapper.queryInterface($0, $1, $2) },
+        AddRef: { MediaCaptureFailedEventHandlerWrapper.addRef($0) },
+        Release: { MediaCaptureFailedEventHandlerWrapper.release($0) },
+        Invoke: {
+            do {
+                guard let __unwrapped__instance = MediaCaptureFailedEventHandlerWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let sender: UWP.MediaCapture? = __IMPL_Windows_Media_Capture.MediaCaptureBridge.from(abi: ComPtr($1))
+                let errorEventArgs: UWP.MediaCaptureFailedEventArgs? = __IMPL_Windows_Media_Capture.MediaCaptureFailedEventArgsBridge.from(abi: ComPtr($2))
+                try __unwrapped__instance(sender, errorEventArgs)
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+}
+public extension WinRTDelegateBridge where CABI == __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventHandler {
+    static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Windows_Media_Capture.MediaCaptureFailedEventHandlerVTable) { $0 }
+        return .init(lpVtbl:vtblPtr)
+    }
+}
+
+// MARK: - RecordLimitationExceededEventHandler
+
+public typealias RecordLimitationExceededEventHandler = @Sendable (MediaCapture?) throws -> ()
+
+// MARK: - RecordLimitationExceededEventHandler Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public class RecordLimitationExceededEventHandlerBridge : WinRTDelegateBridge {
+        public typealias Handler = RecordLimitationExceededEventHandler
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIRecordLimitationExceededEventHandler
+        public typealias SwiftABI = __ABI_Windows_Media_Capture.RecordLimitationExceededEventHandler
+
+        public static func from(abi: consuming ComPtr<CABI>?) -> Handler? {
+            guard let abi = abi else { return nil }
+            let _default = SwiftABI(abi)
+            let handler: Handler = { (sender) in
+                try _default.Invoke(sender)
+            }
+            return handler
+        }
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIRecordLimitationExceededEventHandler: WindowsFoundation.IID = .init(
+        Data1: 0x3FAE8F2E, Data2: 0x4FE1, Data3: 0x4FFD, Data4: ( 0xAA,0xBA,0xE1,0xF1,0x33,0x7D,0x4E,0x53 ) // 3FAE8F2E-4FE1-4FFD-AABA-E1F1337D4E53
+    ) 
+
+    public class RecordLimitationExceededEventHandler: WindowsFoundation.IUnknown, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIRecordLimitationExceededEventHandler }
+
+        open func Invoke(_ sender: UWP.MediaCapture?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIRecordLimitationExceededEventHandler.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Invoke(pThis, RawPointer(sender)))
+            }
+        }
+
+    }
+
+
+    typealias RecordLimitationExceededEventHandlerWrapper = InterfaceWrapperBase<__IMPL_Windows_Media_Capture.RecordLimitationExceededEventHandlerBridge>
+    internal static nonisolated(unsafe) var RecordLimitationExceededEventHandlerVTable: __x_ABI_CWindows_CMedia_CCapture_CIRecordLimitationExceededEventHandlerVtbl = .init(
+        QueryInterface: { RecordLimitationExceededEventHandlerWrapper.queryInterface($0, $1, $2) },
+        AddRef: { RecordLimitationExceededEventHandlerWrapper.addRef($0) },
+        Release: { RecordLimitationExceededEventHandlerWrapper.release($0) },
+        Invoke: {
+            do {
+                guard let __unwrapped__instance = RecordLimitationExceededEventHandlerWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let sender: UWP.MediaCapture? = __IMPL_Windows_Media_Capture.MediaCaptureBridge.from(abi: ComPtr($1))
+                try __unwrapped__instance(sender)
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+}
+public extension WinRTDelegateBridge where CABI == __x_ABI_CWindows_CMedia_CCapture_CIRecordLimitationExceededEventHandler {
+    static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Windows_Media_Capture.RecordLimitationExceededEventHandlerVTable) { $0 }
+        return .init(lpVtbl:vtblPtr)
+    }
+}
+
+// MARK: - AdvancedCapturedPhoto
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.advancedcapturedphoto)
+public final class AdvancedCapturedPhoto : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAdvancedCapturedPhoto
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAdvancedCapturedPhoto
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.advancedcapturedphoto.context)
+    public var context : Any! {
+        get { try! _default.get_Context() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.advancedcapturedphoto.frame)
+    public var frame : CapturedFrame! {
+        get { try! _default.get_Frame() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.advancedcapturedphoto.mode)
+    public var mode : UWP.AdvancedPhotoMode {
+        get { try! _default.get_Mode() }
+    }
+
+    private lazy var _IAdvancedCapturedPhoto2: __ABI_Windows_Media_Capture.IAdvancedCapturedPhoto2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.advancedcapturedphoto.frameboundsrelativetoreferencephoto)
+    public var frameBoundsRelativeToReferencePhoto : WindowsFoundation.Rect? {
+        get { try! _IAdvancedCapturedPhoto2.get_FrameBoundsRelativeToReferencePhoto() }
+    }
+
+    deinit {
+        _default = nil
+        _IAdvancedCapturedPhoto2 = nil
+    }
+}
+
+// MARK: - AdvancedCapturedPhoto Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AdvancedCapturedPhotoBridge: AbiBridge {
+        public typealias SwiftProjection = AdvancedCapturedPhoto
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAdvancedCapturedPhoto
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAdvancedCapturedPhoto>?) -> AdvancedCapturedPhoto? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AdvancedCapturedPhotoMaker: MakeFromAbi {
+    public typealias SwiftType = AdvancedCapturedPhoto
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AdvancedCapturedPhoto(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAdvancedCapturedPhoto: WindowsFoundation.IID = .init(
+        Data1: 0xF072728B, Data2: 0xB292, Data3: 0x4491, Data4: ( 0x9D,0x41,0x99,0x80,0x7A,0x55,0x0B,0xBF ) // F072728B-B292-4491-9D41-99807A550BBF
+    ) 
+
+    public class IAdvancedCapturedPhoto: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAdvancedCapturedPhoto }
+
+        public func get_Frame() throws -> UWP.CapturedFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAdvancedCapturedPhoto.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Frame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.CapturedFrameBridge.from(abi: value)
+        }
+
+        public func get_Mode() throws -> UWP.AdvancedPhotoMode {
+            var value: __x_ABI_CWindows_CMedia_CDevices_CAdvancedPhotoMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAdvancedCapturedPhoto.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Mode(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_Context() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAdvancedCapturedPhoto.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Context(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAdvancedCapturedPhoto2: WindowsFoundation.IID = .init(
+        Data1: 0x18CF6CD8, Data2: 0xCFFE, Data3: 0x42D8, Data4: ( 0x81,0x04,0x01,0x7B,0xB3,0x18,0xF4,0xA1 ) // 18CF6CD8-CFFE-42D8-8104-017BB318F4A1
+    ) 
+
+    public class IAdvancedCapturedPhoto2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAdvancedCapturedPhoto2 }
+
+        public func get_FrameBoundsRelativeToReferencePhoto() throws -> WindowsFoundation.Rect? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAdvancedCapturedPhoto2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FrameBoundsRelativeToReferencePhoto(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1___x_ABI_CWindows__CFoundation__CRectWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AdvancedPhotoCapture
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.advancedphotocapture)
+public final class AdvancedPhotoCapture : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAdvancedPhotoCapture
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.advancedphotocapture.captureasync)
+    public func captureAsync() throws -> WindowsFoundation.AnyIAsyncOperation<AdvancedCapturedPhoto?>! {
+        try _default.CaptureAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.advancedphotocapture.captureasync)
+    public func captureAsync(_ context: Any!) throws -> WindowsFoundation.AnyIAsyncOperation<AdvancedCapturedPhoto?>! {
+        try _default.CaptureWithContextAsync(context)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.advancedphotocapture.finishasync)
+    public func finishAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.FinishAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.advancedphotocapture.allphotoscaptured)
+    public lazy var allPhotosCaptured : Event<TypedEventHandler<AdvancedPhotoCapture?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_AllPhotosCaptured($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_AllPhotosCaptured($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.advancedphotocapture.optionalreferencephotocaptured)
+    public lazy var optionalReferencePhotoCaptured : Event<TypedEventHandler<AdvancedPhotoCapture?, OptionalReferencePhotoCapturedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_OptionalReferencePhotoCaptured($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_OptionalReferencePhotoCaptured($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AdvancedPhotoCapture Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AdvancedPhotoCaptureBridge: AbiBridge {
+        public typealias SwiftProjection = AdvancedPhotoCapture
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture>?) -> AdvancedPhotoCapture? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AdvancedPhotoCaptureMaker: MakeFromAbi {
+    public typealias SwiftType = AdvancedPhotoCapture
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AdvancedPhotoCapture(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture: WindowsFoundation.IID = .init(
+        Data1: 0x83FFAAFA, Data2: 0x6667, Data3: 0x44DC, Data4: ( 0x97,0x3C,0xA6,0xBC,0xE5,0x96,0xAA,0x0F ) // 83FFAAFA-6667-44DC-973C-A6BCE596AA0F
+    ) 
+
+    public class IAdvancedPhotoCapture: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture }
+
+        public func CaptureAsync() throws -> WindowsFoundation.AnyIAsyncOperation<UWP.AdvancedCapturedPhoto?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CaptureAsync(pThis, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CAdvancedCapturedPhotoWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func CaptureWithContextAsync(_ context: Any?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.AdvancedCapturedPhoto?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                let contextWrapper = __ABI_.AnyWrapper(context)
+                let _context = try! contextWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CaptureWithContextAsync(pThis, _context, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CAdvancedCapturedPhotoWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func add_OptionalReferencePhotoCaptured(_ handler: TypedEventHandler<UWP.AdvancedPhotoCapture?, UWP.OptionalReferencePhotoCapturedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAdvancedPhotoCapture___x_ABI_CWindows__CMedia__CCapture__COptionalReferencePhotoCapturedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_OptionalReferencePhotoCaptured(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_OptionalReferencePhotoCaptured(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_OptionalReferencePhotoCaptured(pThis, token))
+            }
+        }
+
+        public func add_AllPhotosCaptured(_ handler: TypedEventHandler<UWP.AdvancedPhotoCapture?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAdvancedPhotoCapture_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_AllPhotosCaptured(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_AllPhotosCaptured(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_AllPhotosCaptured(pThis, token))
+            }
+        }
+
+        public func FinishAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAdvancedPhotoCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.FinishAsync(pThis, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastBackgroundService
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice)
+public final class AppBroadcastBackgroundService : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastBackgroundService
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.terminatebroadcast)
+    public func terminateBroadcast(_ reason: AppBroadcastTerminationReason, _ providerSpecificReason: UInt32) throws {
+        try _default.TerminateBroadcast(reason, providerSpecificReason)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.appid)
+    public var appId : String {
+        get { try! _default.get_AppId() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.broadcasttitle)
+    public var broadcastTitle : String {
+        get { try! _default.get_BroadcastTitle() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.pluginstate)
+    public var plugInState : AppBroadcastPlugInState {
+        get { try! _default.get_PlugInState() }
+        set { try! _default.put_PlugInState(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.signininfo)
+    public var signInInfo : AppBroadcastBackgroundServiceSignInInfo! {
+        get { try! _default.get_SignInInfo() }
+        set { try! _default.put_SignInInfo(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.streaminfo)
+    public var streamInfo : AppBroadcastBackgroundServiceStreamInfo! {
+        get { try! _default.get_StreamInfo() }
+        set { try! _default.put_StreamInfo(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.titleid)
+    public var titleId : String {
+        get { try! _default.get_TitleId() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.viewercount)
+    public var viewerCount : UInt32 {
+        get { try! _default.get_ViewerCount() }
+        set { try! _default.put_ViewerCount(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.heartbeatrequested)
+    public lazy var heartbeatRequested : Event<TypedEventHandler<AppBroadcastBackgroundService?, AppBroadcastHeartbeatRequestedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_HeartbeatRequested($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_HeartbeatRequested($0)
+       }
+      )
+    }()
+
+    private lazy var _IAppBroadcastBackgroundService2: __ABI_Windows_Media_Capture.IAppBroadcastBackgroundService2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.broadcastchannel)
+    public var broadcastChannel : String {
+        get { try! _IAppBroadcastBackgroundService2.get_BroadcastChannel() }
+        set { try! _IAppBroadcastBackgroundService2.put_BroadcastChannel(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.broadcastlanguage)
+    public var broadcastLanguage : String {
+        get { try! _IAppBroadcastBackgroundService2.get_BroadcastLanguage() }
+        set { try! _IAppBroadcastBackgroundService2.put_BroadcastLanguage(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.broadcasttitle)
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.broadcastchannelchanged)
+    public lazy var broadcastChannelChanged : Event<TypedEventHandler<AppBroadcastBackgroundService?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IAppBroadcastBackgroundService2 else { return .init() }
+          return try! this.add_BroadcastChannelChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IAppBroadcastBackgroundService2.remove_BroadcastChannelChanged($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.broadcastlanguagechanged)
+    public lazy var broadcastLanguageChanged : Event<TypedEventHandler<AppBroadcastBackgroundService?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IAppBroadcastBackgroundService2 else { return .init() }
+          return try! this.add_BroadcastLanguageChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IAppBroadcastBackgroundService2.remove_BroadcastLanguageChanged($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservice.broadcasttitlechanged)
+    public lazy var broadcastTitleChanged : Event<TypedEventHandler<AppBroadcastBackgroundService?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IAppBroadcastBackgroundService2 else { return .init() }
+          return try! this.add_BroadcastTitleChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IAppBroadcastBackgroundService2.remove_BroadcastTitleChanged($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+        _IAppBroadcastBackgroundService2 = nil
+    }
+}
+
+// MARK: - AppBroadcastBackgroundService Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastBackgroundServiceBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastBackgroundService
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService>?) -> AppBroadcastBackgroundService? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastBackgroundServiceMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastBackgroundService
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastBackgroundService(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService: WindowsFoundation.IID = .init(
+        Data1: 0xBAD1E72A, Data2: 0xFA94, Data3: 0x46F9, Data4: ( 0x95,0xFC,0xD7,0x15,0x11,0xCD,0xA7,0x0B ) // BAD1E72A-FA94-46F9-95FC-D71511CDA70B
+    ) 
+
+    public class IAppBroadcastBackgroundService: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService }
+
+        public func put_PlugInState(_ value: UWP.AppBroadcastPlugInState) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PlugInState(pThis, value))
+            }
+        }
+
+        public func get_PlugInState() throws -> UWP.AppBroadcastPlugInState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPlugInState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlugInState(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_SignInInfo(_ value: UWP.AppBroadcastBackgroundServiceSignInInfo?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SignInInfo(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_SignInInfo() throws -> UWP.AppBroadcastBackgroundServiceSignInInfo? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SignInInfo(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastBackgroundServiceSignInInfoBridge.from(abi: value)
+        }
+
+        public func put_StreamInfo(_ value: UWP.AppBroadcastBackgroundServiceStreamInfo?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_StreamInfo(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_StreamInfo() throws -> UWP.AppBroadcastBackgroundServiceStreamInfo? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_StreamInfo(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastBackgroundServiceStreamInfoBridge.from(abi: value)
+        }
+
+        public func get_AppId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AppId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_BroadcastTitle() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_BroadcastTitle(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_ViewerCount(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ViewerCount(pThis, value))
+            }
+        }
+
+        public func get_ViewerCount() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ViewerCount(pThis, &value))
+            }
+            return value
+        }
+
+        public func TerminateBroadcast(_ reason: UWP.AppBroadcastTerminationReason, _ providerSpecificReason: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.TerminateBroadcast(pThis, reason, providerSpecificReason))
+            }
+        }
+
+        public func add_HeartbeatRequested(_ handler: TypedEventHandler<UWP.AppBroadcastBackgroundService?, UWP.AppBroadcastHeartbeatRequestedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastBackgroundService___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastHeartbeatRequestedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_HeartbeatRequested(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_HeartbeatRequested(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_HeartbeatRequested(pThis, token))
+            }
+        }
+
+        public func get_TitleId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_TitleId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2: WindowsFoundation.IID = .init(
+        Data1: 0xFC8CCBBF, Data2: 0x5549, Data3: 0x4B87, Data4: ( 0x95,0x9F,0x23,0xCA,0x40,0x1F,0xD4,0x73 ) // FC8CCBBF-5549-4B87-959F-23CA401FD473
+    ) 
+
+    public class IAppBroadcastBackgroundService2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2 }
+
+        public func put_BroadcastTitle(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_BroadcastTitle(pThis, _value.get()))
+            }
+        }
+
+        public func get_BroadcastLanguage() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_BroadcastLanguage(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_BroadcastLanguage(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_BroadcastLanguage(pThis, _value.get()))
+            }
+        }
+
+        public func get_BroadcastChannel() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_BroadcastChannel(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_BroadcastChannel(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_BroadcastChannel(pThis, _value.get()))
+            }
+        }
+
+        public func add_BroadcastTitleChanged(_ handler: TypedEventHandler<UWP.AppBroadcastBackgroundService?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastBackgroundService_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_BroadcastTitleChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_BroadcastTitleChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_BroadcastTitleChanged(pThis, token))
+            }
+        }
+
+        public func add_BroadcastLanguageChanged(_ handler: TypedEventHandler<UWP.AppBroadcastBackgroundService?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastBackgroundService_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_BroadcastLanguageChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_BroadcastLanguageChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_BroadcastLanguageChanged(pThis, token))
+            }
+        }
+
+        public func add_BroadcastChannelChanged(_ handler: TypedEventHandler<UWP.AppBroadcastBackgroundService?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastBackgroundService_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_BroadcastChannelChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_BroadcastChannelChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundService2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_BroadcastChannelChanged(pThis, token))
+            }
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastBackgroundServiceSignInInfo
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicesignininfo)
+public final class AppBroadcastBackgroundServiceSignInInfo : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastBackgroundServiceSignInInfo
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicesignininfo.authenticationresult)
+    public var authenticationResult : UWP.WebAuthenticationResult! {
+        get { try! _default.get_AuthenticationResult() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicesignininfo.oauthcallbackuri)
+    public var oauthCallbackUri : WindowsFoundation.Uri! {
+        get { try! _default.get_OAuthCallbackUri() }
+        set { try! _default.put_OAuthCallbackUri(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicesignininfo.oauthrequesturi)
+    public var oauthRequestUri : WindowsFoundation.Uri! {
+        get { try! _default.get_OAuthRequestUri() }
+        set { try! _default.put_OAuthRequestUri(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicesignininfo.signinstate)
+    public var signInState : AppBroadcastSignInState {
+        get { try! _default.get_SignInState() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicesignininfo.username)
+    public var userName : String {
+        get { try! _default.get_UserName() }
+        set { try! _default.put_UserName(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicesignininfo.signinstatechanged)
+    public lazy var signInStateChanged : Event<TypedEventHandler<AppBroadcastBackgroundServiceSignInInfo?, AppBroadcastSignInStateChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_SignInStateChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_SignInStateChanged($0)
+       }
+      )
+    }()
+
+    private lazy var _IAppBroadcastBackgroundServiceSignInInfo2: __ABI_Windows_Media_Capture.IAppBroadcastBackgroundServiceSignInInfo2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicesignininfo.usernamechanged)
+    public lazy var userNameChanged : Event<TypedEventHandler<AppBroadcastBackgroundServiceSignInInfo?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IAppBroadcastBackgroundServiceSignInInfo2 else { return .init() }
+          return try! this.add_UserNameChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IAppBroadcastBackgroundServiceSignInInfo2.remove_UserNameChanged($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+        _IAppBroadcastBackgroundServiceSignInInfo2 = nil
+    }
+}
+
+// MARK: - AppBroadcastBackgroundServiceSignInInfo Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastBackgroundServiceSignInInfoBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastBackgroundServiceSignInInfo
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo>?) -> AppBroadcastBackgroundServiceSignInInfo? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastBackgroundServiceSignInInfoMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastBackgroundServiceSignInInfo
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastBackgroundServiceSignInInfo(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo: WindowsFoundation.IID = .init(
+        Data1: 0x5E735275, Data2: 0x88C8, Data3: 0x4ECA, Data4: ( 0x89,0xBA,0x48,0x25,0x98,0x5D,0xB8,0x80 ) // 5E735275-88C8-4ECA-89BA-4825985DB880
+    ) 
+
+    public class IAppBroadcastBackgroundServiceSignInInfo: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo }
+
+        public func get_SignInState() throws -> UWP.AppBroadcastSignInState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SignInState(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_OAuthRequestUri(_ value: WindowsFoundation.Uri?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_OAuthRequestUri(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_OAuthRequestUri() throws -> WindowsFoundation.Uri? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_OAuthRequestUri(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Foundation.UriBridge.from(abi: value)
+        }
+
+        public func put_OAuthCallbackUri(_ value: WindowsFoundation.Uri?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_OAuthCallbackUri(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_OAuthCallbackUri() throws -> WindowsFoundation.Uri? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_OAuthCallbackUri(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Foundation.UriBridge.from(abi: value)
+        }
+
+        public func get_AuthenticationResult() throws -> UWP.WebAuthenticationResult? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AuthenticationResult(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Security_Authentication_Web.WebAuthenticationResultBridge.from(abi: value)
+        }
+
+        public func put_UserName(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_UserName(pThis, _value.get()))
+            }
+        }
+
+        public func get_UserName() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_UserName(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func add_SignInStateChanged(_ handler: TypedEventHandler<UWP.AppBroadcastBackgroundServiceSignInInfo?, UWP.AppBroadcastSignInStateChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastBackgroundServiceSignInInfo___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastSignInStateChangedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_SignInStateChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_SignInStateChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_SignInStateChanged(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo2: WindowsFoundation.IID = .init(
+        Data1: 0x9104285C, Data2: 0x62CF, Data3: 0x4A3C, Data4: ( 0xA7,0xEE,0xAE,0xB5,0x07,0x40,0x46,0x45 ) // 9104285C-62CF-4A3C-A7EE-AEB507404645
+    ) 
+
+    public class IAppBroadcastBackgroundServiceSignInInfo2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo2 }
+
+        public func add_UserNameChanged(_ handler: TypedEventHandler<UWP.AppBroadcastBackgroundServiceSignInInfo?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastBackgroundServiceSignInInfo_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_UserNameChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_UserNameChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceSignInInfo2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_UserNameChanged(pThis, token))
+            }
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastBackgroundServiceStreamInfo
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicestreaminfo)
+public final class AppBroadcastBackgroundServiceStreamInfo : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastBackgroundServiceStreamInfo
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicestreaminfo.audiocodec)
+    public var audioCodec : String {
+        get { try! _default.get_AudioCodec() }
+        set { try! _default.put_AudioCodec(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicestreaminfo.bandwidthtestbitrate)
+    public var bandwidthTestBitrate : UInt64 {
+        get { try! _default.get_BandwidthTestBitrate() }
+        set { try! _default.put_BandwidthTestBitrate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicestreaminfo.broadcaststreamreader)
+    public var broadcastStreamReader : AppBroadcastStreamReader! {
+        get { try! _default.get_BroadcastStreamReader() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicestreaminfo.desiredvideoencodingbitrate)
+    public var desiredVideoEncodingBitrate : UInt64 {
+        get { try! _default.get_DesiredVideoEncodingBitrate() }
+        set { try! _default.put_DesiredVideoEncodingBitrate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicestreaminfo.streamstate)
+    public var streamState : AppBroadcastStreamState {
+        get { try! _default.get_StreamState() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicestreaminfo.streamstatechanged)
+    public lazy var streamStateChanged : Event<TypedEventHandler<AppBroadcastBackgroundServiceStreamInfo?, AppBroadcastStreamStateChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_StreamStateChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_StreamStateChanged($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicestreaminfo.videoencodingbitratechanged)
+    public lazy var videoEncodingBitrateChanged : Event<TypedEventHandler<AppBroadcastBackgroundServiceStreamInfo?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_VideoEncodingBitrateChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_VideoEncodingBitrateChanged($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicestreaminfo.videoencodingresolutionchanged)
+    public lazy var videoEncodingResolutionChanged : Event<TypedEventHandler<AppBroadcastBackgroundServiceStreamInfo?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_VideoEncodingResolutionChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_VideoEncodingResolutionChanged($0)
+       }
+      )
+    }()
+
+    private lazy var _IAppBroadcastBackgroundServiceStreamInfo2: __ABI_Windows_Media_Capture.IAppBroadcastBackgroundServiceStreamInfo2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastbackgroundservicestreaminfo.reportproblemwithstream)
+    public func reportProblemWithStream() throws {
+        try _IAppBroadcastBackgroundServiceStreamInfo2.ReportProblemWithStream()
+    }
+
+    deinit {
+        _default = nil
+        _IAppBroadcastBackgroundServiceStreamInfo2 = nil
+    }
+}
+
+// MARK: - AppBroadcastBackgroundServiceStreamInfo Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastBackgroundServiceStreamInfoBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastBackgroundServiceStreamInfo
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo>?) -> AppBroadcastBackgroundServiceStreamInfo? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastBackgroundServiceStreamInfoMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastBackgroundServiceStreamInfo
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastBackgroundServiceStreamInfo(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo: WindowsFoundation.IID = .init(
+        Data1: 0x31DC02BC, Data2: 0x990A, Data3: 0x4904, Data4: ( 0xAA,0x96,0xFE,0x36,0x43,0x81,0xF1,0x36 ) // 31DC02BC-990A-4904-AA96-FE364381F136
+    ) 
+
+    public class IAppBroadcastBackgroundServiceStreamInfo: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo }
+
+        public func get_StreamState() throws -> UWP.AppBroadcastStreamState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastStreamState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_StreamState(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_DesiredVideoEncodingBitrate(_ value: UInt64) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_DesiredVideoEncodingBitrate(pThis, value))
+            }
+        }
+
+        public func get_DesiredVideoEncodingBitrate() throws -> UInt64 {
+            var value: UINT64 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DesiredVideoEncodingBitrate(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_BandwidthTestBitrate(_ value: UInt64) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_BandwidthTestBitrate(pThis, value))
+            }
+        }
+
+        public func get_BandwidthTestBitrate() throws -> UInt64 {
+            var value: UINT64 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_BandwidthTestBitrate(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_AudioCodec(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AudioCodec(pThis, _value.get()))
+            }
+        }
+
+        public func get_AudioCodec() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioCodec(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_BroadcastStreamReader() throws -> UWP.AppBroadcastStreamReader? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_BroadcastStreamReader(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastStreamReaderBridge.from(abi: value)
+        }
+
+        public func add_StreamStateChanged(_ handler: TypedEventHandler<UWP.AppBroadcastBackgroundServiceStreamInfo?, UWP.AppBroadcastStreamStateChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastBackgroundServiceStreamInfo___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastStreamStateChangedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_StreamStateChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_StreamStateChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_StreamStateChanged(pThis, token))
+            }
+        }
+
+        public func add_VideoEncodingResolutionChanged(_ handler: TypedEventHandler<UWP.AppBroadcastBackgroundServiceStreamInfo?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastBackgroundServiceStreamInfo_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_VideoEncodingResolutionChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_VideoEncodingResolutionChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_VideoEncodingResolutionChanged(pThis, token))
+            }
+        }
+
+        public func add_VideoEncodingBitrateChanged(_ handler: TypedEventHandler<UWP.AppBroadcastBackgroundServiceStreamInfo?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastBackgroundServiceStreamInfo_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_VideoEncodingBitrateChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_VideoEncodingBitrateChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_VideoEncodingBitrateChanged(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo2: WindowsFoundation.IID = .init(
+        Data1: 0xBD1E9F6D, Data2: 0x94DC, Data3: 0x4FCE, Data4: ( 0x95,0x41,0xA9,0xF1,0x29,0x59,0x63,0x34 ) // BD1E9F6D-94DC-4FCE-9541-A9F129596334
+    ) 
+
+    public class IAppBroadcastBackgroundServiceStreamInfo2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo2 }
+
+        public func ReportProblemWithStream() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastBackgroundServiceStreamInfo2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.ReportProblemWithStream(pThis))
+            }
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastCameraCaptureStateChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastcameracapturestatechangedeventargs)
+public final class AppBroadcastCameraCaptureStateChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastCameraCaptureStateChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastCameraCaptureStateChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastcameracapturestatechangedeventargs.errorcode)
+    public var errorCode : UInt32 {
+        get { try! _default.get_ErrorCode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastcameracapturestatechangedeventargs.state)
+    public var state : AppBroadcastCameraCaptureState {
+        get { try! _default.get_State() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastCameraCaptureStateChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastCameraCaptureStateChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastCameraCaptureStateChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastCameraCaptureStateChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastCameraCaptureStateChangedEventArgs>?) -> AppBroadcastCameraCaptureStateChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastCameraCaptureStateChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastCameraCaptureStateChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastCameraCaptureStateChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastCameraCaptureStateChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x1E334CD0, Data2: 0xB882, Data3: 0x4B88, Data4: ( 0x86,0x92,0x05,0x99,0x9A,0xCE,0xB7,0x0F ) // 1E334CD0-B882-4B88-8692-05999ACEB70F
+    ) 
+
+    public class IAppBroadcastCameraCaptureStateChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastCameraCaptureStateChangedEventArgs }
+
+        public func get_State() throws -> UWP.AppBroadcastCameraCaptureState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraCaptureState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastCameraCaptureStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_State(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ErrorCode() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastCameraCaptureStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ErrorCode(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastGlobalSettings
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings)
+public final class AppBroadcastGlobalSettings : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastGlobalSettings
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.cameraoverlaylocation)
+    public var cameraOverlayLocation : AppBroadcastCameraOverlayLocation {
+        get { try! _default.get_CameraOverlayLocation() }
+        set { try! _default.put_CameraOverlayLocation(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.cameraoverlaysize)
+    public var cameraOverlaySize : AppBroadcastCameraOverlaySize {
+        get { try! _default.get_CameraOverlaySize() }
+        set { try! _default.put_CameraOverlaySize(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.hashardwareencoder)
+    public var hasHardwareEncoder : Bool {
+        get { try! _default.get_HasHardwareEncoder() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.isaudiocaptureenabled)
+    public var isAudioCaptureEnabled : Bool {
+        get { try! _default.get_IsAudioCaptureEnabled() }
+        set { try! _default.put_IsAudioCaptureEnabled(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.isbroadcastenabled)
+    public var isBroadcastEnabled : Bool {
+        get { try! _default.get_IsBroadcastEnabled() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.iscameracaptureenabledbydefault)
+    public var isCameraCaptureEnabledByDefault : Bool {
+        get { try! _default.get_IsCameraCaptureEnabledByDefault() }
+        set { try! _default.put_IsCameraCaptureEnabledByDefault(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.iscursorimagecaptureenabled)
+    public var isCursorImageCaptureEnabled : Bool {
+        get { try! _default.get_IsCursorImageCaptureEnabled() }
+        set { try! _default.put_IsCursorImageCaptureEnabled(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.isdisabledbypolicy)
+    public var isDisabledByPolicy : Bool {
+        get { try! _default.get_IsDisabledByPolicy() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.isechocancellationenabled)
+    public var isEchoCancellationEnabled : Bool {
+        get { try! _default.get_IsEchoCancellationEnabled() }
+        set { try! _default.put_IsEchoCancellationEnabled(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.isgpuconstrained)
+    public var isGpuConstrained : Bool {
+        get { try! _default.get_IsGpuConstrained() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.ismicrophonecaptureenabledbydefault)
+    public var isMicrophoneCaptureEnabledByDefault : Bool {
+        get { try! _default.get_IsMicrophoneCaptureEnabledByDefault() }
+        set { try! _default.put_IsMicrophoneCaptureEnabledByDefault(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.microphonegain)
+    public var microphoneGain : Double {
+        get { try! _default.get_MicrophoneGain() }
+        set { try! _default.put_MicrophoneGain(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.selectedcameraid)
+    public var selectedCameraId : String {
+        get { try! _default.get_SelectedCameraId() }
+        set { try! _default.put_SelectedCameraId(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastglobalsettings.systemaudiogain)
+    public var systemAudioGain : Double {
+        get { try! _default.get_SystemAudioGain() }
+        set { try! _default.put_SystemAudioGain(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastGlobalSettings Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastGlobalSettingsBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastGlobalSettings
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings>?) -> AppBroadcastGlobalSettings? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastGlobalSettingsMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastGlobalSettings
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastGlobalSettings(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings: WindowsFoundation.IID = .init(
+        Data1: 0xB2CB27A5, Data2: 0x70FC, Data3: 0x4E17, Data4: ( 0x80,0xBD,0x6B,0xA0,0xFD,0x3F,0xF3,0xA0 ) // B2CB27A5-70FC-4E17-80BD-6BA0FD3FF3A0
+    ) 
+
+    public class IAppBroadcastGlobalSettings: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings }
+
+        public func get_IsBroadcastEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsBroadcastEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_IsDisabledByPolicy() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsDisabledByPolicy(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_IsGpuConstrained() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsGpuConstrained(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_HasHardwareEncoder() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HasHardwareEncoder(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsAudioCaptureEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsAudioCaptureEnabled(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsAudioCaptureEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsAudioCaptureEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsMicrophoneCaptureEnabledByDefault(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsMicrophoneCaptureEnabledByDefault(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsMicrophoneCaptureEnabledByDefault() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsMicrophoneCaptureEnabledByDefault(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsEchoCancellationEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsEchoCancellationEnabled(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsEchoCancellationEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsEchoCancellationEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_SystemAudioGain(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SystemAudioGain(pThis, value))
+            }
+        }
+
+        public func get_SystemAudioGain() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SystemAudioGain(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MicrophoneGain(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MicrophoneGain(pThis, value))
+            }
+        }
+
+        public func get_MicrophoneGain() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MicrophoneGain(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_IsCameraCaptureEnabledByDefault(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsCameraCaptureEnabledByDefault(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsCameraCaptureEnabledByDefault() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsCameraCaptureEnabledByDefault(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_SelectedCameraId(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SelectedCameraId(pThis, _value.get()))
+            }
+        }
+
+        public func get_SelectedCameraId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedCameraId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_CameraOverlayLocation(_ value: UWP.AppBroadcastCameraOverlayLocation) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CameraOverlayLocation(pThis, value))
+            }
+        }
+
+        public func get_CameraOverlayLocation() throws -> UWP.AppBroadcastCameraOverlayLocation {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlayLocation = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CameraOverlayLocation(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CameraOverlaySize(_ value: UWP.AppBroadcastCameraOverlaySize) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CameraOverlaySize(pThis, value))
+            }
+        }
+
+        public func get_CameraOverlaySize() throws -> UWP.AppBroadcastCameraOverlaySize {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraOverlaySize = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CameraOverlaySize(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_IsCursorImageCaptureEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsCursorImageCaptureEnabled(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsCursorImageCaptureEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastGlobalSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsCursorImageCaptureEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastHeartbeatRequestedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastheartbeatrequestedeventargs)
+public final class AppBroadcastHeartbeatRequestedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastHeartbeatRequestedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastHeartbeatRequestedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastheartbeatrequestedeventargs.handled)
+    public var handled : Bool {
+        get { try! _default.get_Handled() }
+        set { try! _default.put_Handled(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastHeartbeatRequestedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastHeartbeatRequestedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastHeartbeatRequestedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastHeartbeatRequestedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastHeartbeatRequestedEventArgs>?) -> AppBroadcastHeartbeatRequestedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastHeartbeatRequestedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastHeartbeatRequestedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastHeartbeatRequestedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastHeartbeatRequestedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xCEA54283, Data2: 0xEE51, Data3: 0x4DBF, Data4: ( 0x94,0x72,0x79,0xA9,0xED,0x4E,0x21,0x65 ) // CEA54283-EE51-4DBF-9472-79A9ED4E2165
+    ) 
+
+    public class IAppBroadcastHeartbeatRequestedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastHeartbeatRequestedEventArgs }
+
+        public func put_Handled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastHeartbeatRequestedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Handled(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_Handled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastHeartbeatRequestedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Handled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastManager
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastmanager)
+public final class AppBroadcastManager {
+    private static let _IAppBroadcastManagerStatics: __ABI_Windows_Media_Capture.IAppBroadcastManagerStatics = try! RoGetActivationFactory("Windows.Media.Capture.AppBroadcastManager")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastmanager.getglobalsettings)
+    public static func getGlobalSettings() throws -> AppBroadcastGlobalSettings! {
+        return try _IAppBroadcastManagerStatics.GetGlobalSettings()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastmanager.applyglobalsettings)
+    public static func applyGlobalSettings(_ value: AppBroadcastGlobalSettings!) throws {
+        try _IAppBroadcastManagerStatics.ApplyGlobalSettings(value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastmanager.getprovidersettings)
+    public static func getProviderSettings() throws -> AppBroadcastProviderSettings! {
+        return try _IAppBroadcastManagerStatics.GetProviderSettings()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastmanager.applyprovidersettings)
+    public static func applyProviderSettings(_ value: AppBroadcastProviderSettings!) throws {
+        try _IAppBroadcastManagerStatics.ApplyProviderSettings(value)
+    }
+
+}
+
+// MARK: - AppBroadcastManager Internals
+
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastManagerStatics: WindowsFoundation.IID = .init(
+        Data1: 0x364E018B, Data2: 0x1E4E, Data3: 0x411F, Data4: ( 0xAB,0x3E,0x92,0x95,0x98,0x44,0xC1,0x56 ) // 364E018B-1E4E-411F-AB3E-92959844C156
+    ) 
+
+    public class IAppBroadcastManagerStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastManagerStatics }
+
+        public func GetGlobalSettings() throws -> UWP.AppBroadcastGlobalSettings? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastManagerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetGlobalSettings(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastGlobalSettingsBridge.from(abi: value)
+        }
+
+        public func ApplyGlobalSettings(_ value: UWP.AppBroadcastGlobalSettings?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastManagerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.ApplyGlobalSettings(pThis, RawPointer(value)))
+            }
+        }
+
+        public func GetProviderSettings() throws -> UWP.AppBroadcastProviderSettings? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastManagerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetProviderSettings(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastProviderSettingsBridge.from(abi: value)
+        }
+
+        public func ApplyProviderSettings(_ value: UWP.AppBroadcastProviderSettings?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastManagerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.ApplyProviderSettings(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastMicrophoneCaptureStateChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastmicrophonecapturestatechangedeventargs)
+public final class AppBroadcastMicrophoneCaptureStateChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastMicrophoneCaptureStateChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastMicrophoneCaptureStateChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastmicrophonecapturestatechangedeventargs.errorcode)
+    public var errorCode : UInt32 {
+        get { try! _default.get_ErrorCode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastmicrophonecapturestatechangedeventargs.state)
+    public var state : AppBroadcastMicrophoneCaptureState {
+        get { try! _default.get_State() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastMicrophoneCaptureStateChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastMicrophoneCaptureStateChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastMicrophoneCaptureStateChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastMicrophoneCaptureStateChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastMicrophoneCaptureStateChangedEventArgs>?) -> AppBroadcastMicrophoneCaptureStateChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastMicrophoneCaptureStateChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastMicrophoneCaptureStateChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastMicrophoneCaptureStateChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastMicrophoneCaptureStateChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xA86AD5E9, Data2: 0x9440, Data3: 0x4908, Data4: ( 0x9D,0x09,0x65,0xB7,0xE3,0x15,0xD7,0x95 ) // A86AD5E9-9440-4908-9D09-65B7E315D795
+    ) 
+
+    public class IAppBroadcastMicrophoneCaptureStateChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastMicrophoneCaptureStateChangedEventArgs }
+
+        public func get_State() throws -> UWP.AppBroadcastMicrophoneCaptureState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastMicrophoneCaptureState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastMicrophoneCaptureStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_State(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ErrorCode() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastMicrophoneCaptureStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ErrorCode(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastPlugIn
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastplugin)
+public final class AppBroadcastPlugIn : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastPlugIn
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugIn
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastplugin.appid)
+    public var appId : String {
+        get { try! _default.get_AppId() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastplugin.displayname)
+    public var displayName : String {
+        get { try! _default.get_DisplayName() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastplugin.logo)
+    public var logo : UWP.AnyIRandomAccessStreamReference! {
+        get { try! _default.get_Logo() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastplugin.providersettings)
+    public var providerSettings : AppBroadcastProviderSettings! {
+        get { try! _default.get_ProviderSettings() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastPlugIn Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastPlugInBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastPlugIn
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugIn
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugIn>?) -> AppBroadcastPlugIn? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastPlugInMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastPlugIn
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastPlugIn(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugIn: WindowsFoundation.IID = .init(
+        Data1: 0x520C1E66, Data2: 0x6513, Data3: 0x4574, Data4: ( 0xAC,0x54,0x23,0xB7,0x97,0x29,0x61,0x5B ) // 520C1E66-6513-4574-AC54-23B79729615B
+    ) 
+
+    public class IAppBroadcastPlugIn: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugIn }
+
+        public func get_AppId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugIn.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AppId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_ProviderSettings() throws -> UWP.AppBroadcastProviderSettings? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugIn.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ProviderSettings(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastProviderSettingsBridge.from(abi: value)
+        }
+
+        public func get_Logo() throws -> UWP.AnyIRandomAccessStreamReference? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugIn.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Logo(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Storage_Streams.IRandomAccessStreamReferenceWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_DisplayName() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugIn.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DisplayName(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastPlugInManager
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpluginmanager)
+public final class AppBroadcastPlugInManager : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastPlugInManager
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManager
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static let _IAppBroadcastPlugInManagerStatics: __ABI_Windows_Media_Capture.IAppBroadcastPlugInManagerStatics = try! RoGetActivationFactory("Windows.Media.Capture.AppBroadcastPlugInManager")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpluginmanager.getdefault)
+    public static func getDefault() throws -> AppBroadcastPlugInManager! {
+        return try _IAppBroadcastPlugInManagerStatics.GetDefault()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpluginmanager.getforuser)
+    public static func getForUser(_ user: UWP.User!) throws -> AppBroadcastPlugInManager! {
+        return try _IAppBroadcastPlugInManagerStatics.GetForUser(user)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpluginmanager.defaultplugin)
+    public var defaultPlugIn : AppBroadcastPlugIn! {
+        get { try! _default.get_DefaultPlugIn() }
+        set { try! _default.put_DefaultPlugIn(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpluginmanager.isbroadcastprovideravailable)
+    public var isBroadcastProviderAvailable : Bool {
+        get { try! _default.get_IsBroadcastProviderAvailable() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpluginmanager.pluginlist)
+    public var plugInList : WindowsFoundation.AnyIVectorView<AppBroadcastPlugIn?>! {
+        get { try! _default.get_PlugInList() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastPlugInManager Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastPlugInManagerBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastPlugInManager
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManager
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManager>?) -> AppBroadcastPlugInManager? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastPlugInManagerMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastPlugInManager
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastPlugInManager(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManager: WindowsFoundation.IID = .init(
+        Data1: 0xE550D979, Data2: 0x27A1, Data3: 0x49A7, Data4: ( 0xBB,0xF4,0xD7,0xA9,0xE9,0xD0,0x76,0x68 ) // E550D979-27A1-49A7-BBF4-D7A9E9D07668
+    ) 
+
+    public class IAppBroadcastPlugInManager: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManager }
+
+        public func get_IsBroadcastProviderAvailable() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManager.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsBroadcastProviderAvailable(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_PlugInList() throws -> WindowsFoundation.AnyIVectorView<UWP.AppBroadcastPlugIn?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManager.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlugInList(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIVectorView_1___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastPlugInWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_DefaultPlugIn() throws -> UWP.AppBroadcastPlugIn? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManager.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DefaultPlugIn(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastPlugInBridge.from(abi: value)
+        }
+
+        public func put_DefaultPlugIn(_ value: UWP.AppBroadcastPlugIn?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManager.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_DefaultPlugIn(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManagerStatics: WindowsFoundation.IID = .init(
+        Data1: 0xF2645C20, Data2: 0x5C76, Data3: 0x4CDC, Data4: ( 0x93,0x64,0x82,0xFE,0x9E,0xB6,0x53,0x4D ) // F2645C20-5C76-4CDC-9364-82FE9EB6534D
+    ) 
+
+    public class IAppBroadcastPlugInManagerStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManagerStatics }
+
+        public func GetDefault() throws -> UWP.AppBroadcastPlugInManager? {
+            let (ppInstance) = try ComPtrs.initialize { ppInstanceAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManagerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetDefault(pThis, &ppInstanceAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastPlugInManagerBridge.from(abi: ppInstance)
+        }
+
+        public func GetForUser(_ user: UWP.User?) throws -> UWP.AppBroadcastPlugInManager? {
+            let (ppInstance) = try ComPtrs.initialize { ppInstanceAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInManagerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetForUser(pThis, RawPointer(user), &ppInstanceAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastPlugInManagerBridge.from(abi: ppInstance)
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastPlugInStateChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpluginstatechangedeventargs)
+public final class AppBroadcastPlugInStateChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastPlugInStateChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInStateChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpluginstatechangedeventargs.pluginstate)
+    public var plugInState : AppBroadcastPlugInState {
+        get { try! _default.get_PlugInState() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastPlugInStateChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastPlugInStateChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastPlugInStateChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInStateChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInStateChangedEventArgs>?) -> AppBroadcastPlugInStateChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastPlugInStateChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastPlugInStateChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastPlugInStateChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInStateChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x4881D0F2, Data2: 0xABC5, Data3: 0x4FC6, Data4: ( 0x84,0xB0,0x89,0x37,0x0B,0xB4,0x72,0x12 ) // 4881D0F2-ABC5-4FC6-84B0-89370BB47212
+    ) 
+
+    public class IAppBroadcastPlugInStateChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInStateChangedEventArgs }
+
+        public func get_PlugInState() throws -> UWP.AppBroadcastPlugInState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPlugInState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPlugInStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlugInState(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastPreview
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreview)
+public final class AppBroadcastPreview : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastPreview
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreview
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreview.stoppreview)
+    public func stopPreview() throws {
+        try _default.StopPreview()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreview.errorcode)
+    public var errorCode : UInt32? {
+        get { try! _default.get_ErrorCode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreview.previewstate)
+    public var previewState : AppBroadcastPreviewState {
+        get { try! _default.get_PreviewState() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreview.previewstreamreader)
+    public var previewStreamReader : AppBroadcastPreviewStreamReader! {
+        get { try! _default.get_PreviewStreamReader() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreview.previewstatechanged)
+    public lazy var previewStateChanged : Event<TypedEventHandler<AppBroadcastPreview?, AppBroadcastPreviewStateChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_PreviewStateChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_PreviewStateChanged($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastPreview Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastPreviewBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastPreview
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreview
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreview>?) -> AppBroadcastPreview? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastPreviewMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastPreview
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastPreview(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreview: WindowsFoundation.IID = .init(
+        Data1: 0x14B60F5A, Data2: 0x6E4A, Data3: 0x4B80, Data4: ( 0xA1,0x4F,0x67,0xEE,0x77,0xD1,0x53,0xE7 ) // 14B60F5A-6E4A-4B80-A14F-67EE77D153E7
+    ) 
+
+    public class IAppBroadcastPreview: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreview }
+
+        public func StopPreview() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreview.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.StopPreview(pThis))
+            }
+        }
+
+        public func get_PreviewState() throws -> UWP.AppBroadcastPreviewState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPreviewState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreview.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PreviewState(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ErrorCode() throws -> UInt32? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreview.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ErrorCode(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_UINT32Wrapper.unwrapFrom(abi: value)
+        }
+
+        public func add_PreviewStateChanged(_ value: TypedEventHandler<UWP.AppBroadcastPreview?, UWP.AppBroadcastPreviewStateChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastPreview___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastPreviewStateChangedEventArgsWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreview.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_PreviewStateChanged(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_PreviewStateChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreview.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_PreviewStateChanged(pThis, token))
+            }
+        }
+
+        public func get_PreviewStreamReader() throws -> UWP.AppBroadcastPreviewStreamReader? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreview.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PreviewStreamReader(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastPreviewStreamReaderBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastPreviewStateChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstatechangedeventargs)
+public final class AppBroadcastPreviewStateChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastPreviewStateChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStateChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstatechangedeventargs.errorcode)
+    public var errorCode : UInt32 {
+        get { try! _default.get_ErrorCode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstatechangedeventargs.previewstate)
+    public var previewState : AppBroadcastPreviewState {
+        get { try! _default.get_PreviewState() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastPreviewStateChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastPreviewStateChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastPreviewStateChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStateChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStateChangedEventArgs>?) -> AppBroadcastPreviewStateChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastPreviewStateChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastPreviewStateChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastPreviewStateChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStateChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x5A57F2DE, Data2: 0x8DEA, Data3: 0x4E86, Data4: ( 0x90,0xAD,0x03,0xFC,0x26,0xB9,0x65,0x3C ) // 5A57F2DE-8DEA-4E86-90AD-03FC26B9653C
+    ) 
+
+    public class IAppBroadcastPreviewStateChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStateChangedEventArgs }
+
+        public func get_PreviewState() throws -> UWP.AppBroadcastPreviewState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPreviewState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PreviewState(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ErrorCode() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ErrorCode(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastPreviewStreamReader
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamreader)
+public final class AppBroadcastPreviewStreamReader : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastPreviewStreamReader
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamreader.trygetnextvideoframe)
+    public func tryGetNextVideoFrame() throws -> AppBroadcastPreviewStreamVideoFrame! {
+        try _default.TryGetNextVideoFrame()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamreader.videobitmapalphamode)
+    public var videoBitmapAlphaMode : UWP.BitmapAlphaMode {
+        get { try! _default.get_VideoBitmapAlphaMode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamreader.videobitmappixelformat)
+    public var videoBitmapPixelFormat : UWP.BitmapPixelFormat {
+        get { try! _default.get_VideoBitmapPixelFormat() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamreader.videoheight)
+    public var videoHeight : UInt32 {
+        get { try! _default.get_VideoHeight() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamreader.videostride)
+    public var videoStride : UInt32 {
+        get { try! _default.get_VideoStride() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamreader.videowidth)
+    public var videoWidth : UInt32 {
+        get { try! _default.get_VideoWidth() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamreader.videoframearrived)
+    public lazy var videoFrameArrived : Event<TypedEventHandler<AppBroadcastPreviewStreamReader?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_VideoFrameArrived($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_VideoFrameArrived($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastPreviewStreamReader Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastPreviewStreamReaderBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastPreviewStreamReader
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader>?) -> AppBroadcastPreviewStreamReader? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastPreviewStreamReaderMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastPreviewStreamReader
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastPreviewStreamReader(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader: WindowsFoundation.IID = .init(
+        Data1: 0x92228D50, Data2: 0xDB3F, Data3: 0x40A8, Data4: ( 0x8C,0xD4,0xF4,0xE3,0x71,0xDD,0xAB,0x37 ) // 92228D50-DB3F-40A8-8CD4-F4E371DDAB37
+    ) 
+
+    public class IAppBroadcastPreviewStreamReader: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader }
+
+        public func get_VideoWidth() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoWidth(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_VideoHeight() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoHeight(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_VideoStride() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoStride(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_VideoBitmapPixelFormat() throws -> UWP.BitmapPixelFormat {
+            var value: __x_ABI_CWindows_CGraphics_CImaging_CBitmapPixelFormat = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoBitmapPixelFormat(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_VideoBitmapAlphaMode() throws -> UWP.BitmapAlphaMode {
+            var value: __x_ABI_CWindows_CGraphics_CImaging_CBitmapAlphaMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoBitmapAlphaMode(pThis, &value))
+            }
+            return value
+        }
+
+        public func TryGetNextVideoFrame() throws -> UWP.AppBroadcastPreviewStreamVideoFrame? {
+            let (frame) = try ComPtrs.initialize { frameAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.TryGetNextVideoFrame(pThis, &frameAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastPreviewStreamVideoFrameBridge.from(abi: frame)
+        }
+
+        public func add_VideoFrameArrived(_ value: TypedEventHandler<UWP.AppBroadcastPreviewStreamReader?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastPreviewStreamReader_IInspectableWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_VideoFrameArrived(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_VideoFrameArrived(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_VideoFrameArrived(pThis, token))
+            }
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastPreviewStreamVideoFrame
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamvideoframe)
+public final class AppBroadcastPreviewStreamVideoFrame : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastPreviewStreamVideoFrame
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoFrame
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamvideoframe.videobuffer)
+    public var videoBuffer : UWP.AnyIBuffer! {
+        get { try! _default.get_VideoBuffer() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamvideoframe.videoheader)
+    public var videoHeader : AppBroadcastPreviewStreamVideoHeader! {
+        get { try! _default.get_VideoHeader() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastPreviewStreamVideoFrame Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastPreviewStreamVideoFrameBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastPreviewStreamVideoFrame
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoFrame
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoFrame>?) -> AppBroadcastPreviewStreamVideoFrame? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastPreviewStreamVideoFrameMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastPreviewStreamVideoFrame
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastPreviewStreamVideoFrame(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoFrame: WindowsFoundation.IID = .init(
+        Data1: 0x010FBEA1, Data2: 0x94FE, Data3: 0x4499, Data4: ( 0xB8,0xC0,0x8D,0x24,0x42,0x79,0xFB,0x12 ) // 010FBEA1-94FE-4499-B8C0-8D244279FB12
+    ) 
+
+    public class IAppBroadcastPreviewStreamVideoFrame: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoFrame }
+
+        public func get_VideoHeader() throws -> UWP.AppBroadcastPreviewStreamVideoHeader? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoHeader(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastPreviewStreamVideoHeaderBridge.from(abi: value)
+        }
+
+        public func get_VideoBuffer() throws -> UWP.AnyIBuffer? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoBuffer(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Storage_Streams.IBufferWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastPreviewStreamVideoHeader
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamvideoheader)
+public final class AppBroadcastPreviewStreamVideoHeader : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastPreviewStreamVideoHeader
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoHeader
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamvideoheader.absolutetimestamp)
+    public var absoluteTimestamp : WindowsFoundation.DateTime {
+        get { try! _default.get_AbsoluteTimestamp() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamvideoheader.duration)
+    public var duration : WindowsFoundation.TimeSpan {
+        get { try! _default.get_Duration() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamvideoheader.frameid)
+    public var frameId : UInt64 {
+        get { try! _default.get_FrameId() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastpreviewstreamvideoheader.relativetimestamp)
+    public var relativeTimestamp : WindowsFoundation.TimeSpan {
+        get { try! _default.get_RelativeTimestamp() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastPreviewStreamVideoHeader Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastPreviewStreamVideoHeaderBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastPreviewStreamVideoHeader
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoHeader
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoHeader>?) -> AppBroadcastPreviewStreamVideoHeader? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastPreviewStreamVideoHeaderMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastPreviewStreamVideoHeader
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastPreviewStreamVideoHeader(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoHeader: WindowsFoundation.IID = .init(
+        Data1: 0x8BEF6113, Data2: 0xDA84, Data3: 0x4499, Data4: ( 0xA7,0xAB,0x87,0x11,0x8C,0xB4,0xA1,0x57 ) // 8BEF6113-DA84-4499-A7AB-87118CB4A157
+    ) 
+
+    public class IAppBroadcastPreviewStreamVideoHeader: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoHeader }
+
+        public func get_AbsoluteTimestamp() throws -> WindowsFoundation.DateTime {
+            var value: __x_ABI_CWindows_CFoundation_CDateTime = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AbsoluteTimestamp(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_RelativeTimestamp() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RelativeTimestamp(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_Duration() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Duration(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_FrameId() throws -> UInt64 {
+            var value: UINT64 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastPreviewStreamVideoHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_FrameId(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastProviderSettings
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastprovidersettings)
+public final class AppBroadcastProviderSettings : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastProviderSettings
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastprovidersettings.audioencodingbitrate)
+    public var audioEncodingBitrate : UInt32 {
+        get { try! _default.get_AudioEncodingBitrate() }
+        set { try! _default.put_AudioEncodingBitrate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastprovidersettings.customvideoencodingbitrate)
+    public var customVideoEncodingBitrate : UInt32 {
+        get { try! _default.get_CustomVideoEncodingBitrate() }
+        set { try! _default.put_CustomVideoEncodingBitrate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastprovidersettings.customvideoencodingheight)
+    public var customVideoEncodingHeight : UInt32 {
+        get { try! _default.get_CustomVideoEncodingHeight() }
+        set { try! _default.put_CustomVideoEncodingHeight(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastprovidersettings.customvideoencodingwidth)
+    public var customVideoEncodingWidth : UInt32 {
+        get { try! _default.get_CustomVideoEncodingWidth() }
+        set { try! _default.put_CustomVideoEncodingWidth(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastprovidersettings.defaultbroadcasttitle)
+    public var defaultBroadcastTitle : String {
+        get { try! _default.get_DefaultBroadcastTitle() }
+        set { try! _default.put_DefaultBroadcastTitle(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastprovidersettings.videoencodingbitratemode)
+    public var videoEncodingBitrateMode : AppBroadcastVideoEncodingBitrateMode {
+        get { try! _default.get_VideoEncodingBitrateMode() }
+        set { try! _default.put_VideoEncodingBitrateMode(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastprovidersettings.videoencodingresolutionmode)
+    public var videoEncodingResolutionMode : AppBroadcastVideoEncodingResolutionMode {
+        get { try! _default.get_VideoEncodingResolutionMode() }
+        set { try! _default.put_VideoEncodingResolutionMode(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastProviderSettings Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastProviderSettingsBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastProviderSettings
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings>?) -> AppBroadcastProviderSettings? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastProviderSettingsMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastProviderSettings
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastProviderSettings(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings: WindowsFoundation.IID = .init(
+        Data1: 0xC30BDF62, Data2: 0x9948, Data3: 0x458F, Data4: ( 0xAD,0x50,0xAA,0x06,0xEC,0x03,0xDA,0x08 ) // C30BDF62-9948-458F-AD50-AA06EC03DA08
+    ) 
+
+    public class IAppBroadcastProviderSettings: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings }
+
+        public func put_DefaultBroadcastTitle(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_DefaultBroadcastTitle(pThis, _value.get()))
+            }
+        }
+
+        public func get_DefaultBroadcastTitle() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DefaultBroadcastTitle(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_AudioEncodingBitrate(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AudioEncodingBitrate(pThis, value))
+            }
+        }
+
+        public func get_AudioEncodingBitrate() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioEncodingBitrate(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CustomVideoEncodingBitrate(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CustomVideoEncodingBitrate(pThis, value))
+            }
+        }
+
+        public func get_CustomVideoEncodingBitrate() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CustomVideoEncodingBitrate(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CustomVideoEncodingHeight(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CustomVideoEncodingHeight(pThis, value))
+            }
+        }
+
+        public func get_CustomVideoEncodingHeight() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CustomVideoEncodingHeight(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CustomVideoEncodingWidth(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CustomVideoEncodingWidth(pThis, value))
+            }
+        }
+
+        public func get_CustomVideoEncodingWidth() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CustomVideoEncodingWidth(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_VideoEncodingBitrateMode(_ value: UWP.AppBroadcastVideoEncodingBitrateMode) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VideoEncodingBitrateMode(pThis, value))
+            }
+        }
+
+        public func get_VideoEncodingBitrateMode() throws -> UWP.AppBroadcastVideoEncodingBitrateMode {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastVideoEncodingBitrateMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoEncodingBitrateMode(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_VideoEncodingResolutionMode(_ value: UWP.AppBroadcastVideoEncodingResolutionMode) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VideoEncodingResolutionMode(pThis, value))
+            }
+        }
+
+        public func get_VideoEncodingResolutionMode() throws -> UWP.AppBroadcastVideoEncodingResolutionMode {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastVideoEncodingResolutionMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastProviderSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoEncodingResolutionMode(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastServices
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices)
+public final class AppBroadcastServices : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastServices
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.enterbroadcastmodeasync)
+    public func enterBroadcastModeAsync(_ plugIn: AppBroadcastPlugIn!) throws -> WindowsFoundation.AnyIAsyncOperation<UInt32>! {
+        try _default.EnterBroadcastModeAsync(plugIn)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.exitbroadcastmode)
+    public func exitBroadcastMode(_ reason: AppBroadcastExitBroadcastModeReason) throws {
+        try _default.ExitBroadcastMode(reason)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.startbroadcast)
+    public func startBroadcast() throws {
+        try _default.StartBroadcast()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.pausebroadcast)
+    public func pauseBroadcast() throws {
+        try _default.PauseBroadcast()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.resumebroadcast)
+    public func resumeBroadcast() throws {
+        try _default.ResumeBroadcast()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.startpreview)
+    public func startPreview(_ desiredSize: WindowsFoundation.Size) throws -> AppBroadcastPreview! {
+        try _default.StartPreview(desiredSize)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.broadcastlanguage)
+    public var broadcastLanguage : String {
+        get { try! _default.get_BroadcastLanguage() }
+        set { try! _default.put_BroadcastLanguage(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.broadcasttitle)
+    public var broadcastTitle : String {
+        get { try! _default.get_BroadcastTitle() }
+        set { try! _default.put_BroadcastTitle(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.cancapture)
+    public var canCapture : Bool {
+        get { try! _default.get_CanCapture() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.capturetargettype)
+    public var captureTargetType : AppBroadcastCaptureTargetType {
+        get { try! _default.get_CaptureTargetType() }
+        set { try! _default.put_CaptureTargetType(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.state)
+    public var state : AppBroadcastState! {
+        get { try! _default.get_State() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastservices.username)
+    public var userName : String {
+        get { try! _default.get_UserName() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastServices Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastServicesBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastServices
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices>?) -> AppBroadcastServices? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastServicesMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastServices
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastServices(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices: WindowsFoundation.IID = .init(
+        Data1: 0x8660B4D6, Data2: 0x969B, Data3: 0x4E3C, Data4: ( 0xAC,0x3A,0x8B,0x04,0x2E,0xE4,0xEE,0x63 ) // 8660B4D6-969B-4E3C-AC3A-8B042EE4EE63
+    ) 
+
+    public class IAppBroadcastServices: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices }
+
+        public func get_CaptureTargetType() throws -> UWP.AppBroadcastCaptureTargetType {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCaptureTargetType = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CaptureTargetType(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CaptureTargetType(_ value: UWP.AppBroadcastCaptureTargetType) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CaptureTargetType(pThis, value))
+            }
+        }
+
+        public func get_BroadcastTitle() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_BroadcastTitle(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_BroadcastTitle(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_BroadcastTitle(pThis, _value.get()))
+            }
+        }
+
+        public func get_BroadcastLanguage() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_BroadcastLanguage(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_BroadcastLanguage(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_BroadcastLanguage(pThis, _value.get()))
+            }
+        }
+
+        public func get_UserName() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_UserName(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_CanCapture() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CanCapture(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func EnterBroadcastModeAsync(_ plugIn: UWP.AppBroadcastPlugIn?) throws -> WindowsFoundation.AnyIAsyncOperation<UInt32>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.EnterBroadcastModeAsync(pThis, RawPointer(plugIn), &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1_UINT32Wrapper.unwrapFrom(abi: operation)
+        }
+
+        public func ExitBroadcastMode(_ reason: UWP.AppBroadcastExitBroadcastModeReason) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.ExitBroadcastMode(pThis, reason))
+            }
+        }
+
+        public func StartBroadcast() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.StartBroadcast(pThis))
+            }
+        }
+
+        public func PauseBroadcast() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.PauseBroadcast(pThis))
+            }
+        }
+
+        public func ResumeBroadcast() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.ResumeBroadcast(pThis))
+            }
+        }
+
+        public func StartPreview(_ desiredSize: WindowsFoundation.Size) throws -> UWP.AppBroadcastPreview? {
+            let (preview) = try ComPtrs.initialize { previewAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartPreview(pThis, .from(swift: desiredSize), &previewAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastPreviewBridge.from(abi: preview)
+        }
+
+        public func get_State() throws -> UWP.AppBroadcastState? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastServices.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_State(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastStateBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastSignInStateChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastsigninstatechangedeventargs)
+public final class AppBroadcastSignInStateChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastSignInStateChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastSignInStateChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastsigninstatechangedeventargs.result)
+    public var result : AppBroadcastSignInResult {
+        get { try! _default.get_Result() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastsigninstatechangedeventargs.signinstate)
+    public var signInState : AppBroadcastSignInState {
+        get { try! _default.get_SignInState() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastSignInStateChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastSignInStateChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastSignInStateChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastSignInStateChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastSignInStateChangedEventArgs>?) -> AppBroadcastSignInStateChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastSignInStateChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastSignInStateChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastSignInStateChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastSignInStateChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x02B692A4, Data2: 0x5919, Data3: 0x4A9E, Data4: ( 0x8D,0x5E,0xC9,0xBB,0x0D,0xD3,0x37,0x7A ) // 02B692A4-5919-4A9E-8D5E-C9BB0DD3377A
+    ) 
+
+    public class IAppBroadcastSignInStateChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastSignInStateChangedEventArgs }
+
+        public func get_SignInState() throws -> UWP.AppBroadcastSignInState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastSignInStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SignInState(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_Result() throws -> UWP.AppBroadcastSignInResult {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInResult = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastSignInStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Result(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate)
+public final class AppBroadcastState : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastState
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.restartmicrophonecapture)
+    public func restartMicrophoneCapture() throws {
+        try _default.RestartMicrophoneCapture()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.restartcameracapture)
+    public func restartCameraCapture() throws {
+        try _default.RestartCameraCapture()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.authenticationresult)
+    public var authenticationResult : UWP.WebAuthenticationResult! {
+        get { try! _default.get_AuthenticationResult() }
+        set { try! _default.put_AuthenticationResult(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.cameracaptureerror)
+    public var cameraCaptureError : UInt32 {
+        get { try! _default.get_CameraCaptureError() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.cameracapturestate)
+    public var cameraCaptureState : AppBroadcastCameraCaptureState {
+        get { try! _default.get_CameraCaptureState() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.encodedvideosize)
+    public var encodedVideoSize : WindowsFoundation.Size {
+        get { try! _default.get_EncodedVideoSize() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.iscapturetargetrunning)
+    public var isCaptureTargetRunning : Bool {
+        get { try! _default.get_IsCaptureTargetRunning() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.microphonecaptureerror)
+    public var microphoneCaptureError : UInt32 {
+        get { try! _default.get_MicrophoneCaptureError() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.microphonecapturestate)
+    public var microphoneCaptureState : AppBroadcastMicrophoneCaptureState {
+        get { try! _default.get_MicrophoneCaptureState() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.oauthcallbackuri)
+    public var oauthCallbackUri : WindowsFoundation.Uri! {
+        get { try! _default.get_OAuthCallbackUri() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.oauthrequesturi)
+    public var oauthRequestUri : WindowsFoundation.Uri! {
+        get { try! _default.get_OAuthRequestUri() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.pluginstate)
+    public var plugInState : AppBroadcastPlugInState {
+        get { try! _default.get_PlugInState() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.shouldcapturecamera)
+    public var shouldCaptureCamera : Bool {
+        get { try! _default.get_ShouldCaptureCamera() }
+        set { try! _default.put_ShouldCaptureCamera(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.shouldcapturemicrophone)
+    public var shouldCaptureMicrophone : Bool {
+        get { try! _default.get_ShouldCaptureMicrophone() }
+        set { try! _default.put_ShouldCaptureMicrophone(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.signinstate)
+    public var signInState : AppBroadcastSignInState {
+        get { try! _default.get_SignInState() }
+        set { try! _default.put_SignInState(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.streamstate)
+    public var streamState : AppBroadcastStreamState {
+        get { try! _default.get_StreamState() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.terminationreason)
+    public var terminationReason : AppBroadcastTerminationReason {
+        get { try! _default.get_TerminationReason() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.terminationreasonpluginspecific)
+    public var terminationReasonPlugInSpecific : UInt32 {
+        get { try! _default.get_TerminationReasonPlugInSpecific() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.viewercount)
+    public var viewerCount : UInt32 {
+        get { try! _default.get_ViewerCount() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.cameracapturestatechanged)
+    public lazy var cameraCaptureStateChanged : Event<TypedEventHandler<AppBroadcastState?, AppBroadcastCameraCaptureStateChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_CameraCaptureStateChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_CameraCaptureStateChanged($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.capturetargetclosed)
+    public lazy var captureTargetClosed : Event<TypedEventHandler<AppBroadcastState?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_CaptureTargetClosed($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_CaptureTargetClosed($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.microphonecapturestatechanged)
+    public lazy var microphoneCaptureStateChanged : Event<TypedEventHandler<AppBroadcastState?, AppBroadcastMicrophoneCaptureStateChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_MicrophoneCaptureStateChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_MicrophoneCaptureStateChanged($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.pluginstatechanged)
+    public lazy var plugInStateChanged : Event<TypedEventHandler<AppBroadcastState?, AppBroadcastPlugInStateChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_PlugInStateChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_PlugInStateChanged($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.streamstatechanged)
+    public lazy var streamStateChanged : Event<TypedEventHandler<AppBroadcastState?, AppBroadcastStreamStateChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_StreamStateChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_StreamStateChanged($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststate.viewercountchanged)
+    public lazy var viewerCountChanged : Event<TypedEventHandler<AppBroadcastState?, AppBroadcastViewerCountChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_ViewerCountChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_ViewerCountChanged($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastState Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastStateBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastState
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState>?) -> AppBroadcastState? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastStateMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastState
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastState(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState: WindowsFoundation.IID = .init(
+        Data1: 0xEE08056D, Data2: 0x8099, Data3: 0x4DDD, Data4: ( 0x92,0x2E,0xC5,0x6D,0xAC,0x58,0xAB,0xFB ) // EE08056D-8099-4DDD-922E-C56DAC58ABFB
+    ) 
+
+    public class IAppBroadcastState: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState }
+
+        public func get_IsCaptureTargetRunning() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsCaptureTargetRunning(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_ViewerCount() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ViewerCount(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ShouldCaptureMicrophone() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ShouldCaptureMicrophone(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_ShouldCaptureMicrophone(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ShouldCaptureMicrophone(pThis, .init(from: value)))
+            }
+        }
+
+        public func RestartMicrophoneCapture() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.RestartMicrophoneCapture(pThis))
+            }
+        }
+
+        public func get_ShouldCaptureCamera() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ShouldCaptureCamera(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_ShouldCaptureCamera(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ShouldCaptureCamera(pThis, .init(from: value)))
+            }
+        }
+
+        public func RestartCameraCapture() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.RestartCameraCapture(pThis))
+            }
+        }
+
+        public func get_EncodedVideoSize() throws -> WindowsFoundation.Size {
+            var value: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_EncodedVideoSize(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_MicrophoneCaptureState() throws -> UWP.AppBroadcastMicrophoneCaptureState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastMicrophoneCaptureState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MicrophoneCaptureState(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_MicrophoneCaptureError() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MicrophoneCaptureError(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_CameraCaptureState() throws -> UWP.AppBroadcastCameraCaptureState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastCameraCaptureState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CameraCaptureState(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_CameraCaptureError() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CameraCaptureError(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_StreamState() throws -> UWP.AppBroadcastStreamState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastStreamState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_StreamState(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_PlugInState() throws -> UWP.AppBroadcastPlugInState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastPlugInState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlugInState(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_OAuthRequestUri() throws -> WindowsFoundation.Uri? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_OAuthRequestUri(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Foundation.UriBridge.from(abi: value)
+        }
+
+        public func get_OAuthCallbackUri() throws -> WindowsFoundation.Uri? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_OAuthCallbackUri(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Foundation.UriBridge.from(abi: value)
+        }
+
+        public func get_AuthenticationResult() throws -> UWP.WebAuthenticationResult? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AuthenticationResult(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Security_Authentication_Web.WebAuthenticationResultBridge.from(abi: value)
+        }
+
+        public func put_AuthenticationResult(_ value: UWP.WebAuthenticationResult?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AuthenticationResult(pThis, RawPointer(value)))
+            }
+        }
+
+        public func put_SignInState(_ value: UWP.AppBroadcastSignInState) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SignInState(pThis, value))
+            }
+        }
+
+        public func get_SignInState() throws -> UWP.AppBroadcastSignInState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastSignInState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SignInState(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_TerminationReason() throws -> UWP.AppBroadcastTerminationReason {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastTerminationReason = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_TerminationReason(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_TerminationReasonPlugInSpecific() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_TerminationReasonPlugInSpecific(pThis, &value))
+            }
+            return value
+        }
+
+        public func add_ViewerCountChanged(_ value: TypedEventHandler<UWP.AppBroadcastState?, UWP.AppBroadcastViewerCountChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastState___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastViewerCountChangedEventArgsWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_ViewerCountChanged(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_ViewerCountChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_ViewerCountChanged(pThis, token))
+            }
+        }
+
+        public func add_MicrophoneCaptureStateChanged(_ value: TypedEventHandler<UWP.AppBroadcastState?, UWP.AppBroadcastMicrophoneCaptureStateChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastState___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastMicrophoneCaptureStateChangedEventArgsWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_MicrophoneCaptureStateChanged(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_MicrophoneCaptureStateChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_MicrophoneCaptureStateChanged(pThis, token))
+            }
+        }
+
+        public func add_CameraCaptureStateChanged(_ value: TypedEventHandler<UWP.AppBroadcastState?, UWP.AppBroadcastCameraCaptureStateChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastState___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastCameraCaptureStateChangedEventArgsWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_CameraCaptureStateChanged(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_CameraCaptureStateChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_CameraCaptureStateChanged(pThis, token))
+            }
+        }
+
+        public func add_PlugInStateChanged(_ handler: TypedEventHandler<UWP.AppBroadcastState?, UWP.AppBroadcastPlugInStateChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastState___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastPlugInStateChangedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_PlugInStateChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_PlugInStateChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_PlugInStateChanged(pThis, token))
+            }
+        }
+
+        public func add_StreamStateChanged(_ handler: TypedEventHandler<UWP.AppBroadcastState?, UWP.AppBroadcastStreamStateChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastState___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastStreamStateChangedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_StreamStateChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_StreamStateChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_StreamStateChanged(pThis, token))
+            }
+        }
+
+        public func add_CaptureTargetClosed(_ value: TypedEventHandler<UWP.AppBroadcastState?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastState_IInspectableWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_CaptureTargetClosed(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_CaptureTargetClosed(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_CaptureTargetClosed(pThis, token))
+            }
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastStreamAudioFrame
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamaudioframe)
+public final class AppBroadcastStreamAudioFrame : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastStreamAudioFrame
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioFrame
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamaudioframe.audiobuffer)
+    public var audioBuffer : UWP.AnyIBuffer! {
+        get { try! _default.get_AudioBuffer() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamaudioframe.audioheader)
+    public var audioHeader : AppBroadcastStreamAudioHeader! {
+        get { try! _default.get_AudioHeader() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastStreamAudioFrame Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastStreamAudioFrameBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastStreamAudioFrame
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioFrame
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioFrame>?) -> AppBroadcastStreamAudioFrame? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastStreamAudioFrameMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastStreamAudioFrame
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastStreamAudioFrame(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioFrame: WindowsFoundation.IID = .init(
+        Data1: 0xEFAB4AC8, Data2: 0x21BA, Data3: 0x453F, Data4: ( 0x8B,0xB7,0x5E,0x93,0x8A,0x2E,0x9A,0x74 ) // EFAB4AC8-21BA-453F-8BB7-5E938A2E9A74
+    ) 
+
+    public class IAppBroadcastStreamAudioFrame: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioFrame }
+
+        public func get_AudioHeader() throws -> UWP.AppBroadcastStreamAudioHeader? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioHeader(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastStreamAudioHeaderBridge.from(abi: value)
+        }
+
+        public func get_AudioBuffer() throws -> UWP.AnyIBuffer? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioBuffer(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Storage_Streams.IBufferWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastStreamAudioHeader
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamaudioheader)
+public final class AppBroadcastStreamAudioHeader : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastStreamAudioHeader
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioHeader
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamaudioheader.absolutetimestamp)
+    public var absoluteTimestamp : WindowsFoundation.DateTime {
+        get { try! _default.get_AbsoluteTimestamp() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamaudioheader.duration)
+    public var duration : WindowsFoundation.TimeSpan {
+        get { try! _default.get_Duration() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamaudioheader.frameid)
+    public var frameId : UInt64 {
+        get { try! _default.get_FrameId() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamaudioheader.hasdiscontinuity)
+    public var hasDiscontinuity : Bool {
+        get { try! _default.get_HasDiscontinuity() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamaudioheader.relativetimestamp)
+    public var relativeTimestamp : WindowsFoundation.TimeSpan {
+        get { try! _default.get_RelativeTimestamp() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastStreamAudioHeader Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastStreamAudioHeaderBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastStreamAudioHeader
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioHeader
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioHeader>?) -> AppBroadcastStreamAudioHeader? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastStreamAudioHeaderMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastStreamAudioHeader
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastStreamAudioHeader(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioHeader: WindowsFoundation.IID = .init(
+        Data1: 0xBF21A570, Data2: 0x6B78, Data3: 0x4216, Data4: ( 0x9F,0x07,0x5A,0xFF,0x52,0x56,0xF1,0xB7 ) // BF21A570-6B78-4216-9F07-5AFF5256F1B7
+    ) 
+
+    public class IAppBroadcastStreamAudioHeader: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioHeader }
+
+        public func get_AbsoluteTimestamp() throws -> WindowsFoundation.DateTime {
+            var value: __x_ABI_CWindows_CFoundation_CDateTime = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AbsoluteTimestamp(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_RelativeTimestamp() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RelativeTimestamp(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_Duration() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Duration(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_HasDiscontinuity() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HasDiscontinuity(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_FrameId() throws -> UInt64 {
+            var value: UINT64 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamAudioHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_FrameId(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastStreamReader
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader)
+public final class AppBroadcastStreamReader : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastStreamReader
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader.trygetnextaudioframe)
+    public func tryGetNextAudioFrame() throws -> AppBroadcastStreamAudioFrame! {
+        try _default.TryGetNextAudioFrame()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader.trygetnextvideoframe)
+    public func tryGetNextVideoFrame() throws -> AppBroadcastStreamVideoFrame! {
+        try _default.TryGetNextVideoFrame()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader.audioaacsequence)
+    public var audioAacSequence : UWP.AnyIBuffer! {
+        get { try! _default.get_AudioAacSequence() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader.audiobitrate)
+    public var audioBitrate : UInt32 {
+        get { try! _default.get_AudioBitrate() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader.audiochannels)
+    public var audioChannels : UInt32 {
+        get { try! _default.get_AudioChannels() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader.audiosamplerate)
+    public var audioSampleRate : UInt32 {
+        get { try! _default.get_AudioSampleRate() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader.videobitrate)
+    public var videoBitrate : UInt32 {
+        get { try! _default.get_VideoBitrate() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader.videoheight)
+    public var videoHeight : UInt32 {
+        get { try! _default.get_VideoHeight() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader.videowidth)
+    public var videoWidth : UInt32 {
+        get { try! _default.get_VideoWidth() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader.audioframearrived)
+    public lazy var audioFrameArrived : Event<TypedEventHandler<AppBroadcastStreamReader?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_AudioFrameArrived($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_AudioFrameArrived($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamreader.videoframearrived)
+    public lazy var videoFrameArrived : Event<TypedEventHandler<AppBroadcastStreamReader?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_VideoFrameArrived($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_VideoFrameArrived($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastStreamReader Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastStreamReaderBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastStreamReader
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader>?) -> AppBroadcastStreamReader? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastStreamReaderMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastStreamReader
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastStreamReader(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader: WindowsFoundation.IID = .init(
+        Data1: 0xB338BCF9, Data2: 0x3364, Data3: 0x4460, Data4: ( 0xB5,0xF1,0x3C,0xC2,0x79,0x6A,0x8A,0xA2 ) // B338BCF9-3364-4460-B5F1-3CC2796A8AA2
+    ) 
+
+    public class IAppBroadcastStreamReader: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader }
+
+        public func get_AudioChannels() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioChannels(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_AudioSampleRate() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioSampleRate(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_AudioAacSequence() throws -> UWP.AnyIBuffer? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioAacSequence(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Storage_Streams.IBufferWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_AudioBitrate() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioBitrate(pThis, &value))
+            }
+            return value
+        }
+
+        public func TryGetNextAudioFrame() throws -> UWP.AppBroadcastStreamAudioFrame? {
+            let (frame) = try ComPtrs.initialize { frameAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.TryGetNextAudioFrame(pThis, &frameAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastStreamAudioFrameBridge.from(abi: frame)
+        }
+
+        public func get_VideoWidth() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoWidth(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_VideoHeight() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoHeight(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_VideoBitrate() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoBitrate(pThis, &value))
+            }
+            return value
+        }
+
+        public func TryGetNextVideoFrame() throws -> UWP.AppBroadcastStreamVideoFrame? {
+            let (frame) = try ComPtrs.initialize { frameAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.TryGetNextVideoFrame(pThis, &frameAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastStreamVideoFrameBridge.from(abi: frame)
+        }
+
+        public func add_AudioFrameArrived(_ value: TypedEventHandler<UWP.AppBroadcastStreamReader?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastStreamReader_IInspectableWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_AudioFrameArrived(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_AudioFrameArrived(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_AudioFrameArrived(pThis, token))
+            }
+        }
+
+        public func add_VideoFrameArrived(_ value: TypedEventHandler<UWP.AppBroadcastStreamReader?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppBroadcastStreamReader_IInspectableWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_VideoFrameArrived(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_VideoFrameArrived(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_VideoFrameArrived(pThis, token))
+            }
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastStreamStateChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamstatechangedeventargs)
+public final class AppBroadcastStreamStateChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastStreamStateChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamStateChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamstatechangedeventargs.streamstate)
+    public var streamState : AppBroadcastStreamState {
+        get { try! _default.get_StreamState() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastStreamStateChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastStreamStateChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastStreamStateChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamStateChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamStateChangedEventArgs>?) -> AppBroadcastStreamStateChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastStreamStateChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastStreamStateChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastStreamStateChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamStateChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x5108A733, Data2: 0xD008, Data3: 0x4A89, Data4: ( 0x93,0xBE,0x58,0xAE,0xD9,0x61,0x37,0x4E ) // 5108A733-D008-4A89-93BE-58AED961374E
+    ) 
+
+    public class IAppBroadcastStreamStateChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamStateChangedEventArgs }
+
+        public func get_StreamState() throws -> UWP.AppBroadcastStreamState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppBroadcastStreamState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_StreamState(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastStreamVideoFrame
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamvideoframe)
+public final class AppBroadcastStreamVideoFrame : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastStreamVideoFrame
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoFrame
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamvideoframe.videobuffer)
+    public var videoBuffer : UWP.AnyIBuffer! {
+        get { try! _default.get_VideoBuffer() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamvideoframe.videoheader)
+    public var videoHeader : AppBroadcastStreamVideoHeader! {
+        get { try! _default.get_VideoHeader() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastStreamVideoFrame Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastStreamVideoFrameBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastStreamVideoFrame
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoFrame
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoFrame>?) -> AppBroadcastStreamVideoFrame? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastStreamVideoFrameMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastStreamVideoFrame
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastStreamVideoFrame(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoFrame: WindowsFoundation.IID = .init(
+        Data1: 0x0F97CF2B, Data2: 0xC9E4, Data3: 0x4E88, Data4: ( 0x81,0x94,0xD8,0x14,0xCB,0xD5,0x85,0xD8 ) // 0F97CF2B-C9E4-4E88-8194-D814CBD585D8
+    ) 
+
+    public class IAppBroadcastStreamVideoFrame: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoFrame }
+
+        public func get_VideoHeader() throws -> UWP.AppBroadcastStreamVideoHeader? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoHeader(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastStreamVideoHeaderBridge.from(abi: value)
+        }
+
+        public func get_VideoBuffer() throws -> UWP.AnyIBuffer? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoBuffer(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Storage_Streams.IBufferWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastStreamVideoHeader
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamvideoheader)
+public final class AppBroadcastStreamVideoHeader : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastStreamVideoHeader
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoHeader
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamvideoheader.absolutetimestamp)
+    public var absoluteTimestamp : WindowsFoundation.DateTime {
+        get { try! _default.get_AbsoluteTimestamp() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamvideoheader.duration)
+    public var duration : WindowsFoundation.TimeSpan {
+        get { try! _default.get_Duration() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamvideoheader.frameid)
+    public var frameId : UInt64 {
+        get { try! _default.get_FrameId() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamvideoheader.hasdiscontinuity)
+    public var hasDiscontinuity : Bool {
+        get { try! _default.get_HasDiscontinuity() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamvideoheader.iskeyframe)
+    public var isKeyFrame : Bool {
+        get { try! _default.get_IsKeyFrame() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcaststreamvideoheader.relativetimestamp)
+    public var relativeTimestamp : WindowsFoundation.TimeSpan {
+        get { try! _default.get_RelativeTimestamp() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastStreamVideoHeader Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastStreamVideoHeaderBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastStreamVideoHeader
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoHeader
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoHeader>?) -> AppBroadcastStreamVideoHeader? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastStreamVideoHeaderMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastStreamVideoHeader
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastStreamVideoHeader(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoHeader: WindowsFoundation.IID = .init(
+        Data1: 0x0B9EBECE, Data2: 0x7E32, Data3: 0x432D, Data4: ( 0x8C,0xA2,0x36,0xBF,0x10,0xB9,0xF4,0x62 ) // 0B9EBECE-7E32-432D-8CA2-36BF10B9F462
+    ) 
+
+    public class IAppBroadcastStreamVideoHeader: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoHeader }
+
+        public func get_AbsoluteTimestamp() throws -> WindowsFoundation.DateTime {
+            var value: __x_ABI_CWindows_CFoundation_CDateTime = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AbsoluteTimestamp(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_RelativeTimestamp() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RelativeTimestamp(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_Duration() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Duration(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_IsKeyFrame() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsKeyFrame(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_HasDiscontinuity() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HasDiscontinuity(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_FrameId() throws -> UInt64 {
+            var value: UINT64 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastStreamVideoHeader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_FrameId(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastTriggerDetails
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcasttriggerdetails)
+public final class AppBroadcastTriggerDetails : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastTriggerDetails
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastTriggerDetails
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcasttriggerdetails.backgroundservice)
+    public var backgroundService : AppBroadcastBackgroundService! {
+        get { try! _default.get_BackgroundService() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastTriggerDetails Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastTriggerDetailsBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastTriggerDetails
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastTriggerDetails
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastTriggerDetails>?) -> AppBroadcastTriggerDetails? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastTriggerDetailsMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastTriggerDetails
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastTriggerDetails(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastTriggerDetails: WindowsFoundation.IID = .init(
+        Data1: 0xDEEBAB35, Data2: 0xEC5E, Data3: 0x4D8F, Data4: ( 0xB1,0xC0,0x5D,0xA6,0xE8,0xC7,0x56,0x38 ) // DEEBAB35-EC5E-4D8F-B1C0-5DA6E8C75638
+    ) 
+
+    public class IAppBroadcastTriggerDetails: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastTriggerDetails }
+
+        public func get_BackgroundService() throws -> UWP.AppBroadcastBackgroundService? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastTriggerDetails.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_BackgroundService(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastBackgroundServiceBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AppBroadcastViewerCountChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastviewercountchangedeventargs)
+public final class AppBroadcastViewerCountChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppBroadcastViewerCountChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastViewerCountChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appbroadcastviewercountchangedeventargs.viewercount)
+    public var viewerCount : UInt32 {
+        get { try! _default.get_ViewerCount() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppBroadcastViewerCountChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppBroadcastViewerCountChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppBroadcastViewerCountChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastViewerCountChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastViewerCountChangedEventArgs>?) -> AppBroadcastViewerCountChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppBroadcastViewerCountChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppBroadcastViewerCountChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppBroadcastViewerCountChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastViewerCountChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xE6E11825, Data2: 0x5401, Data3: 0x4ADE, Data4: ( 0x8B,0xD2,0xC1,0x4E,0xCE,0xE6,0x80,0x7D ) // E6E11825-5401-4ADE-8BD2-C14ECEE6807D
+    ) 
+
+    public class IAppBroadcastViewerCountChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastViewerCountChangedEventArgs }
+
+        public func get_ViewerCount() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppBroadcastViewerCountChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ViewerCount(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppCapture
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapture)
+public final class AppCapture : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppCapture
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCapture
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static let _IAppCaptureStatics: __ABI_Windows_Media_Capture.IAppCaptureStatics = try! RoGetActivationFactory("Windows.Media.Capture.AppCapture")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapture.getforcurrentview)
+    public static func getForCurrentView() throws -> AppCapture! {
+        return try _IAppCaptureStatics.GetForCurrentView()
+    }
+
+    private static let _IAppCaptureStatics2: __ABI_Windows_Media_Capture.IAppCaptureStatics2 = try! RoGetActivationFactory("Windows.Media.Capture.AppCapture")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapture.setallowedasync)
+    public static func setAllowedAsync(_ allowed: Bool) throws -> WindowsFoundation.AnyIAsyncAction! {
+        return try _IAppCaptureStatics2.SetAllowedAsync(allowed)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapture.iscapturingaudio)
+    public var isCapturingAudio : Bool {
+        get { try! _default.get_IsCapturingAudio() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapture.iscapturingvideo)
+    public var isCapturingVideo : Bool {
+        get { try! _default.get_IsCapturingVideo() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapture.capturingchanged)
+    public lazy var capturingChanged : Event<TypedEventHandler<AppCapture?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_CapturingChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_CapturingChanged($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppCapture Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppCaptureBridge: AbiBridge {
+        public typealias SwiftProjection = AppCapture
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCapture
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppCapture>?) -> AppCapture? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppCaptureMaker: MakeFromAbi {
+    public typealias SwiftType = AppCapture
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppCapture(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCapture: WindowsFoundation.IID = .init(
+        Data1: 0x9749D453, Data2: 0xA29A, Data3: 0x45ED, Data4: ( 0x8F,0x29,0x22,0xD0,0x99,0x42,0xCF,0xF7 ) // 9749D453-A29A-45ED-8F29-22D09942CFF7
+    ) 
+
+    public class IAppCapture: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCapture }
+
+        public func get_IsCapturingAudio() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsCapturingAudio(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_IsCapturingVideo() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsCapturingVideo(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func add_CapturingChanged(_ handler: TypedEventHandler<UWP.AppCapture?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppCapture_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_CapturingChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_CapturingChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_CapturingChanged(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureStatics: WindowsFoundation.IID = .init(
+        Data1: 0xF922DD6C, Data2: 0x0A7E, Data3: 0x4E74, Data4: ( 0x8B,0x20,0x9C,0x1F,0x90,0x2D,0x08,0xA1 ) // F922DD6C-0A7E-4E74-8B20-9C1F902D08A1
+    ) 
+
+    public class IAppCaptureStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureStatics }
+
+        public func GetForCurrentView() throws -> UWP.AppCapture? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetForCurrentView(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppCaptureBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureStatics2: WindowsFoundation.IID = .init(
+        Data1: 0xB2D881D4, Data2: 0x836C, Data3: 0x4DA4, Data4: ( 0xAF,0xD7,0xFA,0xCC,0x04,0x1E,0x1C,0xF3 ) // B2D881D4-836C-4DA4-AFD7-FACC041E1CF3
+    ) 
+
+    public class IAppCaptureStatics2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureStatics2 }
+
+        public func SetAllowedAsync(_ allowed: Bool) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureStatics2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.SetAllowedAsync(pThis, .init(from: allowed), &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+}
+// MARK: - AppCaptureAlternateShortcutKeys
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys)
+public final class AppCaptureAlternateShortcutKeys : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppCaptureAlternateShortcutKeys
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.savehistoricalvideokey)
+    public var saveHistoricalVideoKey : UWP.VirtualKey {
+        get { try! _default.get_SaveHistoricalVideoKey() }
+        set { try! _default.put_SaveHistoricalVideoKey(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.savehistoricalvideokeymodifiers)
+    public var saveHistoricalVideoKeyModifiers : UWP.VirtualKeyModifiers {
+        get { try! _default.get_SaveHistoricalVideoKeyModifiers() }
+        set { try! _default.put_SaveHistoricalVideoKeyModifiers(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.takescreenshotkey)
+    public var takeScreenshotKey : UWP.VirtualKey {
+        get { try! _default.get_TakeScreenshotKey() }
+        set { try! _default.put_TakeScreenshotKey(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.takescreenshotkeymodifiers)
+    public var takeScreenshotKeyModifiers : UWP.VirtualKeyModifiers {
+        get { try! _default.get_TakeScreenshotKeyModifiers() }
+        set { try! _default.put_TakeScreenshotKeyModifiers(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglegamebarkey)
+    public var toggleGameBarKey : UWP.VirtualKey {
+        get { try! _default.get_ToggleGameBarKey() }
+        set { try! _default.put_ToggleGameBarKey(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglegamebarkeymodifiers)
+    public var toggleGameBarKeyModifiers : UWP.VirtualKeyModifiers {
+        get { try! _default.get_ToggleGameBarKeyModifiers() }
+        set { try! _default.put_ToggleGameBarKeyModifiers(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglerecordingindicatorkey)
+    public var toggleRecordingIndicatorKey : UWP.VirtualKey {
+        get { try! _default.get_ToggleRecordingIndicatorKey() }
+        set { try! _default.put_ToggleRecordingIndicatorKey(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglerecordingindicatorkeymodifiers)
+    public var toggleRecordingIndicatorKeyModifiers : UWP.VirtualKeyModifiers {
+        get { try! _default.get_ToggleRecordingIndicatorKeyModifiers() }
+        set { try! _default.put_ToggleRecordingIndicatorKeyModifiers(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglerecordingkey)
+    public var toggleRecordingKey : UWP.VirtualKey {
+        get { try! _default.get_ToggleRecordingKey() }
+        set { try! _default.put_ToggleRecordingKey(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglerecordingkeymodifiers)
+    public var toggleRecordingKeyModifiers : UWP.VirtualKeyModifiers {
+        get { try! _default.get_ToggleRecordingKeyModifiers() }
+        set { try! _default.put_ToggleRecordingKeyModifiers(newValue) }
+    }
+
+    private lazy var _IAppCaptureAlternateShortcutKeys2: __ABI_Windows_Media_Capture.IAppCaptureAlternateShortcutKeys2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglemicrophonecapturekey)
+    public var toggleMicrophoneCaptureKey : UWP.VirtualKey {
+        get { try! _IAppCaptureAlternateShortcutKeys2.get_ToggleMicrophoneCaptureKey() }
+        set { try! _IAppCaptureAlternateShortcutKeys2.put_ToggleMicrophoneCaptureKey(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglemicrophonecapturekeymodifiers)
+    public var toggleMicrophoneCaptureKeyModifiers : UWP.VirtualKeyModifiers {
+        get { try! _IAppCaptureAlternateShortcutKeys2.get_ToggleMicrophoneCaptureKeyModifiers() }
+        set { try! _IAppCaptureAlternateShortcutKeys2.put_ToggleMicrophoneCaptureKeyModifiers(newValue) }
+    }
+
+    private lazy var _IAppCaptureAlternateShortcutKeys3: __ABI_Windows_Media_Capture.IAppCaptureAlternateShortcutKeys3! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglebroadcastkey)
+    public var toggleBroadcastKey : UWP.VirtualKey {
+        get { try! _IAppCaptureAlternateShortcutKeys3.get_ToggleBroadcastKey() }
+        set { try! _IAppCaptureAlternateShortcutKeys3.put_ToggleBroadcastKey(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglebroadcastkeymodifiers)
+    public var toggleBroadcastKeyModifiers : UWP.VirtualKeyModifiers {
+        get { try! _IAppCaptureAlternateShortcutKeys3.get_ToggleBroadcastKeyModifiers() }
+        set { try! _IAppCaptureAlternateShortcutKeys3.put_ToggleBroadcastKeyModifiers(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglecameracapturekey)
+    public var toggleCameraCaptureKey : UWP.VirtualKey {
+        get { try! _IAppCaptureAlternateShortcutKeys3.get_ToggleCameraCaptureKey() }
+        set { try! _IAppCaptureAlternateShortcutKeys3.put_ToggleCameraCaptureKey(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturealternateshortcutkeys.togglecameracapturekeymodifiers)
+    public var toggleCameraCaptureKeyModifiers : UWP.VirtualKeyModifiers {
+        get { try! _IAppCaptureAlternateShortcutKeys3.get_ToggleCameraCaptureKeyModifiers() }
+        set { try! _IAppCaptureAlternateShortcutKeys3.put_ToggleCameraCaptureKeyModifiers(newValue) }
+    }
+
+    deinit {
+        _default = nil
+        _IAppCaptureAlternateShortcutKeys2 = nil
+        _IAppCaptureAlternateShortcutKeys3 = nil
+    }
+}
+
+// MARK: - AppCaptureAlternateShortcutKeys Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppCaptureAlternateShortcutKeysBridge: AbiBridge {
+        public typealias SwiftProjection = AppCaptureAlternateShortcutKeys
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys>?) -> AppCaptureAlternateShortcutKeys? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppCaptureAlternateShortcutKeysMaker: MakeFromAbi {
+    public typealias SwiftType = AppCaptureAlternateShortcutKeys
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppCaptureAlternateShortcutKeys(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys: WindowsFoundation.IID = .init(
+        Data1: 0x19E8E0EF, Data2: 0x236C, Data3: 0x40F9, Data4: ( 0xB3,0x8F,0x9B,0x7D,0xD6,0x5D,0x1C,0xCC ) // 19E8E0EF-236C-40F9-B38F-9B7DD65D1CCC
+    ) 
+
+    public class IAppCaptureAlternateShortcutKeys: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys }
+
+        public func put_ToggleGameBarKey(_ value: UWP.VirtualKey) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleGameBarKey(pThis, value))
+            }
+        }
+
+        public func get_ToggleGameBarKey() throws -> UWP.VirtualKey {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKey = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleGameBarKey(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ToggleGameBarKeyModifiers(_ value: UWP.VirtualKeyModifiers) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleGameBarKeyModifiers(pThis, value))
+            }
+        }
+
+        public func get_ToggleGameBarKeyModifiers() throws -> UWP.VirtualKeyModifiers {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKeyModifiers = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleGameBarKeyModifiers(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_SaveHistoricalVideoKey(_ value: UWP.VirtualKey) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SaveHistoricalVideoKey(pThis, value))
+            }
+        }
+
+        public func get_SaveHistoricalVideoKey() throws -> UWP.VirtualKey {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKey = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SaveHistoricalVideoKey(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_SaveHistoricalVideoKeyModifiers(_ value: UWP.VirtualKeyModifiers) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SaveHistoricalVideoKeyModifiers(pThis, value))
+            }
+        }
+
+        public func get_SaveHistoricalVideoKeyModifiers() throws -> UWP.VirtualKeyModifiers {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKeyModifiers = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SaveHistoricalVideoKeyModifiers(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ToggleRecordingKey(_ value: UWP.VirtualKey) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleRecordingKey(pThis, value))
+            }
+        }
+
+        public func get_ToggleRecordingKey() throws -> UWP.VirtualKey {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKey = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleRecordingKey(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ToggleRecordingKeyModifiers(_ value: UWP.VirtualKeyModifiers) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleRecordingKeyModifiers(pThis, value))
+            }
+        }
+
+        public func get_ToggleRecordingKeyModifiers() throws -> UWP.VirtualKeyModifiers {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKeyModifiers = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleRecordingKeyModifiers(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_TakeScreenshotKey(_ value: UWP.VirtualKey) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_TakeScreenshotKey(pThis, value))
+            }
+        }
+
+        public func get_TakeScreenshotKey() throws -> UWP.VirtualKey {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKey = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_TakeScreenshotKey(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_TakeScreenshotKeyModifiers(_ value: UWP.VirtualKeyModifiers) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_TakeScreenshotKeyModifiers(pThis, value))
+            }
+        }
+
+        public func get_TakeScreenshotKeyModifiers() throws -> UWP.VirtualKeyModifiers {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKeyModifiers = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_TakeScreenshotKeyModifiers(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ToggleRecordingIndicatorKey(_ value: UWP.VirtualKey) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleRecordingIndicatorKey(pThis, value))
+            }
+        }
+
+        public func get_ToggleRecordingIndicatorKey() throws -> UWP.VirtualKey {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKey = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleRecordingIndicatorKey(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ToggleRecordingIndicatorKeyModifiers(_ value: UWP.VirtualKeyModifiers) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleRecordingIndicatorKeyModifiers(pThis, value))
+            }
+        }
+
+        public func get_ToggleRecordingIndicatorKeyModifiers() throws -> UWP.VirtualKeyModifiers {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKeyModifiers = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleRecordingIndicatorKeyModifiers(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys2: WindowsFoundation.IID = .init(
+        Data1: 0xC3669090, Data2: 0xDD17, Data3: 0x47F0, Data4: ( 0x95,0xE5,0xCE,0x42,0x28,0x6C,0xF3,0x38 ) // C3669090-DD17-47F0-95E5-CE42286CF338
+    ) 
+
+    public class IAppCaptureAlternateShortcutKeys2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys2 }
+
+        public func put_ToggleMicrophoneCaptureKey(_ value: UWP.VirtualKey) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleMicrophoneCaptureKey(pThis, value))
+            }
+        }
+
+        public func get_ToggleMicrophoneCaptureKey() throws -> UWP.VirtualKey {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKey = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleMicrophoneCaptureKey(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ToggleMicrophoneCaptureKeyModifiers(_ value: UWP.VirtualKeyModifiers) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleMicrophoneCaptureKeyModifiers(pThis, value))
+            }
+        }
+
+        public func get_ToggleMicrophoneCaptureKeyModifiers() throws -> UWP.VirtualKeyModifiers {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKeyModifiers = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleMicrophoneCaptureKeyModifiers(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys3: WindowsFoundation.IID = .init(
+        Data1: 0x7B81448C, Data2: 0x418E, Data3: 0x469C, Data4: ( 0xA4,0x9A,0x45,0xB5,0x97,0xC8,0x26,0xB6 ) // 7B81448C-418E-469C-A49A-45B597C826B6
+    ) 
+
+    public class IAppCaptureAlternateShortcutKeys3: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys3 }
+
+        public func put_ToggleCameraCaptureKey(_ value: UWP.VirtualKey) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleCameraCaptureKey(pThis, value))
+            }
+        }
+
+        public func get_ToggleCameraCaptureKey() throws -> UWP.VirtualKey {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKey = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleCameraCaptureKey(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ToggleCameraCaptureKeyModifiers(_ value: UWP.VirtualKeyModifiers) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleCameraCaptureKeyModifiers(pThis, value))
+            }
+        }
+
+        public func get_ToggleCameraCaptureKeyModifiers() throws -> UWP.VirtualKeyModifiers {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKeyModifiers = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleCameraCaptureKeyModifiers(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ToggleBroadcastKey(_ value: UWP.VirtualKey) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleBroadcastKey(pThis, value))
+            }
+        }
+
+        public func get_ToggleBroadcastKey() throws -> UWP.VirtualKey {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKey = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleBroadcastKey(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ToggleBroadcastKeyModifiers(_ value: UWP.VirtualKeyModifiers) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ToggleBroadcastKeyModifiers(pThis, value))
+            }
+        }
+
+        public func get_ToggleBroadcastKeyModifiers() throws -> UWP.VirtualKeyModifiers {
+            var value: __x_ABI_CWindows_CSystem_CVirtualKeyModifiers = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureAlternateShortcutKeys3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ToggleBroadcastKeyModifiers(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppCaptureDurationGeneratedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturedurationgeneratedeventargs)
+public final class AppCaptureDurationGeneratedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppCaptureDurationGeneratedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureDurationGeneratedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturedurationgeneratedeventargs.duration)
+    public var duration : WindowsFoundation.TimeSpan {
+        get { try! _default.get_Duration() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppCaptureDurationGeneratedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppCaptureDurationGeneratedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppCaptureDurationGeneratedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureDurationGeneratedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppCaptureDurationGeneratedEventArgs>?) -> AppCaptureDurationGeneratedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppCaptureDurationGeneratedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppCaptureDurationGeneratedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppCaptureDurationGeneratedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureDurationGeneratedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xC1F5563B, Data2: 0xFFA1, Data3: 0x44C9, Data4: ( 0x97,0x5F,0x27,0xFB,0xEB,0x55,0x3B,0x35 ) // C1F5563B-FFA1-44C9-975F-27FBEB553B35
+    ) 
+
+    public class IAppCaptureDurationGeneratedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureDurationGeneratedEventArgs }
+
+        public func get_Duration() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureDurationGeneratedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Duration(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AppCaptureFileGeneratedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturefilegeneratedeventargs)
+public final class AppCaptureFileGeneratedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppCaptureFileGeneratedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureFileGeneratedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturefilegeneratedeventargs.file)
+    public var file : UWP.StorageFile! {
+        get { try! _default.get_File() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppCaptureFileGeneratedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppCaptureFileGeneratedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppCaptureFileGeneratedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureFileGeneratedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppCaptureFileGeneratedEventArgs>?) -> AppCaptureFileGeneratedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppCaptureFileGeneratedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppCaptureFileGeneratedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppCaptureFileGeneratedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureFileGeneratedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x4189FBF4, Data2: 0x465E, Data3: 0x45BF, Data4: ( 0x90,0x7F,0x16,0x5B,0x3F,0xB2,0x37,0x58 ) // 4189FBF4-465E-45BF-907F-165B3FB23758
+    ) 
+
+    public class IAppCaptureFileGeneratedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureFileGeneratedEventArgs }
+
+        public func get_File() throws -> UWP.StorageFile? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureFileGeneratedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_File(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Storage.StorageFileBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AppCaptureManager
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemanager)
+public final class AppCaptureManager {
+    private static let _IAppCaptureManagerStatics: __ABI_Windows_Media_Capture.IAppCaptureManagerStatics = try! RoGetActivationFactory("Windows.Media.Capture.AppCaptureManager")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemanager.getcurrentsettings)
+    public static func getCurrentSettings() throws -> AppCaptureSettings! {
+        return try _IAppCaptureManagerStatics.GetCurrentSettings()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemanager.applysettings)
+    public static func applySettings(_ appCaptureSettings: AppCaptureSettings!) throws {
+        try _IAppCaptureManagerStatics.ApplySettings(appCaptureSettings)
+    }
+
+}
+
+// MARK: - AppCaptureManager Internals
+
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureManagerStatics: WindowsFoundation.IID = .init(
+        Data1: 0x7D9E3EA7, Data2: 0x6282, Data3: 0x4735, Data4: ( 0x8D,0x4E,0xAA,0x45,0xF9,0x0F,0x67,0x23 ) // 7D9E3EA7-6282-4735-8D4E-AA45F90F6723
+    ) 
+
+    public class IAppCaptureManagerStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureManagerStatics }
+
+        public func GetCurrentSettings() throws -> UWP.AppCaptureSettings? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureManagerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetCurrentSettings(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppCaptureSettingsBridge.from(abi: value)
+        }
+
+        public func ApplySettings(_ appCaptureSettings: UWP.AppCaptureSettings?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureManagerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.ApplySettings(pThis, RawPointer(appCaptureSettings)))
+            }
+        }
+
+    }
+
+}
+// MARK: - AppCaptureMetadataWriter
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter)
+public final class AppCaptureMetadataWriter : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppCaptureMetadataWriter
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Windows.Media.Capture.AppCaptureMetadataWriter")
+    override public init() {
+        super.init(try! Self._defaultFactory.ActivateInstance())
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter.addstringevent)
+    public func addStringEvent(_ name: String, _ value: String, _ priority: AppCaptureMetadataPriority) throws {
+        try _default.AddStringEvent(name, value, priority)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter.addint32event)
+    public func addInt32Event(_ name: String, _ value: Int32, _ priority: AppCaptureMetadataPriority) throws {
+        try _default.AddInt32Event(name, value, priority)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter.adddoubleevent)
+    public func addDoubleEvent(_ name: String, _ value: Double, _ priority: AppCaptureMetadataPriority) throws {
+        try _default.AddDoubleEvent(name, value, priority)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter.startstringstate)
+    public func startStringState(_ name: String, _ value: String, _ priority: AppCaptureMetadataPriority) throws {
+        try _default.StartStringState(name, value, priority)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter.startint32state)
+    public func startInt32State(_ name: String, _ value: Int32, _ priority: AppCaptureMetadataPriority) throws {
+        try _default.StartInt32State(name, value, priority)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter.startdoublestate)
+    public func startDoubleState(_ name: String, _ value: Double, _ priority: AppCaptureMetadataPriority) throws {
+        try _default.StartDoubleState(name, value, priority)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter.stopstate)
+    public func stopState(_ name: String) throws {
+        try _default.StopState(name)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter.stopallstates)
+    public func stopAllStates() throws {
+        try _default.StopAllStates()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter.remainingstoragebytesavailable)
+    public var remainingStorageBytesAvailable : UInt64 {
+        get { try! _default.get_RemainingStorageBytesAvailable() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter.metadatapurged)
+    public lazy var metadataPurged : Event<TypedEventHandler<AppCaptureMetadataWriter?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_MetadataPurged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_MetadataPurged($0)
+       }
+      )
+    }()
+
+    private lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemetadatawriter.close)
+    public func close() throws {
+        try _IClosable.Close()
+    }
+
+    deinit {
+        _default = nil
+        _IClosable = nil
+    }
+}
+
+// MARK: - AppCaptureMetadataWriter Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppCaptureMetadataWriterBridge: AbiBridge {
+        public typealias SwiftProjection = AppCaptureMetadataWriter
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter>?) -> AppCaptureMetadataWriter? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppCaptureMetadataWriterMaker: MakeFromAbi {
+    public typealias SwiftType = AppCaptureMetadataWriter
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppCaptureMetadataWriter(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter: WindowsFoundation.IID = .init(
+        Data1: 0xE0CE4877, Data2: 0x9AAF, Data3: 0x46B4, Data4: ( 0xAD,0x31,0x6A,0x60,0xB4,0x41,0xC7,0x80 ) // E0CE4877-9AAF-46B4-AD31-6A60B441C780
+    ) 
+
+    public class IAppCaptureMetadataWriter: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter }
+
+        public func AddStringEvent(_ name: String, _ value: String, _ priority: UWP.AppCaptureMetadataPriority) throws {
+            let _name = try! HString(name)
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.AddStringEvent(pThis, _name.get(), _value.get(), priority))
+            }
+        }
+
+        public func AddInt32Event(_ name: String, _ value: Int32, _ priority: UWP.AppCaptureMetadataPriority) throws {
+            let _name = try! HString(name)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.AddInt32Event(pThis, _name.get(), value, priority))
+            }
+        }
+
+        public func AddDoubleEvent(_ name: String, _ value: Double, _ priority: UWP.AppCaptureMetadataPriority) throws {
+            let _name = try! HString(name)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.AddDoubleEvent(pThis, _name.get(), value, priority))
+            }
+        }
+
+        public func StartStringState(_ name: String, _ value: String, _ priority: UWP.AppCaptureMetadataPriority) throws {
+            let _name = try! HString(name)
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.StartStringState(pThis, _name.get(), _value.get(), priority))
+            }
+        }
+
+        public func StartInt32State(_ name: String, _ value: Int32, _ priority: UWP.AppCaptureMetadataPriority) throws {
+            let _name = try! HString(name)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.StartInt32State(pThis, _name.get(), value, priority))
+            }
+        }
+
+        public func StartDoubleState(_ name: String, _ value: Double, _ priority: UWP.AppCaptureMetadataPriority) throws {
+            let _name = try! HString(name)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.StartDoubleState(pThis, _name.get(), value, priority))
+            }
+        }
+
+        public func StopState(_ name: String) throws {
+            let _name = try! HString(name)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.StopState(pThis, _name.get()))
+            }
+        }
+
+        public func StopAllStates() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.StopAllStates(pThis))
+            }
+        }
+
+        public func get_RemainingStorageBytesAvailable() throws -> UInt64 {
+            var value: UINT64 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RemainingStorageBytesAvailable(pThis, &value))
+            }
+            return value
+        }
+
+        public func add_MetadataPurged(_ handler: TypedEventHandler<UWP.AppCaptureMetadataWriter?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppCaptureMetadataWriter_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_MetadataPurged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_MetadataPurged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMetadataWriter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_MetadataPurged(pThis, token))
+            }
+        }
+
+    }
+
+}
+// MARK: - AppCaptureMicrophoneCaptureStateChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemicrophonecapturestatechangedeventargs)
+public final class AppCaptureMicrophoneCaptureStateChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppCaptureMicrophoneCaptureStateChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMicrophoneCaptureStateChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemicrophonecapturestatechangedeventargs.errorcode)
+    public var errorCode : UInt32 {
+        get { try! _default.get_ErrorCode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturemicrophonecapturestatechangedeventargs.state)
+    public var state : AppCaptureMicrophoneCaptureState {
+        get { try! _default.get_State() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppCaptureMicrophoneCaptureStateChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppCaptureMicrophoneCaptureStateChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppCaptureMicrophoneCaptureStateChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMicrophoneCaptureStateChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMicrophoneCaptureStateChangedEventArgs>?) -> AppCaptureMicrophoneCaptureStateChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppCaptureMicrophoneCaptureStateChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppCaptureMicrophoneCaptureStateChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppCaptureMicrophoneCaptureStateChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMicrophoneCaptureStateChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x324D249E, Data2: 0x45BC, Data3: 0x4C35, Data4: ( 0xBC,0x35,0xE4,0x69,0xFC,0x7A,0x69,0xE0 ) // 324D249E-45BC-4C35-BC35-E469FC7A69E0
+    ) 
+
+    public class IAppCaptureMicrophoneCaptureStateChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMicrophoneCaptureStateChangedEventArgs }
+
+        public func get_State() throws -> UWP.AppCaptureMicrophoneCaptureState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppCaptureMicrophoneCaptureState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMicrophoneCaptureStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_State(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ErrorCode() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureMicrophoneCaptureStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ErrorCode(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppCaptureRecordOperation
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordoperation)
+public final class AppCaptureRecordOperation : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppCaptureRecordOperation
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordoperation.stoprecording)
+    public func stopRecording() throws {
+        try _default.StopRecording()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordoperation.duration)
+    public var duration : WindowsFoundation.TimeSpan? {
+        get { try! _default.get_Duration() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordoperation.errorcode)
+    public var errorCode : UInt32? {
+        get { try! _default.get_ErrorCode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordoperation.file)
+    public var file : UWP.StorageFile! {
+        get { try! _default.get_File() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordoperation.isfiletruncated)
+    public var isFileTruncated : Bool? {
+        get { try! _default.get_IsFileTruncated() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordoperation.state)
+    public var state : AppCaptureRecordingState {
+        get { try! _default.get_State() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordoperation.durationgenerated)
+    public lazy var durationGenerated : Event<TypedEventHandler<AppCaptureRecordOperation?, AppCaptureDurationGeneratedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_DurationGenerated($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_DurationGenerated($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordoperation.filegenerated)
+    public lazy var fileGenerated : Event<TypedEventHandler<AppCaptureRecordOperation?, AppCaptureFileGeneratedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_FileGenerated($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_FileGenerated($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordoperation.statechanged)
+    public lazy var stateChanged : Event<TypedEventHandler<AppCaptureRecordOperation?, AppCaptureRecordingStateChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_StateChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_StateChanged($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppCaptureRecordOperation Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppCaptureRecordOperationBridge: AbiBridge {
+        public typealias SwiftProjection = AppCaptureRecordOperation
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation>?) -> AppCaptureRecordOperation? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppCaptureRecordOperationMaker: MakeFromAbi {
+    public typealias SwiftType = AppCaptureRecordOperation
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppCaptureRecordOperation(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation: WindowsFoundation.IID = .init(
+        Data1: 0xC66020A9, Data2: 0x1538, Data3: 0x495C, Data4: ( 0x9B,0xBB,0x2B,0xA8,0x70,0xEC,0x58,0x61 ) // C66020A9-1538-495C-9BBB-2BA870EC5861
+    ) 
+
+    public class IAppCaptureRecordOperation: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation }
+
+        public func StopRecording() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.StopRecording(pThis))
+            }
+        }
+
+        public func get_State() throws -> UWP.AppCaptureRecordingState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppCaptureRecordingState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_State(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ErrorCode() throws -> UInt32? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ErrorCode(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_UINT32Wrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_Duration() throws -> WindowsFoundation.TimeSpan? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Duration(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1___x_ABI_CWindows__CFoundation__CTimeSpanWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_File() throws -> UWP.StorageFile? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_File(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Storage.StorageFileBridge.from(abi: value)
+        }
+
+        public func get_IsFileTruncated() throws -> Bool? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsFileTruncated(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_booleanWrapper.unwrapFrom(abi: value)
+        }
+
+        public func add_StateChanged(_ value: TypedEventHandler<UWP.AppCaptureRecordOperation?, UWP.AppCaptureRecordingStateChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppCaptureRecordOperation___x_ABI_CWindows__CMedia__CCapture__CAppCaptureRecordingStateChangedEventArgsWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_StateChanged(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_StateChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_StateChanged(pThis, token))
+            }
+        }
+
+        public func add_DurationGenerated(_ value: TypedEventHandler<UWP.AppCaptureRecordOperation?, UWP.AppCaptureDurationGeneratedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppCaptureRecordOperation___x_ABI_CWindows__CMedia__CCapture__CAppCaptureDurationGeneratedEventArgsWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_DurationGenerated(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_DurationGenerated(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_DurationGenerated(pThis, token))
+            }
+        }
+
+        public func add_FileGenerated(_ value: TypedEventHandler<UWP.AppCaptureRecordOperation?, UWP.AppCaptureFileGeneratedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppCaptureRecordOperation___x_ABI_CWindows__CMedia__CCapture__CAppCaptureFileGeneratedEventArgsWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_FileGenerated(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_FileGenerated(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordOperation.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_FileGenerated(pThis, token))
+            }
+        }
+
+    }
+
+}
+// MARK: - AppCaptureRecordingStateChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordingstatechangedeventargs)
+public final class AppCaptureRecordingStateChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppCaptureRecordingStateChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordingStateChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordingstatechangedeventargs.errorcode)
+    public var errorCode : UInt32 {
+        get { try! _default.get_ErrorCode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturerecordingstatechangedeventargs.state)
+    public var state : AppCaptureRecordingState {
+        get { try! _default.get_State() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppCaptureRecordingStateChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppCaptureRecordingStateChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = AppCaptureRecordingStateChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordingStateChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordingStateChangedEventArgs>?) -> AppCaptureRecordingStateChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppCaptureRecordingStateChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = AppCaptureRecordingStateChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppCaptureRecordingStateChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordingStateChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x24FC8712, Data2: 0xE305, Data3: 0x490D, Data4: ( 0xB4,0x15,0x6B,0x1C,0x90,0x49,0x73,0x6B ) // 24FC8712-E305-490D-B415-6B1C9049736B
+    ) 
+
+    public class IAppCaptureRecordingStateChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordingStateChangedEventArgs }
+
+        public func get_State() throws -> UWP.AppCaptureRecordingState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppCaptureRecordingState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordingStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_State(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ErrorCode() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureRecordingStateChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ErrorCode(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - AppCaptureServices
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcaptureservices)
+public final class AppCaptureServices : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppCaptureServices
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureServices
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcaptureservices.record)
+    public func record() throws -> AppCaptureRecordOperation! {
+        try _default.Record()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcaptureservices.recordtimespan)
+    public func recordTimeSpan(_ startTime: WindowsFoundation.DateTime, _ duration: WindowsFoundation.TimeSpan) throws -> AppCaptureRecordOperation! {
+        try _default.RecordTimeSpan(startTime, duration)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcaptureservices.cancapture)
+    public var canCapture : Bool {
+        get { try! _default.get_CanCapture() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcaptureservices.state)
+    public var state : AppCaptureState! {
+        get { try! _default.get_State() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppCaptureServices Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppCaptureServicesBridge: AbiBridge {
+        public typealias SwiftProjection = AppCaptureServices
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureServices
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppCaptureServices>?) -> AppCaptureServices? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppCaptureServicesMaker: MakeFromAbi {
+    public typealias SwiftType = AppCaptureServices
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppCaptureServices(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureServices: WindowsFoundation.IID = .init(
+        Data1: 0x44FEC0B5, Data2: 0x34F5, Data3: 0x4F18, Data4: ( 0xAE,0x8C,0xB9,0x12,0x3A,0xBB,0xFC,0x0D ) // 44FEC0B5-34F5-4F18-AE8C-B9123ABBFC0D
+    ) 
+
+    public class IAppCaptureServices: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureServices }
+
+        public func Record() throws -> UWP.AppCaptureRecordOperation? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureServices.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.Record(pThis, &operationAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppCaptureRecordOperationBridge.from(abi: operation)
+        }
+
+        public func RecordTimeSpan(_ startTime: WindowsFoundation.DateTime, _ duration: WindowsFoundation.TimeSpan) throws -> UWP.AppCaptureRecordOperation? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureServices.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.RecordTimeSpan(pThis, .from(swift: startTime), .from(swift: duration), &operationAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppCaptureRecordOperationBridge.from(abi: operation)
+        }
+
+        public func get_CanCapture() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CanCapture(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_State() throws -> UWP.AppCaptureState? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureServices.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_State(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppCaptureStateBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AppCaptureSettings
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings)
+public final class AppCaptureSettings : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppCaptureSettings
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.appcapturedestinationfolder)
+    public var appCaptureDestinationFolder : UWP.StorageFolder! {
+        get { try! _default.get_AppCaptureDestinationFolder() }
+        set { try! _default.put_AppCaptureDestinationFolder(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.audioencodingbitrate)
+    public var audioEncodingBitrate : UInt32 {
+        get { try! _default.get_AudioEncodingBitrate() }
+        set { try! _default.put_AudioEncodingBitrate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.customvideoencodingbitrate)
+    public var customVideoEncodingBitrate : UInt32 {
+        get { try! _default.get_CustomVideoEncodingBitrate() }
+        set { try! _default.put_CustomVideoEncodingBitrate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.customvideoencodingheight)
+    public var customVideoEncodingHeight : UInt32 {
+        get { try! _default.get_CustomVideoEncodingHeight() }
+        set { try! _default.put_CustomVideoEncodingHeight(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.customvideoencodingwidth)
+    public var customVideoEncodingWidth : UInt32 {
+        get { try! _default.get_CustomVideoEncodingWidth() }
+        set { try! _default.put_CustomVideoEncodingWidth(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.hashardwareencoder)
+    public var hasHardwareEncoder : Bool {
+        get { try! _default.get_HasHardwareEncoder() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.historicalbufferlength)
+    public var historicalBufferLength : UInt32 {
+        get { try! _default.get_HistoricalBufferLength() }
+        set { try! _default.put_HistoricalBufferLength(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.historicalbufferlengthunit)
+    public var historicalBufferLengthUnit : AppCaptureHistoricalBufferLengthUnit {
+        get { try! _default.get_HistoricalBufferLengthUnit() }
+        set { try! _default.put_HistoricalBufferLengthUnit(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.isappcaptureenabled)
+    public var isAppCaptureEnabled : Bool {
+        get { try! _default.get_IsAppCaptureEnabled() }
+        set { try! _default.put_IsAppCaptureEnabled(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.isaudiocaptureenabled)
+    public var isAudioCaptureEnabled : Bool {
+        get { try! _default.get_IsAudioCaptureEnabled() }
+        set { try! _default.put_IsAudioCaptureEnabled(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.iscpuconstrained)
+    public var isCpuConstrained : Bool {
+        get { try! _default.get_IsCpuConstrained() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.isdisabledbypolicy)
+    public var isDisabledByPolicy : Bool {
+        get { try! _default.get_IsDisabledByPolicy() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.ishistoricalcaptureenabled)
+    public var isHistoricalCaptureEnabled : Bool {
+        get { try! _default.get_IsHistoricalCaptureEnabled() }
+        set { try! _default.put_IsHistoricalCaptureEnabled(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.ishistoricalcaptureonbatteryallowed)
+    public var isHistoricalCaptureOnBatteryAllowed : Bool {
+        get { try! _default.get_IsHistoricalCaptureOnBatteryAllowed() }
+        set { try! _default.put_IsHistoricalCaptureOnBatteryAllowed(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.ishistoricalcaptureonwirelessdisplayallowed)
+    public var isHistoricalCaptureOnWirelessDisplayAllowed : Bool {
+        get { try! _default.get_IsHistoricalCaptureOnWirelessDisplayAllowed() }
+        set { try! _default.put_IsHistoricalCaptureOnWirelessDisplayAllowed(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.ismemoryconstrained)
+    public var isMemoryConstrained : Bool {
+        get { try! _default.get_IsMemoryConstrained() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.maximumrecordlength)
+    public var maximumRecordLength : WindowsFoundation.TimeSpan {
+        get { try! _default.get_MaximumRecordLength() }
+        set { try! _default.put_MaximumRecordLength(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.screenshotdestinationfolder)
+    public var screenshotDestinationFolder : UWP.StorageFolder! {
+        get { try! _default.get_ScreenshotDestinationFolder() }
+        set { try! _default.put_ScreenshotDestinationFolder(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.videoencodingbitratemode)
+    public var videoEncodingBitrateMode : AppCaptureVideoEncodingBitrateMode {
+        get { try! _default.get_VideoEncodingBitrateMode() }
+        set { try! _default.put_VideoEncodingBitrateMode(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.videoencodingresolutionmode)
+    public var videoEncodingResolutionMode : AppCaptureVideoEncodingResolutionMode {
+        get { try! _default.get_VideoEncodingResolutionMode() }
+        set { try! _default.put_VideoEncodingResolutionMode(newValue) }
+    }
+
+    private lazy var _IAppCaptureSettings2: __ABI_Windows_Media_Capture.IAppCaptureSettings2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.alternateshortcutkeys)
+    public var alternateShortcutKeys : AppCaptureAlternateShortcutKeys! {
+        get { try! _IAppCaptureSettings2.get_AlternateShortcutKeys() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.isgpuconstrained)
+    public var isGpuConstrained : Bool {
+        get { try! _IAppCaptureSettings2.get_IsGpuConstrained() }
+    }
+
+    private lazy var _IAppCaptureSettings3: __ABI_Windows_Media_Capture.IAppCaptureSettings3! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.ismicrophonecaptureenabled)
+    public var isMicrophoneCaptureEnabled : Bool {
+        get { try! _IAppCaptureSettings3.get_IsMicrophoneCaptureEnabled() }
+        set { try! _IAppCaptureSettings3.put_IsMicrophoneCaptureEnabled(newValue) }
+    }
+
+    private lazy var _IAppCaptureSettings4: __ABI_Windows_Media_Capture.IAppCaptureSettings4! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.ismicrophonecaptureenabledbydefault)
+    public var isMicrophoneCaptureEnabledByDefault : Bool {
+        get { try! _IAppCaptureSettings4.get_IsMicrophoneCaptureEnabledByDefault() }
+        set { try! _IAppCaptureSettings4.put_IsMicrophoneCaptureEnabledByDefault(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.microphonegain)
+    public var microphoneGain : Double {
+        get { try! _IAppCaptureSettings4.get_MicrophoneGain() }
+        set { try! _IAppCaptureSettings4.put_MicrophoneGain(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.systemaudiogain)
+    public var systemAudioGain : Double {
+        get { try! _IAppCaptureSettings4.get_SystemAudioGain() }
+        set { try! _IAppCaptureSettings4.put_SystemAudioGain(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.videoencodingframeratemode)
+    public var videoEncodingFrameRateMode : AppCaptureVideoEncodingFrameRateMode {
+        get { try! _IAppCaptureSettings4.get_VideoEncodingFrameRateMode() }
+        set { try! _IAppCaptureSettings4.put_VideoEncodingFrameRateMode(newValue) }
+    }
+
+    private lazy var _IAppCaptureSettings5: __ABI_Windows_Media_Capture.IAppCaptureSettings5! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.iscursorimagecaptureenabled)
+    public var isCursorImageCaptureEnabled : Bool {
+        get { try! _IAppCaptureSettings5.get_IsCursorImageCaptureEnabled() }
+        set { try! _IAppCaptureSettings5.put_IsCursorImageCaptureEnabled(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturesettings.isechocancellationenabled)
+    public var isEchoCancellationEnabled : Bool {
+        get { try! _IAppCaptureSettings5.get_IsEchoCancellationEnabled() }
+        set { try! _IAppCaptureSettings5.put_IsEchoCancellationEnabled(newValue) }
+    }
+
+    deinit {
+        _default = nil
+        _IAppCaptureSettings2 = nil
+        _IAppCaptureSettings3 = nil
+        _IAppCaptureSettings4 = nil
+        _IAppCaptureSettings5 = nil
+    }
+}
+
+// MARK: - AppCaptureSettings Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppCaptureSettingsBridge: AbiBridge {
+        public typealias SwiftProjection = AppCaptureSettings
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings>?) -> AppCaptureSettings? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppCaptureSettingsMaker: MakeFromAbi {
+    public typealias SwiftType = AppCaptureSettings
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppCaptureSettings(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings: WindowsFoundation.IID = .init(
+        Data1: 0x14683A86, Data2: 0x8807, Data3: 0x48D3, Data4: ( 0x88,0x3A,0x97,0x0E,0xE4,0x53,0x2A,0x39 ) // 14683A86-8807-48D3-883A-970EE4532A39
+    ) 
+
+    public class IAppCaptureSettings: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings }
+
+        public func put_AppCaptureDestinationFolder(_ value: UWP.StorageFolder?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AppCaptureDestinationFolder(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_AppCaptureDestinationFolder() throws -> UWP.StorageFolder? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AppCaptureDestinationFolder(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Storage.StorageFolderBridge.from(abi: value)
+        }
+
+        public func put_AudioEncodingBitrate(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AudioEncodingBitrate(pThis, value))
+            }
+        }
+
+        public func get_AudioEncodingBitrate() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioEncodingBitrate(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_IsAudioCaptureEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsAudioCaptureEnabled(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsAudioCaptureEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsAudioCaptureEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_CustomVideoEncodingBitrate(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CustomVideoEncodingBitrate(pThis, value))
+            }
+        }
+
+        public func get_CustomVideoEncodingBitrate() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CustomVideoEncodingBitrate(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CustomVideoEncodingHeight(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CustomVideoEncodingHeight(pThis, value))
+            }
+        }
+
+        public func get_CustomVideoEncodingHeight() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CustomVideoEncodingHeight(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CustomVideoEncodingWidth(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CustomVideoEncodingWidth(pThis, value))
+            }
+        }
+
+        public func get_CustomVideoEncodingWidth() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CustomVideoEncodingWidth(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_HistoricalBufferLength(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HistoricalBufferLength(pThis, value))
+            }
+        }
+
+        public func get_HistoricalBufferLength() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HistoricalBufferLength(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_HistoricalBufferLengthUnit(_ value: UWP.AppCaptureHistoricalBufferLengthUnit) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HistoricalBufferLengthUnit(pThis, value))
+            }
+        }
+
+        public func get_HistoricalBufferLengthUnit() throws -> UWP.AppCaptureHistoricalBufferLengthUnit {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppCaptureHistoricalBufferLengthUnit = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HistoricalBufferLengthUnit(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_IsHistoricalCaptureEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsHistoricalCaptureEnabled(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsHistoricalCaptureEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsHistoricalCaptureEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsHistoricalCaptureOnBatteryAllowed(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsHistoricalCaptureOnBatteryAllowed(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsHistoricalCaptureOnBatteryAllowed() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsHistoricalCaptureOnBatteryAllowed(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsHistoricalCaptureOnWirelessDisplayAllowed(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsHistoricalCaptureOnWirelessDisplayAllowed(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsHistoricalCaptureOnWirelessDisplayAllowed() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsHistoricalCaptureOnWirelessDisplayAllowed(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_MaximumRecordLength(_ value: WindowsFoundation.TimeSpan) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MaximumRecordLength(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_MaximumRecordLength() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaximumRecordLength(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_ScreenshotDestinationFolder(_ value: UWP.StorageFolder?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ScreenshotDestinationFolder(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_ScreenshotDestinationFolder() throws -> UWP.StorageFolder? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ScreenshotDestinationFolder(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Storage.StorageFolderBridge.from(abi: value)
+        }
+
+        public func put_VideoEncodingBitrateMode(_ value: UWP.AppCaptureVideoEncodingBitrateMode) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VideoEncodingBitrateMode(pThis, value))
+            }
+        }
+
+        public func get_VideoEncodingBitrateMode() throws -> UWP.AppCaptureVideoEncodingBitrateMode {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingBitrateMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoEncodingBitrateMode(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_VideoEncodingResolutionMode(_ value: UWP.AppCaptureVideoEncodingResolutionMode) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VideoEncodingResolutionMode(pThis, value))
+            }
+        }
+
+        public func get_VideoEncodingResolutionMode() throws -> UWP.AppCaptureVideoEncodingResolutionMode {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingResolutionMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoEncodingResolutionMode(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_IsAppCaptureEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsAppCaptureEnabled(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsAppCaptureEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsAppCaptureEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_IsCpuConstrained() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsCpuConstrained(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_IsDisabledByPolicy() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsDisabledByPolicy(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_IsMemoryConstrained() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsMemoryConstrained(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_HasHardwareEncoder() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HasHardwareEncoder(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings2: WindowsFoundation.IID = .init(
+        Data1: 0xFCB8CEE7, Data2: 0xE26B, Data3: 0x476F, Data4: ( 0x9B,0x1A,0xEC,0x34,0x2D,0x2A,0x8F,0xDE ) // FCB8CEE7-E26B-476F-9B1A-EC342D2A8FDE
+    ) 
+
+    public class IAppCaptureSettings2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings2 }
+
+        public func get_IsGpuConstrained() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsGpuConstrained(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_AlternateShortcutKeys() throws -> UWP.AppCaptureAlternateShortcutKeys? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AlternateShortcutKeys(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppCaptureAlternateShortcutKeysBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings3: WindowsFoundation.IID = .init(
+        Data1: 0xA93502FE, Data2: 0x88C2, Data3: 0x42D6, Data4: ( 0xAA,0xAA,0x40,0xFE,0xFF,0xD7,0x5A,0xEC ) // A93502FE-88C2-42D6-AAAA-40FEFFD75AEC
+    ) 
+
+    public class IAppCaptureSettings3: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings3 }
+
+        public func put_IsMicrophoneCaptureEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsMicrophoneCaptureEnabled(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsMicrophoneCaptureEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsMicrophoneCaptureEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings4: WindowsFoundation.IID = .init(
+        Data1: 0x07C2774C, Data2: 0x1A81, Data3: 0x482F, Data4: ( 0xA2,0x44,0x04,0x9D,0x95,0xF2,0x5B,0x0B ) // 07C2774C-1A81-482F-A244-049D95F25B0B
+    ) 
+
+    public class IAppCaptureSettings4: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings4 }
+
+        public func put_IsMicrophoneCaptureEnabledByDefault(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsMicrophoneCaptureEnabledByDefault(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsMicrophoneCaptureEnabledByDefault() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsMicrophoneCaptureEnabledByDefault(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_SystemAudioGain(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SystemAudioGain(pThis, value))
+            }
+        }
+
+        public func get_SystemAudioGain() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SystemAudioGain(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MicrophoneGain(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MicrophoneGain(pThis, value))
+            }
+        }
+
+        public func get_MicrophoneGain() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MicrophoneGain(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_VideoEncodingFrameRateMode(_ value: UWP.AppCaptureVideoEncodingFrameRateMode) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VideoEncodingFrameRateMode(pThis, value))
+            }
+        }
+
+        public func get_VideoEncodingFrameRateMode() throws -> UWP.AppCaptureVideoEncodingFrameRateMode {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppCaptureVideoEncodingFrameRateMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoEncodingFrameRateMode(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings5: WindowsFoundation.IID = .init(
+        Data1: 0x18894522, Data2: 0xB0E8, Data3: 0x4BA0, Data4: ( 0x8F,0x13,0x3E,0xAA,0x5F,0xA4,0x01,0x3B ) // 18894522-B0E8-4BA0-8F13-3EAA5FA4013B
+    ) 
+
+    public class IAppCaptureSettings5: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings5 }
+
+        public func put_IsEchoCancellationEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsEchoCancellationEnabled(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsEchoCancellationEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsEchoCancellationEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsCursorImageCaptureEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsCursorImageCaptureEnabled(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsCursorImageCaptureEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureSettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsCursorImageCaptureEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+}
+// MARK: - AppCaptureState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturestate)
+public final class AppCaptureState : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IAppCaptureState
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturestate.restartmicrophonecapture)
+    public func restartMicrophoneCapture() throws {
+        try _default.RestartMicrophoneCapture()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturestate.ishistoricalcaptureenabled)
+    public var isHistoricalCaptureEnabled : Bool {
+        get { try! _default.get_IsHistoricalCaptureEnabled() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturestate.istargetrunning)
+    public var isTargetRunning : Bool {
+        get { try! _default.get_IsTargetRunning() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturestate.microphonecaptureerror)
+    public var microphoneCaptureError : UInt32 {
+        get { try! _default.get_MicrophoneCaptureError() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturestate.microphonecapturestate)
+    public var microphoneCaptureState : AppCaptureMicrophoneCaptureState {
+        get { try! _default.get_MicrophoneCaptureState() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturestate.shouldcapturemicrophone)
+    public var shouldCaptureMicrophone : Bool {
+        get { try! _default.get_ShouldCaptureMicrophone() }
+        set { try! _default.put_ShouldCaptureMicrophone(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturestate.capturetargetclosed)
+    public lazy var captureTargetClosed : Event<TypedEventHandler<AppCaptureState?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_CaptureTargetClosed($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_CaptureTargetClosed($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.appcapturestate.microphonecapturestatechanged)
+    public lazy var microphoneCaptureStateChanged : Event<TypedEventHandler<AppCaptureState?, AppCaptureMicrophoneCaptureStateChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_MicrophoneCaptureStateChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_MicrophoneCaptureStateChanged($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AppCaptureState Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum AppCaptureStateBridge: AbiBridge {
+        public typealias SwiftProjection = AppCaptureState
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState>?) -> AppCaptureState? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AppCaptureStateMaker: MakeFromAbi {
+    public typealias SwiftType = AppCaptureState
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AppCaptureState(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState: WindowsFoundation.IID = .init(
+        Data1: 0x73134372, Data2: 0xD4EB, Data3: 0x44CE, Data4: ( 0x95,0x38,0x46,0x5F,0x50,0x6A,0xC4,0xEA ) // 73134372-D4EB-44CE-9538-465F506AC4EA
+    ) 
+
+    public class IAppCaptureState: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState }
+
+        public func get_IsTargetRunning() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsTargetRunning(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_IsHistoricalCaptureEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsHistoricalCaptureEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_ShouldCaptureMicrophone() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ShouldCaptureMicrophone(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_ShouldCaptureMicrophone(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ShouldCaptureMicrophone(pThis, .init(from: value)))
+            }
+        }
+
+        public func RestartMicrophoneCapture() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.RestartMicrophoneCapture(pThis))
+            }
+        }
+
+        public func get_MicrophoneCaptureState() throws -> UWP.AppCaptureMicrophoneCaptureState {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CAppCaptureMicrophoneCaptureState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MicrophoneCaptureState(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_MicrophoneCaptureError() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MicrophoneCaptureError(pThis, &value))
+            }
+            return value
+        }
+
+        public func add_MicrophoneCaptureStateChanged(_ value: TypedEventHandler<UWP.AppCaptureState?, UWP.AppCaptureMicrophoneCaptureStateChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppCaptureState___x_ABI_CWindows__CMedia__CCapture__CAppCaptureMicrophoneCaptureStateChangedEventArgsWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_MicrophoneCaptureStateChanged(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_MicrophoneCaptureStateChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_MicrophoneCaptureStateChanged(pThis, token))
+            }
+        }
+
+        public func add_CaptureTargetClosed(_ value: TypedEventHandler<UWP.AppCaptureState?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CAppCaptureState_IInspectableWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_CaptureTargetClosed(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_CaptureTargetClosed(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIAppCaptureState.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_CaptureTargetClosed(pThis, token))
+            }
+        }
+
+    }
+
+}
+// MARK: - CameraCaptureUI
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureui)
+public final class CameraCaptureUI : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.ICameraCaptureUI
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUI
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Windows.Media.Capture.CameraCaptureUI")
+    override public init() {
+        super.init(try! Self._defaultFactory.ActivateInstance())
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureui.capturefileasync)
+    public func captureFileAsync(_ mode: CameraCaptureUIMode) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.StorageFile?>! {
+        try _default.CaptureFileAsync(mode)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureui.photosettings)
+    public var photoSettings : CameraCaptureUIPhotoCaptureSettings! {
+        get { try! _default.get_PhotoSettings() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureui.videosettings)
+    public var videoSettings : CameraCaptureUIVideoCaptureSettings! {
+        get { try! _default.get_VideoSettings() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - CameraCaptureUI Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum CameraCaptureUIBridge: AbiBridge {
+        public typealias SwiftProjection = CameraCaptureUI
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUI
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUI>?) -> CameraCaptureUI? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class CameraCaptureUIMaker: MakeFromAbi {
+    public typealias SwiftType = CameraCaptureUI
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CameraCaptureUI(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUI: WindowsFoundation.IID = .init(
+        Data1: 0x48587540, Data2: 0x6F93, Data3: 0x4BB4, Data4: ( 0xB8,0xF3,0xE8,0x9E,0x48,0x94,0x8C,0x91 ) // 48587540-6F93-4BB4-B8F3-E89E48948C91
+    ) 
+
+    public class ICameraCaptureUI: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUI }
+
+        public func get_PhotoSettings() throws -> UWP.CameraCaptureUIPhotoCaptureSettings? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUI.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PhotoSettings(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.CameraCaptureUIPhotoCaptureSettingsBridge.from(abi: value)
+        }
+
+        public func get_VideoSettings() throws -> UWP.CameraCaptureUIVideoCaptureSettings? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUI.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoSettings(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.CameraCaptureUIVideoCaptureSettingsBridge.from(abi: value)
+        }
+
+        public func CaptureFileAsync(_ mode: UWP.CameraCaptureUIMode) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.StorageFile?>? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUI.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CaptureFileAsync(pThis, mode, &asyncInfoAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CStorage__CStorageFileWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+    }
+
+}
+// MARK: - CameraCaptureUIPhotoCaptureSettings
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuiphotocapturesettings)
+public final class CameraCaptureUIPhotoCaptureSettings : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.ICameraCaptureUIPhotoCaptureSettings
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuiphotocapturesettings.allowcropping)
+    public var allowCropping : Bool {
+        get { try! _default.get_AllowCropping() }
+        set { try! _default.put_AllowCropping(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuiphotocapturesettings.croppedaspectratio)
+    public var croppedAspectRatio : WindowsFoundation.Size {
+        get { try! _default.get_CroppedAspectRatio() }
+        set { try! _default.put_CroppedAspectRatio(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuiphotocapturesettings.croppedsizeinpixels)
+    public var croppedSizeInPixels : WindowsFoundation.Size {
+        get { try! _default.get_CroppedSizeInPixels() }
+        set { try! _default.put_CroppedSizeInPixels(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuiphotocapturesettings.format)
+    public var format : CameraCaptureUIPhotoFormat {
+        get { try! _default.get_Format() }
+        set { try! _default.put_Format(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuiphotocapturesettings.maxresolution)
+    public var maxResolution : CameraCaptureUIMaxPhotoResolution {
+        get { try! _default.get_MaxResolution() }
+        set { try! _default.put_MaxResolution(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - CameraCaptureUIPhotoCaptureSettings Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum CameraCaptureUIPhotoCaptureSettingsBridge: AbiBridge {
+        public typealias SwiftProjection = CameraCaptureUIPhotoCaptureSettings
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings>?) -> CameraCaptureUIPhotoCaptureSettings? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class CameraCaptureUIPhotoCaptureSettingsMaker: MakeFromAbi {
+    public typealias SwiftType = CameraCaptureUIPhotoCaptureSettings
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CameraCaptureUIPhotoCaptureSettings(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings: WindowsFoundation.IID = .init(
+        Data1: 0xB9F5BE97, Data2: 0x3472, Data3: 0x46A8, Data4: ( 0x8A,0x9E,0x04,0xCE,0x42,0xCC,0xC9,0x7D ) // B9F5BE97-3472-46A8-8A9E-04CE42CCC97D
+    ) 
+
+    public class ICameraCaptureUIPhotoCaptureSettings: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings }
+
+        public func get_Format() throws -> UWP.CameraCaptureUIPhotoFormat {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIPhotoFormat = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Format(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Format(_ value: UWP.CameraCaptureUIPhotoFormat) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Format(pThis, value))
+            }
+        }
+
+        public func get_MaxResolution() throws -> UWP.CameraCaptureUIMaxPhotoResolution {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxPhotoResolution = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxResolution(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MaxResolution(_ value: UWP.CameraCaptureUIMaxPhotoResolution) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MaxResolution(pThis, value))
+            }
+        }
+
+        public func get_CroppedSizeInPixels() throws -> WindowsFoundation.Size {
+            var value: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CroppedSizeInPixels(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_CroppedSizeInPixels(_ value: WindowsFoundation.Size) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CroppedSizeInPixels(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_CroppedAspectRatio() throws -> WindowsFoundation.Size {
+            var value: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CroppedAspectRatio(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_CroppedAspectRatio(_ value: WindowsFoundation.Size) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CroppedAspectRatio(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_AllowCropping() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AllowCropping(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_AllowCropping(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIPhotoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AllowCropping(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+}
+// MARK: - CameraCaptureUIVideoCaptureSettings
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuivideocapturesettings)
+public final class CameraCaptureUIVideoCaptureSettings : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.ICameraCaptureUIVideoCaptureSettings
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuivideocapturesettings.allowtrimming)
+    public var allowTrimming : Bool {
+        get { try! _default.get_AllowTrimming() }
+        set { try! _default.put_AllowTrimming(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuivideocapturesettings.format)
+    public var format : CameraCaptureUIVideoFormat {
+        get { try! _default.get_Format() }
+        set { try! _default.put_Format(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuivideocapturesettings.maxdurationinseconds)
+    public var maxDurationInSeconds : Float {
+        get { try! _default.get_MaxDurationInSeconds() }
+        set { try! _default.put_MaxDurationInSeconds(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameracaptureuivideocapturesettings.maxresolution)
+    public var maxResolution : CameraCaptureUIMaxVideoResolution {
+        get { try! _default.get_MaxResolution() }
+        set { try! _default.put_MaxResolution(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - CameraCaptureUIVideoCaptureSettings Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum CameraCaptureUIVideoCaptureSettingsBridge: AbiBridge {
+        public typealias SwiftProjection = CameraCaptureUIVideoCaptureSettings
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings>?) -> CameraCaptureUIVideoCaptureSettings? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class CameraCaptureUIVideoCaptureSettingsMaker: MakeFromAbi {
+    public typealias SwiftType = CameraCaptureUIVideoCaptureSettings
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CameraCaptureUIVideoCaptureSettings(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings: WindowsFoundation.IID = .init(
+        Data1: 0x64E92D1F, Data2: 0xA28D, Data3: 0x425A, Data4: ( 0xB8,0x4F,0xE5,0x68,0x33,0x5F,0xF2,0x4E ) // 64E92D1F-A28D-425A-B84F-E568335FF24E
+    ) 
+
+    public class ICameraCaptureUIVideoCaptureSettings: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings }
+
+        public func get_Format() throws -> UWP.CameraCaptureUIVideoFormat {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIVideoFormat = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Format(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Format(_ value: UWP.CameraCaptureUIVideoFormat) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Format(pThis, value))
+            }
+        }
+
+        public func get_MaxResolution() throws -> UWP.CameraCaptureUIMaxVideoResolution {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CCameraCaptureUIMaxVideoResolution = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxResolution(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MaxResolution(_ value: UWP.CameraCaptureUIMaxVideoResolution) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MaxResolution(pThis, value))
+            }
+        }
+
+        public func get_MaxDurationInSeconds() throws -> Float {
+            var value: FLOAT = 0.0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxDurationInSeconds(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MaxDurationInSeconds(_ value: Float) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MaxDurationInSeconds(pThis, value))
+            }
+        }
+
+        public func get_AllowTrimming() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AllowTrimming(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_AllowTrimming(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraCaptureUIVideoCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AllowTrimming(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+}
+// MARK: - CameraOptionsUI
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameraoptionsui)
+public final class CameraOptionsUI {
+    private static let _ICameraOptionsUIStatics: __ABI_Windows_Media_Capture.ICameraOptionsUIStatics = try! RoGetActivationFactory("Windows.Media.Capture.CameraOptionsUI")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.cameraoptionsui.show)
+    public static func show(_ mediaCapture: MediaCapture!) throws {
+        try _ICameraOptionsUIStatics.Show(mediaCapture)
+    }
+
+}
+
+// MARK: - CameraOptionsUI Internals
+
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CICameraOptionsUIStatics: WindowsFoundation.IID = .init(
+        Data1: 0x3B0D5E34, Data2: 0x3906, Data3: 0x4B7D, Data4: ( 0x94,0x6C,0x7B,0xDE,0x84,0x44,0x99,0xAE ) // 3B0D5E34-3906-4B7D-946C-7BDE844499AE
+    ) 
+
+    public class ICameraOptionsUIStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CICameraOptionsUIStatics }
+
+        public func Show(_ mediaCapture: UWP.MediaCapture?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICameraOptionsUIStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Show(pThis, RawPointer(mediaCapture)))
+            }
+        }
+
+    }
+
+}
+// MARK: - CapturedFrame
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe)
+public final class CapturedFrame : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable, UWP.IInputStream, UWP.IOutputStream, UWP.IRandomAccessStream, UWP.IContentTypeProvider, UWP.IRandomAccessStreamWithContentType {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.ICapturedFrame
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICapturedFrame
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.close)
+    public func close() throws {
+        try _IClosable.Close()
+    }
+
+    private lazy var _IInputStream: __ABI_Windows_Storage_Streams.IInputStream! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.readasync)
+    public func readAsync(_ buffer: UWP.AnyIBuffer!, _ count: UInt32, _ options: UWP.InputStreamOptions) throws -> WindowsFoundation.AnyIAsyncOperationWithProgress<UWP.AnyIBuffer?, UInt32>! {
+        try _IInputStream.ReadAsync(buffer, count, options)
+    }
+
+    private lazy var _IOutputStream: __ABI_Windows_Storage_Streams.IOutputStream! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.writeasync)
+    public func writeAsync(_ buffer: UWP.AnyIBuffer!) throws -> WindowsFoundation.AnyIAsyncOperationWithProgress<UInt32, UInt32>! {
+        try _IOutputStream.WriteAsync(buffer)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.flushasync)
+    public func flushAsync() throws -> WindowsFoundation.AnyIAsyncOperation<Bool>! {
+        try _IOutputStream.FlushAsync()
+    }
+
+    private lazy var _IRandomAccessStream: __ABI_Windows_Storage_Streams.IRandomAccessStream! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.getinputstreamat)
+    public func getInputStreamAt(_ position: UInt64) throws -> UWP.AnyIInputStream! {
+        try _IRandomAccessStream.GetInputStreamAt(position)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.getoutputstreamat)
+    public func getOutputStreamAt(_ position: UInt64) throws -> UWP.AnyIOutputStream! {
+        try _IRandomAccessStream.GetOutputStreamAt(position)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.seek)
+    public func seek(_ position: UInt64) throws {
+        try _IRandomAccessStream.Seek(position)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.clonestream)
+    public func cloneStream() throws -> UWP.AnyIRandomAccessStream! {
+        try _IRandomAccessStream.CloneStream()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.canread)
+    public var canRead : Bool {
+        get { try! _IRandomAccessStream.get_CanRead() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.canwrite)
+    public var canWrite : Bool {
+        get { try! _IRandomAccessStream.get_CanWrite() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.position)
+    public var position : UInt64 {
+        get { try! _IRandomAccessStream.get_Position() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.size)
+    public var size : UInt64 {
+        get { try! _IRandomAccessStream.get_Size() }
+        set { try! _IRandomAccessStream.put_Size(newValue) }
+    }
+
+    private lazy var _IContentTypeProvider: __ABI_Windows_Storage_Streams.IContentTypeProvider! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.contenttype)
+    public var contentType : String {
+        get { try! _IContentTypeProvider.get_ContentType() }
+    }
+
+    private lazy var _IRandomAccessStreamWithContentType: __ABI_Windows_Storage_Streams.IRandomAccessStreamWithContentType! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.height)
+    public var height : UInt32 {
+        get { try! _default.get_Height() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.width)
+    public var width : UInt32 {
+        get { try! _default.get_Width() }
+    }
+
+    private lazy var _ICapturedFrameWithSoftwareBitmap: __ABI_Windows_Media_Capture.ICapturedFrameWithSoftwareBitmap! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.softwarebitmap)
+    public var softwareBitmap : UWP.SoftwareBitmap! {
+        get { try! _ICapturedFrameWithSoftwareBitmap.get_SoftwareBitmap() }
+    }
+
+    private lazy var _ICapturedFrame2: __ABI_Windows_Media_Capture.ICapturedFrame2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.bitmapproperties)
+    public var bitmapProperties : UWP.BitmapPropertySet! {
+        get { try! _ICapturedFrame2.get_BitmapProperties() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframe.controlvalues)
+    public var controlValues : CapturedFrameControlValues! {
+        get { try! _ICapturedFrame2.get_ControlValues() }
+    }
+
+    deinit {
+        _IClosable = nil
+        _IInputStream = nil
+        _IOutputStream = nil
+        _IRandomAccessStream = nil
+        _IContentTypeProvider = nil
+        _IRandomAccessStreamWithContentType = nil
+        _default = nil
+        _ICapturedFrameWithSoftwareBitmap = nil
+        _ICapturedFrame2 = nil
+    }
+}
+
+// MARK: - CapturedFrame Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum CapturedFrameBridge: AbiBridge {
+        public typealias SwiftProjection = CapturedFrame
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICapturedFrame
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CICapturedFrame>?) -> CapturedFrame? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class CapturedFrameMaker: MakeFromAbi {
+    public typealias SwiftType = CapturedFrame
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CapturedFrame(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CICapturedFrame: WindowsFoundation.IID = .init(
+        Data1: 0x1DD2DE1F, Data2: 0x571B, Data3: 0x44D8, Data4: ( 0x8E,0x80,0xA0,0x8A,0x15,0x78,0x76,0x6E ) // 1DD2DE1F-571B-44D8-8E80-A08A1578766E
+    ) 
+
+    public class ICapturedFrame: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CICapturedFrame }
+
+        public func get_Width() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrame.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Width(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_Height() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrame.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Height(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CICapturedFrameWithSoftwareBitmap: WindowsFoundation.IID = .init(
+        Data1: 0xB58E8B6E, Data2: 0x8503, Data3: 0x49B5, Data4: ( 0x9E,0x86,0x89,0x7D,0x26,0xA3,0xFF,0x3D ) // B58E8B6E-8503-49B5-9E86-897D26A3FF3D
+    ) 
+
+    public class ICapturedFrameWithSoftwareBitmap: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CICapturedFrameWithSoftwareBitmap }
+
+        public func get_SoftwareBitmap() throws -> UWP.SoftwareBitmap? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameWithSoftwareBitmap.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SoftwareBitmap(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Graphics_Imaging.SoftwareBitmapBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CICapturedFrame2: WindowsFoundation.IID = .init(
+        Data1: 0x543FA6D1, Data2: 0xBD78, Data3: 0x4866, Data4: ( 0xAD,0xDA,0x24,0x31,0x4B,0xC6,0x5D,0xEA ) // 543FA6D1-BD78-4866-ADDA-24314BC65DEA
+    ) 
+
+    public class ICapturedFrame2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CICapturedFrame2 }
+
+        public func get_ControlValues() throws -> UWP.CapturedFrameControlValues? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrame2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ControlValues(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.CapturedFrameControlValuesBridge.from(abi: value)
+        }
+
+        public func get_BitmapProperties() throws -> UWP.BitmapPropertySet? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrame2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_BitmapProperties(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Graphics_Imaging.BitmapPropertySetBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - CapturedFrameControlValues
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues)
+public final class CapturedFrameControlValues : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.ICapturedFrameControlValues
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.exposure)
+    public var exposure : WindowsFoundation.TimeSpan? {
+        get { try! _default.get_Exposure() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.exposurecompensation)
+    public var exposureCompensation : Float? {
+        get { try! _default.get_ExposureCompensation() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.flashpowerpercent)
+    public var flashPowerPercent : Float? {
+        get { try! _default.get_FlashPowerPercent() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.flashed)
+    public var flashed : Bool? {
+        get { try! _default.get_Flashed() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.focus)
+    public var focus : UInt32? {
+        get { try! _default.get_Focus() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.isospeed)
+    public var isoSpeed : UInt32? {
+        get { try! _default.get_IsoSpeed() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.scenemode)
+    public var sceneMode : UWP.CaptureSceneMode? {
+        get { try! _default.get_SceneMode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.whitebalance)
+    public var whiteBalance : UInt32? {
+        get { try! _default.get_WhiteBalance() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.zoomfactor)
+    public var zoomFactor : Float? {
+        get { try! _default.get_ZoomFactor() }
+    }
+
+    private lazy var _ICapturedFrameControlValues2: __ABI_Windows_Media_Capture.ICapturedFrameControlValues2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.focusstate)
+    public var focusState : UWP.MediaCaptureFocusState? {
+        get { try! _ICapturedFrameControlValues2.get_FocusState() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.isoanaloggain)
+    public var isoAnalogGain : Double? {
+        get { try! _ICapturedFrameControlValues2.get_IsoAnalogGain() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.isodigitalgain)
+    public var isoDigitalGain : Double? {
+        get { try! _ICapturedFrameControlValues2.get_IsoDigitalGain() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.sensorframerate)
+    public var sensorFrameRate : UWP.MediaRatio! {
+        get { try! _ICapturedFrameControlValues2.get_SensorFrameRate() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedframecontrolvalues.whitebalancegain)
+    public var whiteBalanceGain : WhiteBalanceGain? {
+        get { try! _ICapturedFrameControlValues2.get_WhiteBalanceGain() }
+    }
+
+    deinit {
+        _default = nil
+        _ICapturedFrameControlValues2 = nil
+    }
+}
+
+// MARK: - CapturedFrameControlValues Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum CapturedFrameControlValuesBridge: AbiBridge {
+        public typealias SwiftProjection = CapturedFrameControlValues
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues>?) -> CapturedFrameControlValues? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class CapturedFrameControlValuesMaker: MakeFromAbi {
+    public typealias SwiftType = CapturedFrameControlValues
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CapturedFrameControlValues(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues: WindowsFoundation.IID = .init(
+        Data1: 0x90C65B7F, Data2: 0x4E0D, Data3: 0x4CA4, Data4: ( 0x88,0x2D,0x7A,0x14,0x4F,0xED,0x0A,0x90 ) // 90C65B7F-4E0D-4CA4-882D-7A144FED0A90
+    ) 
+
+    public class ICapturedFrameControlValues: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues }
+
+        public func get_Exposure() throws -> WindowsFoundation.TimeSpan? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Exposure(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1___x_ABI_CWindows__CFoundation__CTimeSpanWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_ExposureCompensation() throws -> Float? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ExposureCompensation(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_floatWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_IsoSpeed() throws -> UInt32? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsoSpeed(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_UINT32Wrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_Focus() throws -> UInt32? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Focus(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_UINT32Wrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_SceneMode() throws -> UWP.CaptureSceneMode? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SceneMode(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1___x_ABI_CWindows__CMedia__CDevices__CCaptureSceneModeWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_Flashed() throws -> Bool? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Flashed(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_booleanWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_FlashPowerPercent() throws -> Float? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FlashPowerPercent(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_floatWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_WhiteBalance() throws -> UInt32? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_WhiteBalance(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_UINT32Wrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_ZoomFactor() throws -> Float? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ZoomFactor(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_floatWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues2: WindowsFoundation.IID = .init(
+        Data1: 0x500B2B88, Data2: 0x06D2, Data3: 0x4AA7, Data4: ( 0xA7,0xDB,0xD3,0x7A,0xF7,0x33,0x21,0xD8 ) // 500B2B88-06D2-4AA7-A7DB-D37AF73321D8
+    ) 
+
+    public class ICapturedFrameControlValues2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues2 }
+
+        public func get_FocusState() throws -> UWP.MediaCaptureFocusState? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FocusState(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1___x_ABI_CWindows__CMedia__CDevices__CMediaCaptureFocusStateWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_IsoDigitalGain() throws -> Double? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsoDigitalGain(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_doubleWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_IsoAnalogGain() throws -> Double? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsoAnalogGain(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_doubleWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_SensorFrameRate() throws -> UWP.MediaRatio? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SensorFrameRate(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_MediaProperties.MediaRatioBridge.from(abi: value)
+        }
+
+        public func get_WhiteBalanceGain() throws -> UWP.WhiteBalanceGain? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedFrameControlValues2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_WhiteBalanceGain(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1___x_ABI_CWindows__CMedia__CCapture__CWhiteBalanceGainWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - CapturedPhoto
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedphoto)
+public final class CapturedPhoto : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.ICapturedPhoto
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICapturedPhoto
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedphoto.frame)
+    public var frame : CapturedFrame! {
+        get { try! _default.get_Frame() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.capturedphoto.thumbnail)
+    public var thumbnail : CapturedFrame! {
+        get { try! _default.get_Thumbnail() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - CapturedPhoto Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum CapturedPhotoBridge: AbiBridge {
+        public typealias SwiftProjection = CapturedPhoto
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CICapturedPhoto
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CICapturedPhoto>?) -> CapturedPhoto? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class CapturedPhotoMaker: MakeFromAbi {
+    public typealias SwiftType = CapturedPhoto
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CapturedPhoto(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CICapturedPhoto: WindowsFoundation.IID = .init(
+        Data1: 0xB0CE7E5A, Data2: 0xCFCC, Data3: 0x4D6C, Data4: ( 0x8A,0xD1,0x08,0x69,0x20,0x8A,0xCA,0x16 ) // B0CE7E5A-CFCC-4D6C-8AD1-0869208ACA16
+    ) 
+
+    public class ICapturedPhoto: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CICapturedPhoto }
+
+        public func get_Frame() throws -> UWP.CapturedFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedPhoto.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Frame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.CapturedFrameBridge.from(abi: value)
+        }
+
+        public func get_Thumbnail() throws -> UWP.CapturedFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CICapturedPhoto.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Thumbnail(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.CapturedFrameBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - GameBarServices
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservices)
+public final class GameBarServices : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IGameBarServices
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIGameBarServices
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservices.enablecapture)
+    public func enableCapture() throws {
+        try _default.EnableCapture()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservices.disablecapture)
+    public func disableCapture() throws {
+        try _default.DisableCapture()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservices.appbroadcastservices)
+    public var appBroadcastServices : AppBroadcastServices! {
+        get { try! _default.get_AppBroadcastServices() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservices.appcaptureservices)
+    public var appCaptureServices : AppCaptureServices! {
+        get { try! _default.get_AppCaptureServices() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservices.sessionid)
+    public var sessionId : String {
+        get { try! _default.get_SessionId() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservices.targetcapturepolicy)
+    public var targetCapturePolicy : GameBarTargetCapturePolicy {
+        get { try! _default.get_TargetCapturePolicy() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservices.targetinfo)
+    public var targetInfo : GameBarServicesTargetInfo! {
+        get { try! _default.get_TargetInfo() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservices.commandreceived)
+    public lazy var commandReceived : Event<TypedEventHandler<GameBarServices?, GameBarServicesCommandEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_CommandReceived($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_CommandReceived($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - GameBarServices Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum GameBarServicesBridge: AbiBridge {
+        public typealias SwiftProjection = GameBarServices
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIGameBarServices
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIGameBarServices>?) -> GameBarServices? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class GameBarServicesMaker: MakeFromAbi {
+    public typealias SwiftType = GameBarServices
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return GameBarServices(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServices: WindowsFoundation.IID = .init(
+        Data1: 0x2DBEAD57, Data2: 0x50A6, Data3: 0x499E, Data4: ( 0x8C,0x6C,0xD3,0x30,0xA7,0x31,0x17,0x96 ) // 2DBEAD57-50A6-499E-8C6C-D330A7311796
+    ) 
+
+    public class IGameBarServices: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServices }
+
+        public func get_TargetCapturePolicy() throws -> UWP.GameBarTargetCapturePolicy {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CGameBarTargetCapturePolicy = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_TargetCapturePolicy(pThis, &value))
+            }
+            return value
+        }
+
+        public func EnableCapture() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.EnableCapture(pThis))
+            }
+        }
+
+        public func DisableCapture() throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.DisableCapture(pThis))
+            }
+        }
+
+        public func get_TargetInfo() throws -> UWP.GameBarServicesTargetInfo? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServices.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_TargetInfo(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.GameBarServicesTargetInfoBridge.from(abi: value)
+        }
+
+        public func get_SessionId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SessionId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_AppBroadcastServices() throws -> UWP.AppBroadcastServices? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServices.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AppBroadcastServices(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppBroadcastServicesBridge.from(abi: value)
+        }
+
+        public func get_AppCaptureServices() throws -> UWP.AppCaptureServices? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServices.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AppCaptureServices(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.AppCaptureServicesBridge.from(abi: value)
+        }
+
+        public func add_CommandReceived(_ value: TypedEventHandler<UWP.GameBarServices?, UWP.GameBarServicesCommandEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CGameBarServices___x_ABI_CWindows__CMedia__CCapture__CGameBarServicesCommandEventArgsWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_CommandReceived(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_CommandReceived(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServices.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_CommandReceived(pThis, token))
+            }
+        }
+
+    }
+
+}
+// MARK: - GameBarServicesCommandEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicescommandeventargs)
+public final class GameBarServicesCommandEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IGameBarServicesCommandEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesCommandEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicescommandeventargs.command)
+    public var command : GameBarCommand {
+        get { try! _default.get_Command() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicescommandeventargs.origin)
+    public var origin : GameBarCommandOrigin {
+        get { try! _default.get_Origin() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - GameBarServicesCommandEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum GameBarServicesCommandEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = GameBarServicesCommandEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesCommandEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesCommandEventArgs>?) -> GameBarServicesCommandEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class GameBarServicesCommandEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = GameBarServicesCommandEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return GameBarServicesCommandEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesCommandEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xA74226B2, Data2: 0xF176, Data3: 0x4FCF, Data4: ( 0x8F,0xBB,0xCF,0x69,0x8B,0x2E,0xB8,0xE0 ) // A74226B2-F176-4FCF-8FBB-CF698B2EB8E0
+    ) 
+
+    public class IGameBarServicesCommandEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesCommandEventArgs }
+
+        public func get_Command() throws -> UWP.GameBarCommand {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CGameBarCommand = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesCommandEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Command(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_Origin() throws -> UWP.GameBarCommandOrigin {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CGameBarCommandOrigin = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesCommandEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Origin(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - GameBarServicesManager
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicesmanager)
+public final class GameBarServicesManager : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IGameBarServicesManager
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManager
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static let _IGameBarServicesManagerStatics: __ABI_Windows_Media_Capture.IGameBarServicesManagerStatics = try! RoGetActivationFactory("Windows.Media.Capture.GameBarServicesManager")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicesmanager.getdefault)
+    public static func getDefault() throws -> GameBarServicesManager! {
+        return try _IGameBarServicesManagerStatics.GetDefault()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicesmanager.gamebarservicescreated)
+    public lazy var gameBarServicesCreated : Event<TypedEventHandler<GameBarServicesManager?, GameBarServicesManagerGameBarServicesCreatedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_GameBarServicesCreated($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_GameBarServicesCreated($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - GameBarServicesManager Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum GameBarServicesManagerBridge: AbiBridge {
+        public typealias SwiftProjection = GameBarServicesManager
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManager
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManager>?) -> GameBarServicesManager? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class GameBarServicesManagerMaker: MakeFromAbi {
+    public typealias SwiftType = GameBarServicesManager
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return GameBarServicesManager(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManager: WindowsFoundation.IID = .init(
+        Data1: 0x3A4B9CFA, Data2: 0x7F8B, Data3: 0x4C60, Data4: ( 0x9D,0xBB,0x0B,0xCD,0x26,0x2D,0xFF,0xC6 ) // 3A4B9CFA-7F8B-4C60-9DBB-0BCD262DFFC6
+    ) 
+
+    public class IGameBarServicesManager: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManager }
+
+        public func add_GameBarServicesCreated(_ value: TypedEventHandler<UWP.GameBarServicesManager?, UWP.GameBarServicesManagerGameBarServicesCreatedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let valueWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CGameBarServicesManager___x_ABI_CWindows__CMedia__CCapture__CGameBarServicesManagerGameBarServicesCreatedEventArgsWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManager.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_GameBarServicesCreated(pThis, _value, &token))
+            }
+            return token
+        }
+
+        public func remove_GameBarServicesCreated(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManager.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_GameBarServicesCreated(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManagerStatics: WindowsFoundation.IID = .init(
+        Data1: 0x34C1B616, Data2: 0xFF25, Data3: 0x4792, Data4: ( 0x98,0xF2,0xD3,0x75,0x3F,0x15,0xAC,0x13 ) // 34C1B616-FF25-4792-98F2-D3753F15AC13
+    ) 
+
+    public class IGameBarServicesManagerStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManagerStatics }
+
+        public func GetDefault() throws -> UWP.GameBarServicesManager? {
+            let (ppInstance) = try ComPtrs.initialize { ppInstanceAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManagerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetDefault(pThis, &ppInstanceAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.GameBarServicesManagerBridge.from(abi: ppInstance)
+        }
+
+    }
+
+}
+// MARK: - GameBarServicesManagerGameBarServicesCreatedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicesmanagergamebarservicescreatedeventargs)
+public final class GameBarServicesManagerGameBarServicesCreatedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IGameBarServicesManagerGameBarServicesCreatedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManagerGameBarServicesCreatedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicesmanagergamebarservicescreatedeventargs.gamebarservices)
+    public var gameBarServices : GameBarServices! {
+        get { try! _default.get_GameBarServices() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - GameBarServicesManagerGameBarServicesCreatedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum GameBarServicesManagerGameBarServicesCreatedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = GameBarServicesManagerGameBarServicesCreatedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManagerGameBarServicesCreatedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManagerGameBarServicesCreatedEventArgs>?) -> GameBarServicesManagerGameBarServicesCreatedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class GameBarServicesManagerGameBarServicesCreatedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = GameBarServicesManagerGameBarServicesCreatedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return GameBarServicesManagerGameBarServicesCreatedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManagerGameBarServicesCreatedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xEDEDBD9C, Data2: 0x143E, Data3: 0x49A3, Data4: ( 0xA5,0xEA,0x0B,0x19,0x95,0xC8,0xD4,0x6E ) // EDEDBD9C-143E-49A3-A5EA-0B1995C8D46E
+    ) 
+
+    public class IGameBarServicesManagerGameBarServicesCreatedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManagerGameBarServicesCreatedEventArgs }
+
+        public func get_GameBarServices() throws -> UWP.GameBarServices? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesManagerGameBarServicesCreatedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_GameBarServices(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.GameBarServicesBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - GameBarServicesTargetInfo
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicestargetinfo)
+public final class GameBarServicesTargetInfo : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IGameBarServicesTargetInfo
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesTargetInfo
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicestargetinfo.appid)
+    public var appId : String {
+        get { try! _default.get_AppId() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicestargetinfo.displaymode)
+    public var displayMode : GameBarServicesDisplayMode {
+        get { try! _default.get_DisplayMode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicestargetinfo.displayname)
+    public var displayName : String {
+        get { try! _default.get_DisplayName() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.gamebarservicestargetinfo.titleid)
+    public var titleId : String {
+        get { try! _default.get_TitleId() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - GameBarServicesTargetInfo Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum GameBarServicesTargetInfoBridge: AbiBridge {
+        public typealias SwiftProjection = GameBarServicesTargetInfo
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesTargetInfo
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesTargetInfo>?) -> GameBarServicesTargetInfo? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class GameBarServicesTargetInfoMaker: MakeFromAbi {
+    public typealias SwiftType = GameBarServicesTargetInfo
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return GameBarServicesTargetInfo(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesTargetInfo: WindowsFoundation.IID = .init(
+        Data1: 0xB4202F92, Data2: 0x1611, Data3: 0x4E05, Data4: ( 0xB6,0xEF,0xDF,0xD7,0x37,0xAE,0x33,0xB0 ) // B4202F92-1611-4E05-B6EF-DFD737AE33B0
+    ) 
+
+    public class IGameBarServicesTargetInfo: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesTargetInfo }
+
+        public func get_DisplayName() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesTargetInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DisplayName(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_AppId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesTargetInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AppId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_TitleId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesTargetInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_TitleId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_DisplayMode() throws -> UWP.GameBarServicesDisplayMode {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CGameBarServicesDisplayMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIGameBarServicesTargetInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DisplayMode(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - LowLagMediaRecording
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagmediarecording)
+public final class LowLagMediaRecording : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.ILowLagMediaRecording
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagmediarecording.startasync)
+    public func startAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.StartAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagmediarecording.stopasync)
+    public func stopAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.StopAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagmediarecording.finishasync)
+    public func finishAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.FinishAsync()
+    }
+
+    private lazy var _ILowLagMediaRecording2: __ABI_Windows_Media_Capture.ILowLagMediaRecording2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagmediarecording.pauseasync)
+    public func pauseAsync(_ behavior: UWP.MediaCapturePauseBehavior) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _ILowLagMediaRecording2.PauseAsync(behavior)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagmediarecording.resumeasync)
+    public func resumeAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _ILowLagMediaRecording2.ResumeAsync()
+    }
+
+    private lazy var _ILowLagMediaRecording3: __ABI_Windows_Media_Capture.ILowLagMediaRecording3! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagmediarecording.pausewithresultasync)
+    public func pauseWithResultAsync(_ behavior: UWP.MediaCapturePauseBehavior) throws -> WindowsFoundation.AnyIAsyncOperation<MediaCapturePauseResult?>! {
+        try _ILowLagMediaRecording3.PauseWithResultAsync(behavior)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagmediarecording.stopwithresultasync)
+    public func stopWithResultAsync() throws -> WindowsFoundation.AnyIAsyncOperation<MediaCaptureStopResult?>! {
+        try _ILowLagMediaRecording3.StopWithResultAsync()
+    }
+
+    deinit {
+        _default = nil
+        _ILowLagMediaRecording2 = nil
+        _ILowLagMediaRecording3 = nil
+    }
+}
+
+// MARK: - LowLagMediaRecording Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum LowLagMediaRecordingBridge: AbiBridge {
+        public typealias SwiftProjection = LowLagMediaRecording
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording>?) -> LowLagMediaRecording? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class LowLagMediaRecordingMaker: MakeFromAbi {
+    public typealias SwiftType = LowLagMediaRecording
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return LowLagMediaRecording(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording: WindowsFoundation.IID = .init(
+        Data1: 0x41C8BAF7, Data2: 0xFF3F, Data3: 0x49F0, Data4: ( 0xA4,0x77,0xF1,0x95,0xE3,0xCE,0x51,0x08 ) // 41C8BAF7-FF3F-49F0-A477-F195E3CE5108
+    ) 
+
+    public class ILowLagMediaRecording: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording }
+
+        public func StartAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartAsync(pThis, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func StopAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StopAsync(pThis, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func FinishAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.FinishAsync(pThis, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording2: WindowsFoundation.IID = .init(
+        Data1: 0x6369C758, Data2: 0x5644, Data3: 0x41E2, Data4: ( 0x97,0xAF,0x8E,0xF5,0x6A,0x25,0xE2,0x25 ) // 6369C758-5644-41E2-97AF-8EF56A25E225
+    ) 
+
+    public class ILowLagMediaRecording2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording2 }
+
+        public func PauseAsync(_ behavior: UWP.MediaCapturePauseBehavior) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PauseAsync(pThis, behavior, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func ResumeAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.ResumeAsync(pThis, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording3: WindowsFoundation.IID = .init(
+        Data1: 0x5C33AB12, Data2: 0x48F7, Data3: 0x47DA, Data4: ( 0xB4,0x1E,0x90,0x88,0x0A,0x5F,0xE0,0xEC ) // 5C33AB12-48F7-47DA-B41E-90880A5FE0EC
+    ) 
+
+    public class ILowLagMediaRecording3: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording3 }
+
+        public func PauseWithResultAsync(_ behavior: UWP.MediaCapturePauseBehavior) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MediaCapturePauseResult?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording3.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PauseWithResultAsync(pThis, behavior, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CMediaCapturePauseResultWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func StopWithResultAsync() throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MediaCaptureStopResult?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagMediaRecording3.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StopWithResultAsync(pThis, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureStopResultWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+}
+// MARK: - LowLagPhotoCapture
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagphotocapture)
+public final class LowLagPhotoCapture : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.ILowLagPhotoCapture
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoCapture
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagphotocapture.captureasync)
+    public func captureAsync() throws -> WindowsFoundation.AnyIAsyncOperation<CapturedPhoto?>! {
+        try _default.CaptureAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagphotocapture.finishasync)
+    public func finishAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.FinishAsync()
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - LowLagPhotoCapture Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum LowLagPhotoCaptureBridge: AbiBridge {
+        public typealias SwiftProjection = LowLagPhotoCapture
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoCapture
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoCapture>?) -> LowLagPhotoCapture? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class LowLagPhotoCaptureMaker: MakeFromAbi {
+    public typealias SwiftType = LowLagPhotoCapture
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return LowLagPhotoCapture(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoCapture: WindowsFoundation.IID = .init(
+        Data1: 0xA37251B7, Data2: 0x6B44, Data3: 0x473D, Data4: ( 0x8F,0x24,0xF7,0x03,0xD6,0xC0,0xEC,0x44 ) // A37251B7-6B44-473D-8F24-F703D6C0EC44
+    ) 
+
+    public class ILowLagPhotoCapture: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoCapture }
+
+        public func CaptureAsync() throws -> WindowsFoundation.AnyIAsyncOperation<UWP.CapturedPhoto?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CaptureAsync(pThis, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CCapturedPhotoWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func FinishAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.FinishAsync(pThis, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+}
+// MARK: - LowLagPhotoSequenceCapture
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagphotosequencecapture)
+public final class LowLagPhotoSequenceCapture : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.ILowLagPhotoSequenceCapture
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoSequenceCapture
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagphotosequencecapture.startasync)
+    public func startAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.StartAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagphotosequencecapture.stopasync)
+    public func stopAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.StopAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagphotosequencecapture.finishasync)
+    public func finishAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.FinishAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.lowlagphotosequencecapture.photocaptured)
+    public lazy var photoCaptured : Event<TypedEventHandler<LowLagPhotoSequenceCapture?, PhotoCapturedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_PhotoCaptured($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_PhotoCaptured($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - LowLagPhotoSequenceCapture Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum LowLagPhotoSequenceCaptureBridge: AbiBridge {
+        public typealias SwiftProjection = LowLagPhotoSequenceCapture
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoSequenceCapture
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoSequenceCapture>?) -> LowLagPhotoSequenceCapture? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class LowLagPhotoSequenceCaptureMaker: MakeFromAbi {
+    public typealias SwiftType = LowLagPhotoSequenceCapture
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return LowLagPhotoSequenceCapture(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoSequenceCapture: WindowsFoundation.IID = .init(
+        Data1: 0x7CC346BB, Data2: 0xB9A9, Data3: 0x4C91, Data4: ( 0x8F,0xFA,0x28,0x7E,0x9C,0x66,0x86,0x69 ) // 7CC346BB-B9A9-4C91-8FFA-287E9C668669
+    ) 
+
+    public class ILowLagPhotoSequenceCapture: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoSequenceCapture }
+
+        public func StartAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoSequenceCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartAsync(pThis, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func StopAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoSequenceCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StopAsync(pThis, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func FinishAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoSequenceCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.FinishAsync(pThis, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func add_PhotoCaptured(_ handler: TypedEventHandler<UWP.LowLagPhotoSequenceCapture?, UWP.PhotoCapturedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CLowLagPhotoSequenceCapture___x_ABI_CWindows__CMedia__CCapture__CPhotoCapturedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoSequenceCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_PhotoCaptured(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_PhotoCaptured(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CILowLagPhotoSequenceCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_PhotoCaptured(pThis, token))
+            }
+        }
+
+    }
+
+}
+// MARK: - MediaCapture
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture)
+public final class MediaCapture : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IMediaCapture
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Windows.Media.Capture.MediaCapture")
+    override public init() {
+        super.init(try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static let _IMediaCaptureStatics: __ABI_Windows_Media_Capture.IMediaCaptureStatics = try! RoGetActivationFactory("Windows.Media.Capture.MediaCapture")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.isvideoprofilesupported)
+    public static func isVideoProfileSupported(_ videoDeviceId: String) throws -> Bool {
+        return try _IMediaCaptureStatics.IsVideoProfileSupported(videoDeviceId)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.findallvideoprofiles)
+    public static func findAllVideoProfiles(_ videoDeviceId: String) throws -> WindowsFoundation.AnyIVectorView<MediaCaptureVideoProfile?>! {
+        return try _IMediaCaptureStatics.FindAllVideoProfiles(videoDeviceId)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.findconcurrentprofiles)
+    public static func findConcurrentProfiles(_ videoDeviceId: String) throws -> WindowsFoundation.AnyIVectorView<MediaCaptureVideoProfile?>! {
+        return try _IMediaCaptureStatics.FindConcurrentProfiles(videoDeviceId)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.findknownvideoprofiles)
+    public static func findKnownVideoProfiles(_ videoDeviceId: String, _ name: KnownVideoProfile) throws -> WindowsFoundation.AnyIVectorView<MediaCaptureVideoProfile?>! {
+        return try _IMediaCaptureStatics.FindKnownVideoProfiles(videoDeviceId, name)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.initializeasync)
+    public func initializeAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.InitializeAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.initializeasync)
+    public func initializeAsync(_ mediaCaptureInitializationSettings: MediaCaptureInitializationSettings!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.InitializeWithSettingsAsync(mediaCaptureInitializationSettings)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.startrecordtostoragefileasync)
+    public func startRecordToStorageFileAsync(_ encodingProfile: UWP.MediaEncodingProfile!, _ file: UWP.AnyIStorageFile!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.StartRecordToStorageFileAsync(encodingProfile, file)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.startrecordtostreamasync)
+    public func startRecordToStreamAsync(_ encodingProfile: UWP.MediaEncodingProfile!, _ stream: UWP.AnyIRandomAccessStream!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.StartRecordToStreamAsync(encodingProfile, stream)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.startrecordtocustomsinkasync)
+    public func startRecordToCustomSinkAsync(_ encodingProfile: UWP.MediaEncodingProfile!, _ customMediaSink: UWP.AnyIMediaExtension!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.StartRecordToCustomSinkAsync(encodingProfile, customMediaSink)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.startrecordtocustomsinkasync)
+    public func startRecordToCustomSinkAsync(_ encodingProfile: UWP.MediaEncodingProfile!, _ customSinkActivationId: String, _ customSinkSettings: WindowsFoundation.AnyIPropertySet!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.StartRecordToCustomSinkIdAsync(encodingProfile, customSinkActivationId, customSinkSettings)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.stoprecordasync)
+    public func stopRecordAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.StopRecordAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.capturephototostoragefileasync)
+    public func capturePhotoToStorageFileAsync(_ type: UWP.ImageEncodingProperties!, _ file: UWP.AnyIStorageFile!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.CapturePhotoToStorageFileAsync(type, file)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.capturephototostreamasync)
+    public func capturePhotoToStreamAsync(_ type: UWP.ImageEncodingProperties!, _ stream: UWP.AnyIRandomAccessStream!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.CapturePhotoToStreamAsync(type, stream)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.addeffectasync)
+    public func addEffectAsync(_ mediaStreamType: MediaStreamType, _ effectActivationID: String, _ effectSettings: WindowsFoundation.AnyIPropertySet!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.AddEffectAsync(mediaStreamType, effectActivationID, effectSettings)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.cleareffectsasync)
+    public func clearEffectsAsync(_ mediaStreamType: MediaStreamType) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.ClearEffectsAsync(mediaStreamType)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.setencoderproperty)
+    public func setEncoderProperty(_ mediaStreamType: MediaStreamType, _ propertyId: Foundation.UUID, _ propertyValue: Any!) throws {
+        try _default.SetEncoderProperty(mediaStreamType, propertyId, propertyValue)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.getencoderproperty)
+    public func getEncoderProperty(_ mediaStreamType: MediaStreamType, _ propertyId: Foundation.UUID) throws -> Any! {
+        try _default.GetEncoderProperty(mediaStreamType, propertyId)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.setpreviewmirroring)
+    public func setPreviewMirroring(_ value: Bool) throws {
+        try _default.SetPreviewMirroring(value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.getpreviewmirroring)
+    public func getPreviewMirroring() throws -> Bool {
+        try _default.GetPreviewMirroring()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.setpreviewrotation)
+    public func setPreviewRotation(_ value: VideoRotation) throws {
+        try _default.SetPreviewRotation(value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.getpreviewrotation)
+    public func getPreviewRotation() throws -> VideoRotation {
+        try _default.GetPreviewRotation()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.setrecordrotation)
+    public func setRecordRotation(_ value: VideoRotation) throws {
+        try _default.SetRecordRotation(value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.getrecordrotation)
+    public func getRecordRotation() throws -> VideoRotation {
+        try _default.GetRecordRotation()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.audiodevicecontroller)
+    public var audioDeviceController : UWP.AudioDeviceController! {
+        get { try! _default.get_AudioDeviceController() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.mediacapturesettings)
+    public var mediaCaptureSettings : MediaCaptureSettings! {
+        get { try! _default.get_MediaCaptureSettings() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.videodevicecontroller)
+    public var videoDeviceController : UWP.VideoDeviceController! {
+        get { try! _default.get_VideoDeviceController() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.failed)
+    public lazy var failed : Event<MediaCaptureFailedEventHandler> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_Failed($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_Failed($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.recordlimitationexceeded)
+    public lazy var recordLimitationExceeded : Event<RecordLimitationExceededEventHandler> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_RecordLimitationExceeded($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_RecordLimitationExceeded($0)
+       }
+      )
+    }()
+
+    private lazy var _IMediaCaptureVideoPreview: __ABI_Windows_Media_Capture.IMediaCaptureVideoPreview! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.startpreviewasync)
+    public func startPreviewAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _IMediaCaptureVideoPreview.StartPreviewAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.startpreviewtocustomsinkasync)
+    public func startPreviewToCustomSinkAsync(_ encodingProfile: UWP.MediaEncodingProfile!, _ customMediaSink: UWP.AnyIMediaExtension!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _IMediaCaptureVideoPreview.StartPreviewToCustomSinkAsync(encodingProfile, customMediaSink)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.startpreviewtocustomsinkasync)
+    public func startPreviewToCustomSinkAsync(_ encodingProfile: UWP.MediaEncodingProfile!, _ customSinkActivationId: String, _ customSinkSettings: WindowsFoundation.AnyIPropertySet!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _IMediaCaptureVideoPreview.StartPreviewToCustomSinkIdAsync(encodingProfile, customSinkActivationId, customSinkSettings)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.stoppreviewasync)
+    public func stopPreviewAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _IMediaCaptureVideoPreview.StopPreviewAsync()
+    }
+
+    private lazy var _IMediaCapture2: __ABI_Windows_Media_Capture.IMediaCapture2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.preparelowlagrecordtostoragefileasync)
+    public func prepareLowLagRecordToStorageFileAsync(_ encodingProfile: UWP.MediaEncodingProfile!, _ file: UWP.AnyIStorageFile!) throws -> WindowsFoundation.AnyIAsyncOperation<LowLagMediaRecording?>! {
+        try _IMediaCapture2.PrepareLowLagRecordToStorageFileAsync(encodingProfile, file)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.preparelowlagrecordtostreamasync)
+    public func prepareLowLagRecordToStreamAsync(_ encodingProfile: UWP.MediaEncodingProfile!, _ stream: UWP.AnyIRandomAccessStream!) throws -> WindowsFoundation.AnyIAsyncOperation<LowLagMediaRecording?>! {
+        try _IMediaCapture2.PrepareLowLagRecordToStreamAsync(encodingProfile, stream)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.preparelowlagrecordtocustomsinkasync)
+    public func prepareLowLagRecordToCustomSinkAsync(_ encodingProfile: UWP.MediaEncodingProfile!, _ customMediaSink: UWP.AnyIMediaExtension!) throws -> WindowsFoundation.AnyIAsyncOperation<LowLagMediaRecording?>! {
+        try _IMediaCapture2.PrepareLowLagRecordToCustomSinkAsync(encodingProfile, customMediaSink)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.preparelowlagrecordtocustomsinkasync)
+    public func prepareLowLagRecordToCustomSinkAsync(_ encodingProfile: UWP.MediaEncodingProfile!, _ customSinkActivationId: String, _ customSinkSettings: WindowsFoundation.AnyIPropertySet!) throws -> WindowsFoundation.AnyIAsyncOperation<LowLagMediaRecording?>! {
+        try _IMediaCapture2.PrepareLowLagRecordToCustomSinkIdAsync(encodingProfile, customSinkActivationId, customSinkSettings)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.preparelowlagphotocaptureasync)
+    public func prepareLowLagPhotoCaptureAsync(_ type: UWP.ImageEncodingProperties!) throws -> WindowsFoundation.AnyIAsyncOperation<LowLagPhotoCapture?>! {
+        try _IMediaCapture2.PrepareLowLagPhotoCaptureAsync(type)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.preparelowlagphotosequencecaptureasync)
+    public func prepareLowLagPhotoSequenceCaptureAsync(_ type: UWP.ImageEncodingProperties!) throws -> WindowsFoundation.AnyIAsyncOperation<LowLagPhotoSequenceCapture?>! {
+        try _IMediaCapture2.PrepareLowLagPhotoSequenceCaptureAsync(type)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.setencodingpropertiesasync)
+    public func setEncodingPropertiesAsync(_ mediaStreamType: MediaStreamType, _ mediaEncodingProperties: UWP.AnyIMediaEncodingProperties!, _ encoderProperties: UWP.MediaPropertySet!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _IMediaCapture2.SetEncodingPropertiesAsync(mediaStreamType, mediaEncodingProperties, encoderProperties)
+    }
+
+    private lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.close)
+    public func close() throws {
+        try _IClosable.Close()
+    }
+
+    private lazy var _IMediaCapture3: __ABI_Windows_Media_Capture.IMediaCapture3! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.preparevariablephotosequencecaptureasync)
+    public func prepareVariablePhotoSequenceCaptureAsync(_ type: UWP.ImageEncodingProperties!) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.VariablePhotoSequenceCapture?>! {
+        try _IMediaCapture3.PrepareVariablePhotoSequenceCaptureAsync(type)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.focuschanged)
+    public lazy var focusChanged : Event<TypedEventHandler<MediaCapture?, MediaCaptureFocusChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IMediaCapture3 else { return .init() }
+          return try! this.add_FocusChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IMediaCapture3.remove_FocusChanged($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.photoconfirmationcaptured)
+    public lazy var photoConfirmationCaptured : Event<TypedEventHandler<MediaCapture?, PhotoConfirmationCapturedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IMediaCapture3 else { return .init() }
+          return try! this.add_PhotoConfirmationCaptured($0)
+        },
+        remove: { [weak self] in
+         try? self?._IMediaCapture3.remove_PhotoConfirmationCaptured($0)
+       }
+      )
+    }()
+
+    private lazy var _IMediaCapture4: __ABI_Windows_Media_Capture.IMediaCapture4! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.addaudioeffectasync)
+    public func addAudioEffectAsync(_ definition: UWP.AnyIAudioEffectDefinition!) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.AnyIMediaExtension?>! {
+        try _IMediaCapture4.AddAudioEffectAsync(definition)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.addvideoeffectasync)
+    public func addVideoEffectAsync(_ definition: UWP.AnyIVideoEffectDefinition!, _ mediaStreamType: MediaStreamType) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.AnyIMediaExtension?>! {
+        try _IMediaCapture4.AddVideoEffectAsync(definition, mediaStreamType)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.pauserecordasync)
+    public func pauseRecordAsync(_ behavior: UWP.MediaCapturePauseBehavior) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _IMediaCapture4.PauseRecordAsync(behavior)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.resumerecordasync)
+    public func resumeRecordAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _IMediaCapture4.ResumeRecordAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.getpreviewframeasync)
+    public func getPreviewFrameAsync() throws -> WindowsFoundation.AnyIAsyncOperation<UWP.VideoFrame?>! {
+        try _IMediaCapture4.GetPreviewFrameAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.getpreviewframeasync)
+    public func getPreviewFrameAsync(_ destination: UWP.VideoFrame!) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.VideoFrame?>! {
+        try _IMediaCapture4.GetPreviewFrameCopyAsync(destination)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.prepareadvancedphotocaptureasync)
+    public func prepareAdvancedPhotoCaptureAsync(_ encodingProperties: UWP.ImageEncodingProperties!) throws -> WindowsFoundation.AnyIAsyncOperation<AdvancedPhotoCapture?>! {
+        try _IMediaCapture4.PrepareAdvancedPhotoCaptureAsync(encodingProperties)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.camerastreamstate)
+    public var cameraStreamState : UWP.CameraStreamState {
+        get { try! _IMediaCapture4.get_CameraStreamState() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.thermalstatus)
+    public var thermalStatus : MediaCaptureThermalStatus {
+        get { try! _IMediaCapture4.get_ThermalStatus() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.camerastreamstatechanged)
+    public lazy var cameraStreamStateChanged : Event<TypedEventHandler<MediaCapture?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IMediaCapture4 else { return .init() }
+          return try! this.add_CameraStreamStateChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IMediaCapture4.remove_CameraStreamStateChanged($0)
+       }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.thermalstatuschanged)
+    public lazy var thermalStatusChanged : Event<TypedEventHandler<MediaCapture?, Any?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IMediaCapture4 else { return .init() }
+          return try! this.add_ThermalStatusChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IMediaCapture4.remove_ThermalStatusChanged($0)
+       }
+      )
+    }()
+
+    private lazy var _IMediaCapture5: __ABI_Windows_Media_Capture.IMediaCapture5! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.removeeffectasync)
+    public func removeEffectAsync(_ effect: UWP.AnyIMediaExtension!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _IMediaCapture5.RemoveEffectAsync(effect)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.pauserecordwithresultasync)
+    public func pauseRecordWithResultAsync(_ behavior: UWP.MediaCapturePauseBehavior) throws -> WindowsFoundation.AnyIAsyncOperation<MediaCapturePauseResult?>! {
+        try _IMediaCapture5.PauseRecordWithResultAsync(behavior)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.stoprecordwithresultasync)
+    public func stopRecordWithResultAsync() throws -> WindowsFoundation.AnyIAsyncOperation<MediaCaptureStopResult?>! {
+        try _IMediaCapture5.StopRecordWithResultAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.createframereaderasync)
+    public func createFrameReaderAsync(_ inputSource: UWP.MediaFrameSource!) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MediaFrameReader?>! {
+        try _IMediaCapture5.CreateFrameReaderAsync(inputSource)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.createframereaderasync)
+    public func createFrameReaderAsync(_ inputSource: UWP.MediaFrameSource!, _ outputSubtype: String) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MediaFrameReader?>! {
+        try _IMediaCapture5.CreateFrameReaderWithSubtypeAsync(inputSource, outputSubtype)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.createframereaderasync)
+    public func createFrameReaderAsync(_ inputSource: UWP.MediaFrameSource!, _ outputSubtype: String, _ outputSize: UWP.BitmapSize) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MediaFrameReader?>! {
+        try _IMediaCapture5.CreateFrameReaderWithSubtypeAndSizeAsync(inputSource, outputSubtype, outputSize)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.framesources)
+    public var frameSources : WindowsFoundation.AnyIMapView<String, UWP.MediaFrameSource?>! {
+        get { try! _IMediaCapture5.get_FrameSources() }
+    }
+
+    private lazy var _IMediaCapture6: __ABI_Windows_Media_Capture.IMediaCapture6! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.createmultisourceframereaderasync)
+    public func createMultiSourceFrameReaderAsync(_ inputSources: WindowsFoundation.AnyIIterable<UWP.MediaFrameSource?>!) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MultiSourceMediaFrameReader?>! {
+        try _IMediaCapture6.CreateMultiSourceFrameReaderAsync(inputSources)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapture.capturedeviceexclusivecontrolstatuschanged)
+    public lazy var captureDeviceExclusiveControlStatusChanged : Event<TypedEventHandler<MediaCapture?, MediaCaptureDeviceExclusiveControlStatusChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._IMediaCapture6 else { return .init() }
+          return try! this.add_CaptureDeviceExclusiveControlStatusChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._IMediaCapture6.remove_CaptureDeviceExclusiveControlStatusChanged($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+        _IMediaCaptureVideoPreview = nil
+        _IMediaCapture2 = nil
+        _IClosable = nil
+        _IMediaCapture3 = nil
+        _IMediaCapture4 = nil
+        _IMediaCapture5 = nil
+        _IMediaCapture6 = nil
+    }
+}
+
+// MARK: - MediaCapture Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum MediaCaptureBridge: AbiBridge {
+        public typealias SwiftProjection = MediaCapture
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIMediaCapture>?) -> MediaCapture? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaCaptureMaker: MakeFromAbi {
+    public typealias SwiftType = MediaCapture
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaCapture(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture: WindowsFoundation.IID = .init(
+        Data1: 0xC61AFBB4, Data2: 0xFB10, Data3: 0x4A34, Data4: ( 0xAC,0x18,0xCA,0x80,0xD9,0xC8,0xE7,0xEE ) // C61AFBB4-FB10-4A34-AC18-CA80D9C8E7EE
+    ) 
+
+    public class IMediaCapture: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture }
+
+        public func InitializeAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.InitializeAsync(pThis, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func InitializeWithSettingsAsync(_ mediaCaptureInitializationSettings: UWP.MediaCaptureInitializationSettings?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.InitializeWithSettingsAsync(pThis, RawPointer(mediaCaptureInitializationSettings), &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func StartRecordToStorageFileAsync(_ encodingProfile: UWP.MediaEncodingProfile?, _ file: UWP.AnyIStorageFile?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                let fileWrapper = __ABI_Windows_Storage.IStorageFileWrapper(file)
+                let _file = try! fileWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartRecordToStorageFileAsync(pThis, RawPointer(encodingProfile), _file, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func StartRecordToStreamAsync(_ encodingProfile: UWP.MediaEncodingProfile?, _ stream: UWP.AnyIRandomAccessStream?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                let streamWrapper = __ABI_Windows_Storage_Streams.IRandomAccessStreamWrapper(stream)
+                let _stream = try! streamWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartRecordToStreamAsync(pThis, RawPointer(encodingProfile), _stream, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func StartRecordToCustomSinkAsync(_ encodingProfile: UWP.MediaEncodingProfile?, _ customMediaSink: UWP.AnyIMediaExtension?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                let customMediaSinkWrapper = __ABI_Windows_Media.IMediaExtensionWrapper(customMediaSink)
+                let _customMediaSink = try! customMediaSinkWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartRecordToCustomSinkAsync(pThis, RawPointer(encodingProfile), _customMediaSink, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func StartRecordToCustomSinkIdAsync(_ encodingProfile: UWP.MediaEncodingProfile?, _ customSinkActivationId: String, _ customSinkSettings: WindowsFoundation.AnyIPropertySet?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                let _customSinkActivationId = try! HString(customSinkActivationId)
+                let customSinkSettingsWrapper = __ABI_Windows_Foundation_Collections.IPropertySetWrapper(customSinkSettings)
+                let _customSinkSettings = try! customSinkSettingsWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartRecordToCustomSinkIdAsync(pThis, RawPointer(encodingProfile), _customSinkActivationId.get(), _customSinkSettings, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func StopRecordAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StopRecordAsync(pThis, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func CapturePhotoToStorageFileAsync(_ type: UWP.ImageEncodingProperties?, _ file: UWP.AnyIStorageFile?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                let fileWrapper = __ABI_Windows_Storage.IStorageFileWrapper(file)
+                let _file = try! fileWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CapturePhotoToStorageFileAsync(pThis, RawPointer(type), _file, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func CapturePhotoToStreamAsync(_ type: UWP.ImageEncodingProperties?, _ stream: UWP.AnyIRandomAccessStream?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                let streamWrapper = __ABI_Windows_Storage_Streams.IRandomAccessStreamWrapper(stream)
+                let _stream = try! streamWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CapturePhotoToStreamAsync(pThis, RawPointer(type), _stream, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func AddEffectAsync(_ mediaStreamType: UWP.MediaStreamType, _ effectActivationID: String, _ effectSettings: WindowsFoundation.AnyIPropertySet?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                let _effectActivationID = try! HString(effectActivationID)
+                let effectSettingsWrapper = __ABI_Windows_Foundation_Collections.IPropertySetWrapper(effectSettings)
+                let _effectSettings = try! effectSettingsWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.AddEffectAsync(pThis, mediaStreamType, _effectActivationID.get(), _effectSettings, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func ClearEffectsAsync(_ mediaStreamType: UWP.MediaStreamType) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.ClearEffectsAsync(pThis, mediaStreamType, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func SetEncoderProperty(_ mediaStreamType: UWP.MediaStreamType, _ propertyId: Foundation.UUID, _ propertyValue: Any?) throws {
+            let propertyValueWrapper = __ABI_.AnyWrapper(propertyValue)
+            let _propertyValue = try! propertyValueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetEncoderProperty(pThis, mediaStreamType, .init(from: propertyId), _propertyValue))
+            }
+        }
+
+        public func GetEncoderProperty(_ mediaStreamType: UWP.MediaStreamType, _ propertyId: Foundation.UUID) throws -> Any? {
+            let (propertyValue) = try ComPtrs.initialize { propertyValueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetEncoderProperty(pThis, mediaStreamType, .init(from: propertyId), &propertyValueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: propertyValue)
+        }
+
+        public func add_Failed(_ errorEventHandler: UWP.MediaCaptureFailedEventHandler?) throws -> EventRegistrationToken {
+            var eventCookie: EventRegistrationToken = .init()
+            let errorEventHandlerWrapper = __ABI_Windows_Media_Capture.MediaCaptureFailedEventHandlerWrapper(errorEventHandler)
+            let _errorEventHandler = try! errorEventHandlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_Failed(pThis, _errorEventHandler, &eventCookie))
+            }
+            return eventCookie
+        }
+
+        public func remove_Failed(_ eventCookie: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_Failed(pThis, eventCookie))
+            }
+        }
+
+        public func add_RecordLimitationExceeded(_ recordLimitationExceededEventHandler: UWP.RecordLimitationExceededEventHandler?) throws -> EventRegistrationToken {
+            var eventCookie: EventRegistrationToken = .init()
+            let recordLimitationExceededEventHandlerWrapper = __ABI_Windows_Media_Capture.RecordLimitationExceededEventHandlerWrapper(recordLimitationExceededEventHandler)
+            let _recordLimitationExceededEventHandler = try! recordLimitationExceededEventHandlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_RecordLimitationExceeded(pThis, _recordLimitationExceededEventHandler, &eventCookie))
+            }
+            return eventCookie
+        }
+
+        public func remove_RecordLimitationExceeded(_ eventCookie: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_RecordLimitationExceeded(pThis, eventCookie))
+            }
+        }
+
+        public func get_MediaCaptureSettings() throws -> UWP.MediaCaptureSettings? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MediaCaptureSettings(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.MediaCaptureSettingsBridge.from(abi: value)
+        }
+
+        public func get_AudioDeviceController() throws -> UWP.AudioDeviceController? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioDeviceController(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Devices.AudioDeviceControllerBridge.from(abi: value)
+        }
+
+        public func get_VideoDeviceController() throws -> UWP.VideoDeviceController? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoDeviceController(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Devices.VideoDeviceControllerBridge.from(abi: value)
+        }
+
+        public func SetPreviewMirroring(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetPreviewMirroring(pThis, .init(from: value)))
+            }
+        }
+
+        public func GetPreviewMirroring() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.GetPreviewMirroring(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func SetPreviewRotation(_ value: UWP.VideoRotation) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetPreviewRotation(pThis, value))
+            }
+        }
+
+        public func GetPreviewRotation() throws -> UWP.VideoRotation {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CVideoRotation = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.GetPreviewRotation(pThis, &value))
+            }
+            return value
+        }
+
+        public func SetRecordRotation(_ value: UWP.VideoRotation) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetRecordRotation(pThis, value))
+            }
+        }
+
+        public func GetRecordRotation() throws -> UWP.VideoRotation {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CVideoRotation = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.GetRecordRotation(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoPreview: WindowsFoundation.IID = .init(
+        Data1: 0x27727073, Data2: 0x549E, Data3: 0x447F, Data4: ( 0xA2,0x0A,0x4F,0x03,0xC4,0x79,0xD8,0xC0 ) // 27727073-549E-447F-A20A-4F03C479D8C0
+    ) 
+
+    public class IMediaCaptureVideoPreview: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoPreview }
+
+        public func StartPreviewAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoPreview.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartPreviewAsync(pThis, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func StartPreviewToCustomSinkAsync(_ encodingProfile: UWP.MediaEncodingProfile?, _ customMediaSink: UWP.AnyIMediaExtension?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                let customMediaSinkWrapper = __ABI_Windows_Media.IMediaExtensionWrapper(customMediaSink)
+                let _customMediaSink = try! customMediaSinkWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoPreview.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartPreviewToCustomSinkAsync(pThis, RawPointer(encodingProfile), _customMediaSink, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func StartPreviewToCustomSinkIdAsync(_ encodingProfile: UWP.MediaEncodingProfile?, _ customSinkActivationId: String, _ customSinkSettings: WindowsFoundation.AnyIPropertySet?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                let _customSinkActivationId = try! HString(customSinkActivationId)
+                let customSinkSettingsWrapper = __ABI_Windows_Foundation_Collections.IPropertySetWrapper(customSinkSettings)
+                let _customSinkSettings = try! customSinkSettingsWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoPreview.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartPreviewToCustomSinkIdAsync(pThis, RawPointer(encodingProfile), _customSinkActivationId.get(), _customSinkSettings, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func StopPreviewAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoPreview.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StopPreviewAsync(pThis, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture2: WindowsFoundation.IID = .init(
+        Data1: 0x9CC68260, Data2: 0x7DA1, Data3: 0x4043, Data4: ( 0xB6,0x52,0x21,0xB8,0x87,0x8D,0xAF,0xF9 ) // 9CC68260-7DA1-4043-B652-21B8878DAFF9
+    ) 
+
+    public class IMediaCapture2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture2 }
+
+        public func PrepareLowLagRecordToStorageFileAsync(_ encodingProfile: UWP.MediaEncodingProfile?, _ file: UWP.AnyIStorageFile?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.LowLagMediaRecording?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                let fileWrapper = __ABI_Windows_Storage.IStorageFileWrapper(file)
+                let _file = try! fileWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PrepareLowLagRecordToStorageFileAsync(pThis, RawPointer(encodingProfile), _file, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CLowLagMediaRecordingWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func PrepareLowLagRecordToStreamAsync(_ encodingProfile: UWP.MediaEncodingProfile?, _ stream: UWP.AnyIRandomAccessStream?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.LowLagMediaRecording?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                let streamWrapper = __ABI_Windows_Storage_Streams.IRandomAccessStreamWrapper(stream)
+                let _stream = try! streamWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PrepareLowLagRecordToStreamAsync(pThis, RawPointer(encodingProfile), _stream, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CLowLagMediaRecordingWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func PrepareLowLagRecordToCustomSinkAsync(_ encodingProfile: UWP.MediaEncodingProfile?, _ customMediaSink: UWP.AnyIMediaExtension?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.LowLagMediaRecording?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                let customMediaSinkWrapper = __ABI_Windows_Media.IMediaExtensionWrapper(customMediaSink)
+                let _customMediaSink = try! customMediaSinkWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PrepareLowLagRecordToCustomSinkAsync(pThis, RawPointer(encodingProfile), _customMediaSink, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CLowLagMediaRecordingWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func PrepareLowLagRecordToCustomSinkIdAsync(_ encodingProfile: UWP.MediaEncodingProfile?, _ customSinkActivationId: String, _ customSinkSettings: WindowsFoundation.AnyIPropertySet?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.LowLagMediaRecording?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                let _customSinkActivationId = try! HString(customSinkActivationId)
+                let customSinkSettingsWrapper = __ABI_Windows_Foundation_Collections.IPropertySetWrapper(customSinkSettings)
+                let _customSinkSettings = try! customSinkSettingsWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PrepareLowLagRecordToCustomSinkIdAsync(pThis, RawPointer(encodingProfile), _customSinkActivationId.get(), _customSinkSettings, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CLowLagMediaRecordingWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func PrepareLowLagPhotoCaptureAsync(_ type: UWP.ImageEncodingProperties?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.LowLagPhotoCapture?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PrepareLowLagPhotoCaptureAsync(pThis, RawPointer(type), &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CLowLagPhotoCaptureWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func PrepareLowLagPhotoSequenceCaptureAsync(_ type: UWP.ImageEncodingProperties?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.LowLagPhotoSequenceCapture?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PrepareLowLagPhotoSequenceCaptureAsync(pThis, RawPointer(type), &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CLowLagPhotoSequenceCaptureWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func SetEncodingPropertiesAsync(_ mediaStreamType: UWP.MediaStreamType, _ mediaEncodingProperties: UWP.AnyIMediaEncodingProperties?, _ encoderProperties: UWP.MediaPropertySet?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                let mediaEncodingPropertiesWrapper = __ABI_Windows_Media_MediaProperties.IMediaEncodingPropertiesWrapper(mediaEncodingProperties)
+                let _mediaEncodingProperties = try! mediaEncodingPropertiesWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.SetEncodingPropertiesAsync(pThis, mediaStreamType, _mediaEncodingProperties, RawPointer(encoderProperties), &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture3: WindowsFoundation.IID = .init(
+        Data1: 0xD4136F30, Data2: 0x1564, Data3: 0x466E, Data4: ( 0xBC,0x0A,0xAF,0x94,0xE0,0x2A,0xB0,0x16 ) // D4136F30-1564-466E-BC0A-AF94E02AB016
+    ) 
+
+    public class IMediaCapture3: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture3 }
+
+        public func PrepareVariablePhotoSequenceCaptureAsync(_ type: UWP.ImageEncodingProperties?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.VariablePhotoSequenceCapture?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture3.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PrepareVariablePhotoSequenceCaptureAsync(pThis, RawPointer(type), &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CCore__CVariablePhotoSequenceCaptureWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func add_FocusChanged(_ handler: TypedEventHandler<UWP.MediaCapture?, UWP.MediaCaptureFocusChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CMediaCapture___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureFocusChangedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_FocusChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_FocusChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_FocusChanged(pThis, token))
+            }
+        }
+
+        public func add_PhotoConfirmationCaptured(_ handler: TypedEventHandler<UWP.MediaCapture?, UWP.PhotoConfirmationCapturedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CMediaCapture___x_ABI_CWindows__CMedia__CCapture__CPhotoConfirmationCapturedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_PhotoConfirmationCaptured(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_PhotoConfirmationCaptured(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_PhotoConfirmationCaptured(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4: WindowsFoundation.IID = .init(
+        Data1: 0xBACD6FD6, Data2: 0xFB08, Data3: 0x4947, Data4: ( 0xAE,0xA2,0xCE,0x14,0xEF,0xF0,0xCE,0x13 ) // BACD6FD6-FB08-4947-AEA2-CE14EFF0CE13
+    ) 
+
+    public class IMediaCapture4: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4 }
+
+        public func AddAudioEffectAsync(_ definition: UWP.AnyIAudioEffectDefinition?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.AnyIMediaExtension?>? {
+            let (op) = try ComPtrs.initialize { opAbi in
+                let definitionWrapper = __ABI_Windows_Media_Effects.IAudioEffectDefinitionWrapper(definition)
+                let _definition = try! definitionWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.AddAudioEffectAsync(pThis, _definition, &opAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CIMediaExtensionWrapper.unwrapFrom(abi: op)
+        }
+
+        public func AddVideoEffectAsync(_ definition: UWP.AnyIVideoEffectDefinition?, _ mediaStreamType: UWP.MediaStreamType) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.AnyIMediaExtension?>? {
+            let (op) = try ComPtrs.initialize { opAbi in
+                let definitionWrapper = __ABI_Windows_Media_Effects.IVideoEffectDefinitionWrapper(definition)
+                let _definition = try! definitionWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.AddVideoEffectAsync(pThis, _definition, mediaStreamType, &opAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CIMediaExtensionWrapper.unwrapFrom(abi: op)
+        }
+
+        public func PauseRecordAsync(_ behavior: UWP.MediaCapturePauseBehavior) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PauseRecordAsync(pThis, behavior, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func ResumeRecordAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.ResumeRecordAsync(pThis, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func add_CameraStreamStateChanged(_ handler: TypedEventHandler<UWP.MediaCapture?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CMediaCapture_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_CameraStreamStateChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_CameraStreamStateChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_CameraStreamStateChanged(pThis, token))
+            }
+        }
+
+        public func get_CameraStreamState() throws -> UWP.CameraStreamState {
+            var streamState: __x_ABI_CWindows_CMedia_CDevices_CCameraStreamState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CameraStreamState(pThis, &streamState))
+            }
+            return streamState
+        }
+
+        public func GetPreviewFrameAsync() throws -> WindowsFoundation.AnyIAsyncOperation<UWP.VideoFrame?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetPreviewFrameAsync(pThis, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CVideoFrameWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func GetPreviewFrameCopyAsync(_ destination: UWP.VideoFrame?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.VideoFrame?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetPreviewFrameCopyAsync(pThis, RawPointer(destination), &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CVideoFrameWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func add_ThermalStatusChanged(_ handler: TypedEventHandler<UWP.MediaCapture?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CMediaCapture_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_ThermalStatusChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_ThermalStatusChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_ThermalStatusChanged(pThis, token))
+            }
+        }
+
+        public func get_ThermalStatus() throws -> UWP.MediaCaptureThermalStatus {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureThermalStatus = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ThermalStatus(pThis, &value))
+            }
+            return value
+        }
+
+        public func PrepareAdvancedPhotoCaptureAsync(_ encodingProperties: UWP.ImageEncodingProperties?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.AdvancedPhotoCapture?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture4.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PrepareAdvancedPhotoCaptureAsync(pThis, RawPointer(encodingProperties), &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CAdvancedPhotoCaptureWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture5: WindowsFoundation.IID = .init(
+        Data1: 0xDA787C22, Data2: 0x3A9B, Data3: 0x4720, Data4: ( 0xA7,0x1E,0x97,0x90,0x0A,0x31,0x6E,0x5A ) // DA787C22-3A9B-4720-A71E-97900A316E5A
+    ) 
+
+    public class IMediaCapture5: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture5 }
+
+        public func RemoveEffectAsync(_ effect: UWP.AnyIMediaExtension?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (asyncInfo) = try ComPtrs.initialize { asyncInfoAbi in
+                let effectWrapper = __ABI_Windows_Media.IMediaExtensionWrapper(effect)
+                let _effect = try! effectWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture5.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.RemoveEffectAsync(pThis, _effect, &asyncInfoAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: asyncInfo)
+        }
+
+        public func PauseRecordWithResultAsync(_ behavior: UWP.MediaCapturePauseBehavior) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MediaCapturePauseResult?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture5.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PauseRecordWithResultAsync(pThis, behavior, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CMediaCapturePauseResultWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func StopRecordWithResultAsync() throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MediaCaptureStopResult?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture5.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StopRecordWithResultAsync(pThis, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureStopResultWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func get_FrameSources() throws -> WindowsFoundation.AnyIMapView<String, UWP.MediaFrameSource?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture5.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FrameSources(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIMapView_2_HSTRING___x_ABI_CWindows__CMedia__CCapture__CFrames__CMediaFrameSourceWrapper.unwrapFrom(abi: value)
+        }
+
+        public func CreateFrameReaderAsync(_ inputSource: UWP.MediaFrameSource?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MediaFrameReader?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture5.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateFrameReaderAsync(pThis, RawPointer(inputSource), &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CFrames__CMediaFrameReaderWrapper.unwrapFrom(abi: value)
+        }
+
+        public func CreateFrameReaderWithSubtypeAsync(_ inputSource: UWP.MediaFrameSource?, _ outputSubtype: String) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MediaFrameReader?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _outputSubtype = try! HString(outputSubtype)
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture5.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateFrameReaderWithSubtypeAsync(pThis, RawPointer(inputSource), _outputSubtype.get(), &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CFrames__CMediaFrameReaderWrapper.unwrapFrom(abi: value)
+        }
+
+        public func CreateFrameReaderWithSubtypeAndSizeAsync(_ inputSource: UWP.MediaFrameSource?, _ outputSubtype: String, _ outputSize: UWP.BitmapSize) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MediaFrameReader?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _outputSubtype = try! HString(outputSubtype)
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture5.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateFrameReaderWithSubtypeAndSizeAsync(pThis, RawPointer(inputSource), _outputSubtype.get(), .from(swift: outputSize), &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CFrames__CMediaFrameReaderWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture6: WindowsFoundation.IID = .init(
+        Data1: 0x228948BD, Data2: 0x4B20, Data3: 0x4BB1, Data4: ( 0x9F,0xD6,0xA5,0x83,0x21,0x2A,0x10,0x12 ) // 228948BD-4B20-4BB1-9FD6-A583212A1012
+    ) 
+
+    public class IMediaCapture6: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapture6 }
+
+        public func add_CaptureDeviceExclusiveControlStatusChanged(_ handler: TypedEventHandler<UWP.MediaCapture?, UWP.MediaCaptureDeviceExclusiveControlStatusChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CMediaCapture___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureDeviceExclusiveControlStatusChangedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture6.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_CaptureDeviceExclusiveControlStatusChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_CaptureDeviceExclusiveControlStatusChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture6.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_CaptureDeviceExclusiveControlStatusChanged(pThis, token))
+            }
+        }
+
+        public func CreateMultiSourceFrameReaderAsync(_ inputSources: WindowsFoundation.AnyIIterable<UWP.MediaFrameSource?>?) throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MultiSourceMediaFrameReader?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let inputSourcesWrapper = UWP.__x_ABI_C__FIIterable_1___x_ABI_CWindows__CMedia__CCapture__CFrames__CMediaFrameSourceWrapper(inputSources)
+                let _inputSources = try! inputSourcesWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapture6.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateMultiSourceFrameReaderAsync(pThis, _inputSources, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CFrames__CMultiSourceMediaFrameReaderWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStatics: WindowsFoundation.IID = .init(
+        Data1: 0xACEF81FF, Data2: 0x99ED, Data3: 0x4645, Data4: ( 0x96,0x5E,0x19,0x25,0xCF,0xC6,0x38,0x34 ) // ACEF81FF-99ED-4645-965E-1925CFC63834
+    ) 
+
+    public class IMediaCaptureStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStatics }
+
+        public func IsVideoProfileSupported(_ videoDeviceId: String) throws -> Bool {
+            var value: boolean = 0
+            let _videoDeviceId = try! HString(videoDeviceId)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.IsVideoProfileSupported(pThis, _videoDeviceId.get(), &value))
+            }
+            return .init(from: value)
+        }
+
+        public func FindAllVideoProfiles(_ videoDeviceId: String) throws -> WindowsFoundation.AnyIVectorView<UWP.MediaCaptureVideoProfile?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _videoDeviceId = try! HString(videoDeviceId)
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.FindAllVideoProfiles(pThis, _videoDeviceId.get(), &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIVectorView_1___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureVideoProfileWrapper.unwrapFrom(abi: value)
+        }
+
+        public func FindConcurrentProfiles(_ videoDeviceId: String) throws -> WindowsFoundation.AnyIVectorView<UWP.MediaCaptureVideoProfile?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _videoDeviceId = try! HString(videoDeviceId)
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.FindConcurrentProfiles(pThis, _videoDeviceId.get(), &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIVectorView_1___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureVideoProfileWrapper.unwrapFrom(abi: value)
+        }
+
+        public func FindKnownVideoProfiles(_ videoDeviceId: String, _ name: UWP.KnownVideoProfile) throws -> WindowsFoundation.AnyIVectorView<UWP.MediaCaptureVideoProfile?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _videoDeviceId = try! HString(videoDeviceId)
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.FindKnownVideoProfiles(pThis, _videoDeviceId.get(), name, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIVectorView_1___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureVideoProfileWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MediaCaptureDeviceExclusiveControlStatusChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturedeviceexclusivecontrolstatuschangedeventargs)
+public final class MediaCaptureDeviceExclusiveControlStatusChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IMediaCaptureDeviceExclusiveControlStatusChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureDeviceExclusiveControlStatusChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturedeviceexclusivecontrolstatuschangedeventargs.deviceid)
+    public var deviceId : String {
+        get { try! _default.get_DeviceId() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturedeviceexclusivecontrolstatuschangedeventargs.status)
+    public var status : MediaCaptureDeviceExclusiveControlStatus {
+        get { try! _default.get_Status() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MediaCaptureDeviceExclusiveControlStatusChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum MediaCaptureDeviceExclusiveControlStatusChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = MediaCaptureDeviceExclusiveControlStatusChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureDeviceExclusiveControlStatusChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureDeviceExclusiveControlStatusChangedEventArgs>?) -> MediaCaptureDeviceExclusiveControlStatusChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaCaptureDeviceExclusiveControlStatusChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = MediaCaptureDeviceExclusiveControlStatusChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaCaptureDeviceExclusiveControlStatusChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureDeviceExclusiveControlStatusChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x9D2F920D, Data2: 0xA588, Data3: 0x43C6, Data4: ( 0x89,0xD6,0x5A,0xD3,0x22,0xAF,0x00,0x6A ) // 9D2F920D-A588-43C6-89D6-5AD322AF006A
+    ) 
+
+    public class IMediaCaptureDeviceExclusiveControlStatusChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureDeviceExclusiveControlStatusChangedEventArgs }
+
+        public func get_DeviceId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureDeviceExclusiveControlStatusChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DeviceId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Status() throws -> UWP.MediaCaptureDeviceExclusiveControlStatus {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureDeviceExclusiveControlStatus = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureDeviceExclusiveControlStatusChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Status(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - MediaCaptureFailedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturefailedeventargs)
+public final class MediaCaptureFailedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IMediaCaptureFailedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturefailedeventargs.code)
+    public var code : UInt32 {
+        get { try! _default.get_Code() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturefailedeventargs.message)
+    public var message : String {
+        get { try! _default.get_Message() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MediaCaptureFailedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum MediaCaptureFailedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = MediaCaptureFailedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventArgs>?) -> MediaCaptureFailedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaCaptureFailedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = MediaCaptureFailedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaCaptureFailedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x80FDE3F4, Data2: 0x54C4, Data3: 0x42C0, Data4: ( 0x8D,0x19,0xCE,0xA1,0xA8,0x7C,0xA1,0x8B ) // 80FDE3F4-54C4-42C0-8D19-CEA1A87CA18B
+    ) 
+
+    public class IMediaCaptureFailedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventArgs }
+
+        public func get_Message() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Message(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Code() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFailedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Code(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - MediaCaptureFocusChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturefocuschangedeventargs)
+public final class MediaCaptureFocusChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IMediaCaptureFocusChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFocusChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturefocuschangedeventargs.focusstate)
+    public var focusState : UWP.MediaCaptureFocusState {
+        get { try! _default.get_FocusState() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MediaCaptureFocusChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum MediaCaptureFocusChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = MediaCaptureFocusChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFocusChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFocusChangedEventArgs>?) -> MediaCaptureFocusChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaCaptureFocusChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = MediaCaptureFocusChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaCaptureFocusChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFocusChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x81E1BC7F, Data2: 0x2277, Data3: 0x493E, Data4: ( 0xAB,0xEE,0xD3,0xF4,0x4F,0xF9,0x8C,0x04 ) // 81E1BC7F-2277-493E-ABEE-D3F44FF98C04
+    ) 
+
+    public class IMediaCaptureFocusChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFocusChangedEventArgs }
+
+        public func get_FocusState() throws -> UWP.MediaCaptureFocusState {
+            var value: __x_ABI_CWindows_CMedia_CDevices_CMediaCaptureFocusState = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureFocusChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_FocusState(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - MediaCaptureInitializationSettings
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings)
+public final class MediaCaptureInitializationSettings : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IMediaCaptureInitializationSettings
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Windows.Media.Capture.MediaCaptureInitializationSettings")
+    override public init() {
+        super.init(try! Self._defaultFactory.ActivateInstance())
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.audiodeviceid)
+    public var audioDeviceId : String {
+        get { try! _default.get_AudioDeviceId() }
+        set { try! _default.put_AudioDeviceId(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.photocapturesource)
+    public var photoCaptureSource : PhotoCaptureSource {
+        get { try! _default.get_PhotoCaptureSource() }
+        set { try! _default.put_PhotoCaptureSource(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.streamingcapturemode)
+    public var streamingCaptureMode : StreamingCaptureMode {
+        get { try! _default.get_StreamingCaptureMode() }
+        set { try! _default.put_StreamingCaptureMode(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.videodeviceid)
+    public var videoDeviceId : String {
+        get { try! _default.get_VideoDeviceId() }
+        set { try! _default.put_VideoDeviceId(newValue) }
+    }
+
+    private lazy var _IMediaCaptureInitializationSettings2: __ABI_Windows_Media_Capture.IMediaCaptureInitializationSettings2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.audioprocessing)
+    public var audioProcessing : UWP.AudioProcessing {
+        get { try! _IMediaCaptureInitializationSettings2.get_AudioProcessing() }
+        set { try! _IMediaCaptureInitializationSettings2.put_AudioProcessing(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.mediacategory)
+    public var mediaCategory : MediaCategory {
+        get { try! _IMediaCaptureInitializationSettings2.get_MediaCategory() }
+        set { try! _IMediaCaptureInitializationSettings2.put_MediaCategory(newValue) }
+    }
+
+    private lazy var _IMediaCaptureInitializationSettings3: __ABI_Windows_Media_Capture.IMediaCaptureInitializationSettings3! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.audiosource)
+    public var audioSource : UWP.AnyIMediaSource! {
+        get { try! _IMediaCaptureInitializationSettings3.get_AudioSource() }
+        set { try! _IMediaCaptureInitializationSettings3.put_AudioSource(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.videosource)
+    public var videoSource : UWP.AnyIMediaSource! {
+        get { try! _IMediaCaptureInitializationSettings3.get_VideoSource() }
+        set { try! _IMediaCaptureInitializationSettings3.put_VideoSource(newValue) }
+    }
+
+    private lazy var _IMediaCaptureInitializationSettings4: __ABI_Windows_Media_Capture.IMediaCaptureInitializationSettings4! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.photomediadescription)
+    public var photoMediaDescription : MediaCaptureVideoProfileMediaDescription! {
+        get { try! _IMediaCaptureInitializationSettings4.get_PhotoMediaDescription() }
+        set { try! _IMediaCaptureInitializationSettings4.put_PhotoMediaDescription(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.previewmediadescription)
+    public var previewMediaDescription : MediaCaptureVideoProfileMediaDescription! {
+        get { try! _IMediaCaptureInitializationSettings4.get_PreviewMediaDescription() }
+        set { try! _IMediaCaptureInitializationSettings4.put_PreviewMediaDescription(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.recordmediadescription)
+    public var recordMediaDescription : MediaCaptureVideoProfileMediaDescription! {
+        get { try! _IMediaCaptureInitializationSettings4.get_RecordMediaDescription() }
+        set { try! _IMediaCaptureInitializationSettings4.put_RecordMediaDescription(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.videoprofile)
+    public var videoProfile : MediaCaptureVideoProfile! {
+        get { try! _IMediaCaptureInitializationSettings4.get_VideoProfile() }
+        set { try! _IMediaCaptureInitializationSettings4.put_VideoProfile(newValue) }
+    }
+
+    private lazy var _IMediaCaptureInitializationSettings5: __ABI_Windows_Media_Capture.IMediaCaptureInitializationSettings5! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.memorypreference)
+    public var memoryPreference : MediaCaptureMemoryPreference {
+        get { try! _IMediaCaptureInitializationSettings5.get_MemoryPreference() }
+        set { try! _IMediaCaptureInitializationSettings5.put_MemoryPreference(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.sharingmode)
+    public var sharingMode : MediaCaptureSharingMode {
+        get { try! _IMediaCaptureInitializationSettings5.get_SharingMode() }
+        set { try! _IMediaCaptureInitializationSettings5.put_SharingMode(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.sourcegroup)
+    public var sourceGroup : UWP.MediaFrameSourceGroup! {
+        get { try! _IMediaCaptureInitializationSettings5.get_SourceGroup() }
+        set { try! _IMediaCaptureInitializationSettings5.put_SourceGroup(newValue) }
+    }
+
+    private lazy var _IMediaCaptureInitializationSettings6: __ABI_Windows_Media_Capture.IMediaCaptureInitializationSettings6! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacaptureinitializationsettings.alwaysplaysystemshuttersound)
+    public var alwaysPlaySystemShutterSound : Bool {
+        get { try! _IMediaCaptureInitializationSettings6.get_AlwaysPlaySystemShutterSound() }
+        set { try! _IMediaCaptureInitializationSettings6.put_AlwaysPlaySystemShutterSound(newValue) }
+    }
+
+    deinit {
+        _default = nil
+        _IMediaCaptureInitializationSettings2 = nil
+        _IMediaCaptureInitializationSettings3 = nil
+        _IMediaCaptureInitializationSettings4 = nil
+        _IMediaCaptureInitializationSettings5 = nil
+        _IMediaCaptureInitializationSettings6 = nil
+    }
+}
+
+// MARK: - MediaCaptureInitializationSettings Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum MediaCaptureInitializationSettingsBridge: AbiBridge {
+        public typealias SwiftProjection = MediaCaptureInitializationSettings
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings>?) -> MediaCaptureInitializationSettings? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaCaptureInitializationSettingsMaker: MakeFromAbi {
+    public typealias SwiftType = MediaCaptureInitializationSettings
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaCaptureInitializationSettings(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings: WindowsFoundation.IID = .init(
+        Data1: 0x9782BA70, Data2: 0xEA65, Data3: 0x4900, Data4: ( 0x93,0x56,0x8C,0xA8,0x87,0x72,0x68,0x84 ) // 9782BA70-EA65-4900-9356-8CA887726884
+    ) 
+
+    public class IMediaCaptureInitializationSettings: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings }
+
+        public func put_AudioDeviceId(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AudioDeviceId(pThis, _value.get()))
+            }
+        }
+
+        public func get_AudioDeviceId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioDeviceId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_VideoDeviceId(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VideoDeviceId(pThis, _value.get()))
+            }
+        }
+
+        public func get_VideoDeviceId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoDeviceId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_StreamingCaptureMode(_ value: UWP.StreamingCaptureMode) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_StreamingCaptureMode(pThis, value))
+            }
+        }
+
+        public func get_StreamingCaptureMode() throws -> UWP.StreamingCaptureMode {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CStreamingCaptureMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_StreamingCaptureMode(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_PhotoCaptureSource(_ value: UWP.PhotoCaptureSource) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PhotoCaptureSource(pThis, value))
+            }
+        }
+
+        public func get_PhotoCaptureSource() throws -> UWP.PhotoCaptureSource {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CPhotoCaptureSource = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PhotoCaptureSource(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings2: WindowsFoundation.IID = .init(
+        Data1: 0x404E0626, Data2: 0xC9DC, Data3: 0x43E9, Data4: ( 0xAE,0xE4,0xE6,0xBF,0x1B,0x57,0xB4,0x4C ) // 404E0626-C9DC-43E9-AEE4-E6BF1B57B44C
+    ) 
+
+    public class IMediaCaptureInitializationSettings2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings2 }
+
+        public func put_MediaCategory(_ value: UWP.MediaCategory) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MediaCategory(pThis, value))
+            }
+        }
+
+        public func get_MediaCategory() throws -> UWP.MediaCategory {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CMediaCategory = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MediaCategory(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_AudioProcessing(_ value: UWP.AudioProcessing) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AudioProcessing(pThis, value))
+            }
+        }
+
+        public func get_AudioProcessing() throws -> UWP.AudioProcessing {
+            var value: __x_ABI_CWindows_CMedia_CAudioProcessing = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioProcessing(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings3: WindowsFoundation.IID = .init(
+        Data1: 0x4160519D, Data2: 0xBE48, Data3: 0x4730, Data4: ( 0x81,0x04,0x0C,0xF6,0xE9,0xE9,0x79,0x48 ) // 4160519D-BE48-4730-8104-0CF6E9E97948
+    ) 
+
+    public class IMediaCaptureInitializationSettings3: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings3 }
+
+        public func put_AudioSource(_ value: UWP.AnyIMediaSource?) throws {
+            let valueWrapper = __ABI_Windows_Media_Core.IMediaSourceWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AudioSource(pThis, _value))
+            }
+        }
+
+        public func get_AudioSource() throws -> UWP.AnyIMediaSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings3.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioSource(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Media_Core.IMediaSourceWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_VideoSource(_ value: UWP.AnyIMediaSource?) throws {
+            let valueWrapper = __ABI_Windows_Media_Core.IMediaSourceWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VideoSource(pThis, _value))
+            }
+        }
+
+        public func get_VideoSource() throws -> UWP.AnyIMediaSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings3.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoSource(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Media_Core.IMediaSourceWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings4: WindowsFoundation.IID = .init(
+        Data1: 0xF502A537, Data2: 0x4CB7, Data3: 0x4D28, Data4: ( 0x95,0xED,0x4F,0x9F,0x01,0x2E,0x05,0x18 ) // F502A537-4CB7-4D28-95ED-4F9F012E0518
+    ) 
+
+    public class IMediaCaptureInitializationSettings4: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings4 }
+
+        public func get_VideoProfile() throws -> UWP.MediaCaptureVideoProfile? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings4.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoProfile(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.MediaCaptureVideoProfileBridge.from(abi: value)
+        }
+
+        public func put_VideoProfile(_ value: UWP.MediaCaptureVideoProfile?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VideoProfile(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_PreviewMediaDescription() throws -> UWP.MediaCaptureVideoProfileMediaDescription? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings4.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PreviewMediaDescription(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.MediaCaptureVideoProfileMediaDescriptionBridge.from(abi: value)
+        }
+
+        public func put_PreviewMediaDescription(_ value: UWP.MediaCaptureVideoProfileMediaDescription?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PreviewMediaDescription(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_RecordMediaDescription() throws -> UWP.MediaCaptureVideoProfileMediaDescription? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings4.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RecordMediaDescription(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.MediaCaptureVideoProfileMediaDescriptionBridge.from(abi: value)
+        }
+
+        public func put_RecordMediaDescription(_ value: UWP.MediaCaptureVideoProfileMediaDescription?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_RecordMediaDescription(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_PhotoMediaDescription() throws -> UWP.MediaCaptureVideoProfileMediaDescription? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings4.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PhotoMediaDescription(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.MediaCaptureVideoProfileMediaDescriptionBridge.from(abi: value)
+        }
+
+        public func put_PhotoMediaDescription(_ value: UWP.MediaCaptureVideoProfileMediaDescription?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PhotoMediaDescription(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings5: WindowsFoundation.IID = .init(
+        Data1: 0xD5A2E3B8, Data2: 0x2626, Data3: 0x4E94, Data4: ( 0xB7,0xB3,0x53,0x08,0xA0,0xF6,0x4B,0x1A ) // D5A2E3B8-2626-4E94-B7B3-5308A0F64B1A
+    ) 
+
+    public class IMediaCaptureInitializationSettings5: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings5 }
+
+        public func get_SourceGroup() throws -> UWP.MediaFrameSourceGroup? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings5.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SourceGroup(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.MediaFrameSourceGroupBridge.from(abi: value)
+        }
+
+        public func put_SourceGroup(_ value: UWP.MediaFrameSourceGroup?) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SourceGroup(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_SharingMode() throws -> UWP.MediaCaptureSharingMode {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureSharingMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SharingMode(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_SharingMode(_ value: UWP.MediaCaptureSharingMode) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SharingMode(pThis, value))
+            }
+        }
+
+        public func get_MemoryPreference() throws -> UWP.MediaCaptureMemoryPreference {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CMediaCaptureMemoryPreference = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MemoryPreference(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MemoryPreference(_ value: UWP.MediaCaptureMemoryPreference) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MemoryPreference(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings6: WindowsFoundation.IID = .init(
+        Data1: 0xB2E26B47, Data2: 0x3DB1, Data3: 0x4D33, Data4: ( 0xAB,0x63,0x0F,0xFA,0x09,0x05,0x65,0x85 ) // B2E26B47-3DB1-4D33-AB63-0FFA09056585
+    ) 
+
+    public class IMediaCaptureInitializationSettings6: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings6 }
+
+        public func get_AlwaysPlaySystemShutterSound() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings6.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AlwaysPlaySystemShutterSound(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_AlwaysPlaySystemShutterSound(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureInitializationSettings6.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AlwaysPlaySystemShutterSound(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+}
+// MARK: - MediaCapturePauseResult
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturepauseresult)
+public final class MediaCapturePauseResult : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IMediaCapturePauseResult
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCapturePauseResult
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturepauseresult.lastframe)
+    public var lastFrame : UWP.VideoFrame! {
+        get { try! _default.get_LastFrame() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturepauseresult.recordduration)
+    public var recordDuration : WindowsFoundation.TimeSpan {
+        get { try! _default.get_RecordDuration() }
+    }
+
+    private lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturepauseresult.close)
+    public func close() throws {
+        try _IClosable.Close()
+    }
+
+    deinit {
+        _default = nil
+        _IClosable = nil
+    }
+}
+
+// MARK: - MediaCapturePauseResult Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum MediaCapturePauseResultBridge: AbiBridge {
+        public typealias SwiftProjection = MediaCapturePauseResult
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCapturePauseResult
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIMediaCapturePauseResult>?) -> MediaCapturePauseResult? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaCapturePauseResultMaker: MakeFromAbi {
+    public typealias SwiftType = MediaCapturePauseResult
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaCapturePauseResult(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapturePauseResult: WindowsFoundation.IID = .init(
+        Data1: 0xAEC47CA3, Data2: 0x4477, Data3: 0x4B04, Data4: ( 0xA0,0x6F,0x2C,0x1C,0x51,0x82,0xFE,0x9D ) // AEC47CA3-4477-4B04-A06F-2C1C5182FE9D
+    ) 
+
+    public class IMediaCapturePauseResult: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCapturePauseResult }
+
+        public func get_LastFrame() throws -> UWP.VideoFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapturePauseResult.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LastFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media.VideoFrameBridge.from(abi: value)
+        }
+
+        public func get_RecordDuration() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCapturePauseResult.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RecordDuration(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MediaCaptureSettings
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings)
+public final class MediaCaptureSettings : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IMediaCaptureSettings
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.audiodeviceid)
+    public var audioDeviceId : String {
+        get { try! _default.get_AudioDeviceId() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.photocapturesource)
+    public var photoCaptureSource : PhotoCaptureSource {
+        get { try! _default.get_PhotoCaptureSource() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.streamingcapturemode)
+    public var streamingCaptureMode : StreamingCaptureMode {
+        get { try! _default.get_StreamingCaptureMode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.videodevicecharacteristic)
+    public var videoDeviceCharacteristic : VideoDeviceCharacteristic {
+        get { try! _default.get_VideoDeviceCharacteristic() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.videodeviceid)
+    public var videoDeviceId : String {
+        get { try! _default.get_VideoDeviceId() }
+    }
+
+    private lazy var _IMediaCaptureSettings2: __ABI_Windows_Media_Capture.IMediaCaptureSettings2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.audioprocessing)
+    public var audioProcessing : UWP.AudioProcessing {
+        get { try! _IMediaCaptureSettings2.get_AudioProcessing() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.camerasoundrequiredforregion)
+    public var cameraSoundRequiredForRegion : Bool {
+        get { try! _IMediaCaptureSettings2.get_CameraSoundRequiredForRegion() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.concurrentrecordandphotosequencesupported)
+    public var concurrentRecordAndPhotoSequenceSupported : Bool {
+        get { try! _IMediaCaptureSettings2.get_ConcurrentRecordAndPhotoSequenceSupported() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.concurrentrecordandphotosupported)
+    public var concurrentRecordAndPhotoSupported : Bool {
+        get { try! _IMediaCaptureSettings2.get_ConcurrentRecordAndPhotoSupported() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.horizontal35mmequivalentfocallength)
+    public var horizontal35mmEquivalentFocalLength : UInt32? {
+        get { try! _IMediaCaptureSettings2.get_Horizontal35mmEquivalentFocalLength() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.mediacategory)
+    public var mediaCategory : MediaCategory {
+        get { try! _IMediaCaptureSettings2.get_MediaCategory() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.pitchoffsetdegrees)
+    public var pitchOffsetDegrees : Int32? {
+        get { try! _IMediaCaptureSettings2.get_PitchOffsetDegrees() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.vertical35mmequivalentfocallength)
+    public var vertical35mmEquivalentFocalLength : UInt32? {
+        get { try! _IMediaCaptureSettings2.get_Vertical35mmEquivalentFocalLength() }
+    }
+
+    private lazy var _IMediaCaptureSettings3: __ABI_Windows_Media_Capture.IMediaCaptureSettings3! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturesettings.direct3d11device)
+    public var direct3D11Device : UWP.AnyIDirect3DDevice! {
+        get { try! _IMediaCaptureSettings3.get_Direct3D11Device() }
+    }
+
+    deinit {
+        _default = nil
+        _IMediaCaptureSettings2 = nil
+        _IMediaCaptureSettings3 = nil
+    }
+}
+
+// MARK: - MediaCaptureSettings Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum MediaCaptureSettingsBridge: AbiBridge {
+        public typealias SwiftProjection = MediaCaptureSettings
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings>?) -> MediaCaptureSettings? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaCaptureSettingsMaker: MakeFromAbi {
+    public typealias SwiftType = MediaCaptureSettings
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaCaptureSettings(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings: WindowsFoundation.IID = .init(
+        Data1: 0x1D83AAFE, Data2: 0x6D45, Data3: 0x4477, Data4: ( 0x8D,0xC4,0xAC,0x5B,0xC0,0x1C,0x40,0x91 ) // 1D83AAFE-6D45-4477-8DC4-AC5BC01C4091
+    ) 
+
+    public class IMediaCaptureSettings: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings }
+
+        public func get_AudioDeviceId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioDeviceId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_VideoDeviceId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoDeviceId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_StreamingCaptureMode() throws -> UWP.StreamingCaptureMode {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CStreamingCaptureMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_StreamingCaptureMode(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_PhotoCaptureSource() throws -> UWP.PhotoCaptureSource {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CPhotoCaptureSource = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PhotoCaptureSource(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_VideoDeviceCharacteristic() throws -> UWP.VideoDeviceCharacteristic {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CVideoDeviceCharacteristic = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoDeviceCharacteristic(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings2: WindowsFoundation.IID = .init(
+        Data1: 0x6F9E7CFB, Data2: 0xFA9F, Data3: 0x4B13, Data4: ( 0x9C,0xBE,0x5A,0xB9,0x4F,0x1F,0x34,0x93 ) // 6F9E7CFB-FA9F-4B13-9CBE-5AB94F1F3493
+    ) 
+
+    public class IMediaCaptureSettings2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings2 }
+
+        public func get_ConcurrentRecordAndPhotoSupported() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ConcurrentRecordAndPhotoSupported(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_ConcurrentRecordAndPhotoSequenceSupported() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ConcurrentRecordAndPhotoSequenceSupported(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_CameraSoundRequiredForRegion() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CameraSoundRequiredForRegion(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Horizontal35mmEquivalentFocalLength() throws -> UInt32? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Horizontal35mmEquivalentFocalLength(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_UINT32Wrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_PitchOffsetDegrees() throws -> Int32? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PitchOffsetDegrees(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_intWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_Vertical35mmEquivalentFocalLength() throws -> UInt32? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Vertical35mmEquivalentFocalLength(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1_UINT32Wrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_MediaCategory() throws -> UWP.MediaCategory {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CMediaCategory = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MediaCategory(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_AudioProcessing() throws -> UWP.AudioProcessing {
+            var value: __x_ABI_CWindows_CMedia_CAudioProcessing = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioProcessing(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings3: WindowsFoundation.IID = .init(
+        Data1: 0x303C67C2, Data2: 0x8058, Data3: 0x4B1B, Data4: ( 0xB8,0x77,0x8C,0x2E,0xF3,0x52,0x84,0x40 ) // 303C67C2-8058-4B1B-B877-8C2EF3528440
+    ) 
+
+    public class IMediaCaptureSettings3: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings3 }
+
+        public func get_Direct3D11Device() throws -> UWP.AnyIDirect3DDevice? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureSettings3.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Direct3D11Device(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Graphics_DirectX_Direct3D11.IDirect3DDeviceWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MediaCaptureStopResult
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturestopresult)
+public final class MediaCaptureStopResult : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IMediaCaptureStopResult
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStopResult
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturestopresult.lastframe)
+    public var lastFrame : UWP.VideoFrame! {
+        get { try! _default.get_LastFrame() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturestopresult.recordduration)
+    public var recordDuration : WindowsFoundation.TimeSpan {
+        get { try! _default.get_RecordDuration() }
+    }
+
+    private lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturestopresult.close)
+    public func close() throws {
+        try _IClosable.Close()
+    }
+
+    deinit {
+        _default = nil
+        _IClosable = nil
+    }
+}
+
+// MARK: - MediaCaptureStopResult Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum MediaCaptureStopResultBridge: AbiBridge {
+        public typealias SwiftProjection = MediaCaptureStopResult
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStopResult
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStopResult>?) -> MediaCaptureStopResult? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaCaptureStopResultMaker: MakeFromAbi {
+    public typealias SwiftType = MediaCaptureStopResult
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaCaptureStopResult(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStopResult: WindowsFoundation.IID = .init(
+        Data1: 0xF9DB6A2A, Data2: 0xA092, Data3: 0x4AD1, Data4: ( 0x97,0xD4,0xF2,0x01,0xF9,0xD0,0x82,0xDB ) // F9DB6A2A-A092-4AD1-97D4-F201F9D082DB
+    ) 
+
+    public class IMediaCaptureStopResult: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStopResult }
+
+        public func get_LastFrame() throws -> UWP.VideoFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStopResult.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LastFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media.VideoFrameBridge.from(abi: value)
+        }
+
+        public func get_RecordDuration() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureStopResult.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RecordDuration(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MediaCaptureVideoProfile
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturevideoprofile)
+public final class MediaCaptureVideoProfile : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IMediaCaptureVideoProfile
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturevideoprofile.getconcurrency)
+    public func getConcurrency() throws -> WindowsFoundation.AnyIVectorView<MediaCaptureVideoProfile?>! {
+        try _default.GetConcurrency()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturevideoprofile.id)
+    public var id : String {
+        get { try! _default.get_Id() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturevideoprofile.supportedphotomediadescription)
+    public var supportedPhotoMediaDescription : WindowsFoundation.AnyIVectorView<MediaCaptureVideoProfileMediaDescription?>! {
+        get { try! _default.get_SupportedPhotoMediaDescription() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturevideoprofile.supportedpreviewmediadescription)
+    public var supportedPreviewMediaDescription : WindowsFoundation.AnyIVectorView<MediaCaptureVideoProfileMediaDescription?>! {
+        get { try! _default.get_SupportedPreviewMediaDescription() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturevideoprofile.supportedrecordmediadescription)
+    public var supportedRecordMediaDescription : WindowsFoundation.AnyIVectorView<MediaCaptureVideoProfileMediaDescription?>! {
+        get { try! _default.get_SupportedRecordMediaDescription() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturevideoprofile.videodeviceid)
+    public var videoDeviceId : String {
+        get { try! _default.get_VideoDeviceId() }
+    }
+
+    private lazy var _IMediaCaptureVideoProfile2: __ABI_Windows_Media_Capture.IMediaCaptureVideoProfile2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturevideoprofile.framesourceinfos)
+    public var frameSourceInfos : WindowsFoundation.AnyIVectorView<UWP.MediaFrameSourceInfo?>! {
+        get { try! _IMediaCaptureVideoProfile2.get_FrameSourceInfos() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturevideoprofile.properties)
+    public var properties : WindowsFoundation.AnyIMapView<Foundation.UUID, Any?>! {
+        get { try! _IMediaCaptureVideoProfile2.get_Properties() }
+    }
+
+    deinit {
+        _default = nil
+        _IMediaCaptureVideoProfile2 = nil
+    }
+}
+
+// MARK: - MediaCaptureVideoProfile Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum MediaCaptureVideoProfileBridge: AbiBridge {
+        public typealias SwiftProjection = MediaCaptureVideoProfile
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile>?) -> MediaCaptureVideoProfile? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaCaptureVideoProfileMaker: MakeFromAbi {
+    public typealias SwiftType = MediaCaptureVideoProfile
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaCaptureVideoProfile(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile: WindowsFoundation.IID = .init(
+        Data1: 0x21A073BF, Data2: 0xA3EE, Data3: 0x4ECF, Data4: ( 0x9E,0xF6,0x50,0xB0,0xBC,0x4E,0x13,0x05 ) // 21A073BF-A3EE-4ECF-9EF6-50B0BC4E1305
+    ) 
+
+    public class IMediaCaptureVideoProfile: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile }
+
+        public func get_Id() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Id(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_VideoDeviceId() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoDeviceId(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_SupportedPreviewMediaDescription() throws -> WindowsFoundation.AnyIVectorView<UWP.MediaCaptureVideoProfileMediaDescription?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SupportedPreviewMediaDescription(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIVectorView_1___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureVideoProfileMediaDescriptionWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_SupportedRecordMediaDescription() throws -> WindowsFoundation.AnyIVectorView<UWP.MediaCaptureVideoProfileMediaDescription?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SupportedRecordMediaDescription(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIVectorView_1___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureVideoProfileMediaDescriptionWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_SupportedPhotoMediaDescription() throws -> WindowsFoundation.AnyIVectorView<UWP.MediaCaptureVideoProfileMediaDescription?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SupportedPhotoMediaDescription(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIVectorView_1___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureVideoProfileMediaDescriptionWrapper.unwrapFrom(abi: value)
+        }
+
+        public func GetConcurrency() throws -> WindowsFoundation.AnyIVectorView<UWP.MediaCaptureVideoProfile?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetConcurrency(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIVectorView_1___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureVideoProfileWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile2: WindowsFoundation.IID = .init(
+        Data1: 0x97DDC95F, Data2: 0x94CE, Data3: 0x468F, Data4: ( 0x93,0x16,0xFC,0x5B,0xC2,0x63,0x8F,0x6B ) // 97DDC95F-94CE-468F-9316-FC5BC2638F6B
+    ) 
+
+    public class IMediaCaptureVideoProfile2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile2 }
+
+        public func get_FrameSourceInfos() throws -> WindowsFoundation.AnyIVectorView<UWP.MediaFrameSourceInfo?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FrameSourceInfos(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIVectorView_1___x_ABI_CWindows__CMedia__CCapture__CFrames__CMediaFrameSourceInfoWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_Properties() throws -> WindowsFoundation.AnyIMapView<Foundation.UUID, Any?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIMediaCaptureVideoProfile2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Properties(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIMapView_2_GUID_IInspectableWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
 // MARK: - MediaCaptureVideoProfileMediaDescription
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.mediacapturevideoprofilemediadescription)
@@ -229,6 +12616,611 @@ extension __ABI_Windows_Media_Capture {
                 }
             }
             return UWP.__x_ABI_C__FIMapView_2_GUID_IInspectableWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - OptionalReferencePhotoCapturedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.optionalreferencephotocapturedeventargs)
+public final class OptionalReferencePhotoCapturedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IOptionalReferencePhotoCapturedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIOptionalReferencePhotoCapturedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.optionalreferencephotocapturedeventargs.context)
+    public var context : Any! {
+        get { try! _default.get_Context() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.optionalreferencephotocapturedeventargs.frame)
+    public var frame : CapturedFrame! {
+        get { try! _default.get_Frame() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - OptionalReferencePhotoCapturedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum OptionalReferencePhotoCapturedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = OptionalReferencePhotoCapturedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIOptionalReferencePhotoCapturedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIOptionalReferencePhotoCapturedEventArgs>?) -> OptionalReferencePhotoCapturedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class OptionalReferencePhotoCapturedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = OptionalReferencePhotoCapturedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return OptionalReferencePhotoCapturedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIOptionalReferencePhotoCapturedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x470F88B3, Data2: 0x1E6D, Data3: 0x4051, Data4: ( 0x9C,0x8B,0xF1,0xD8,0x5A,0xF0,0x47,0xB7 ) // 470F88B3-1E6D-4051-9C8B-F1D85AF047B7
+    ) 
+
+    public class IOptionalReferencePhotoCapturedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIOptionalReferencePhotoCapturedEventArgs }
+
+        public func get_Frame() throws -> UWP.CapturedFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIOptionalReferencePhotoCapturedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Frame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.CapturedFrameBridge.from(abi: value)
+        }
+
+        public func get_Context() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIOptionalReferencePhotoCapturedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Context(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - PhotoCapturedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.photocapturedeventargs)
+public final class PhotoCapturedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IPhotoCapturedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIPhotoCapturedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.photocapturedeventargs.capturetimeoffset)
+    public var captureTimeOffset : WindowsFoundation.TimeSpan {
+        get { try! _default.get_CaptureTimeOffset() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.photocapturedeventargs.frame)
+    public var frame : CapturedFrame! {
+        get { try! _default.get_Frame() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.photocapturedeventargs.thumbnail)
+    public var thumbnail : CapturedFrame! {
+        get { try! _default.get_Thumbnail() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - PhotoCapturedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum PhotoCapturedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = PhotoCapturedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIPhotoCapturedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIPhotoCapturedEventArgs>?) -> PhotoCapturedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class PhotoCapturedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = PhotoCapturedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return PhotoCapturedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIPhotoCapturedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x373BFBC1, Data2: 0x984E, Data3: 0x4FF0, Data4: ( 0xBF,0x85,0x1C,0x00,0xAA,0xBC,0x5A,0x45 ) // 373BFBC1-984E-4FF0-BF85-1C00AABC5A45
+    ) 
+
+    public class IPhotoCapturedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIPhotoCapturedEventArgs }
+
+        public func get_Frame() throws -> UWP.CapturedFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIPhotoCapturedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Frame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.CapturedFrameBridge.from(abi: value)
+        }
+
+        public func get_Thumbnail() throws -> UWP.CapturedFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIPhotoCapturedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Thumbnail(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.CapturedFrameBridge.from(abi: value)
+        }
+
+        public func get_CaptureTimeOffset() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIPhotoCapturedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CaptureTimeOffset(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - PhotoConfirmationCapturedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.photoconfirmationcapturedeventargs)
+public final class PhotoConfirmationCapturedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IPhotoConfirmationCapturedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIPhotoConfirmationCapturedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.photoconfirmationcapturedeventargs.capturetimeoffset)
+    public var captureTimeOffset : WindowsFoundation.TimeSpan {
+        get { try! _default.get_CaptureTimeOffset() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.photoconfirmationcapturedeventargs.frame)
+    public var frame : CapturedFrame! {
+        get { try! _default.get_Frame() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - PhotoConfirmationCapturedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum PhotoConfirmationCapturedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = PhotoConfirmationCapturedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIPhotoConfirmationCapturedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIPhotoConfirmationCapturedEventArgs>?) -> PhotoConfirmationCapturedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class PhotoConfirmationCapturedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = PhotoConfirmationCapturedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return PhotoConfirmationCapturedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIPhotoConfirmationCapturedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xAB473672, Data2: 0xC28A, Data3: 0x4827, Data4: ( 0x8F,0x8D,0x36,0x36,0xD3,0xBE,0xB5,0x1E ) // AB473672-C28A-4827-8F8D-3636D3BEB51E
+    ) 
+
+    public class IPhotoConfirmationCapturedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIPhotoConfirmationCapturedEventArgs }
+
+        public func get_Frame() throws -> UWP.CapturedFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIPhotoConfirmationCapturedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Frame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.CapturedFrameBridge.from(abi: value)
+        }
+
+        public func get_CaptureTimeOffset() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIPhotoConfirmationCapturedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CaptureTimeOffset(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - ScreenCapture
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.screencapture)
+public final class ScreenCapture : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IScreenCapture
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIScreenCapture
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static let _IScreenCaptureStatics: __ABI_Windows_Media_Capture.IScreenCaptureStatics = try! RoGetActivationFactory("Windows.Media.Capture.ScreenCapture")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.screencapture.getforcurrentview)
+    public static func getForCurrentView() throws -> ScreenCapture! {
+        return try _IScreenCaptureStatics.GetForCurrentView()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.screencapture.audiosource)
+    public var audioSource : UWP.AnyIMediaSource! {
+        get { try! _default.get_AudioSource() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.screencapture.isaudiosuspended)
+    public var isAudioSuspended : Bool {
+        get { try! _default.get_IsAudioSuspended() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.screencapture.isvideosuspended)
+    public var isVideoSuspended : Bool {
+        get { try! _default.get_IsVideoSuspended() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.screencapture.videosource)
+    public var videoSource : UWP.AnyIMediaSource! {
+        get { try! _default.get_VideoSource() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.screencapture.sourcesuspensionchanged)
+    public lazy var sourceSuspensionChanged : Event<TypedEventHandler<ScreenCapture?, SourceSuspensionChangedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_SourceSuspensionChanged($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_SourceSuspensionChanged($0)
+       }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ScreenCapture Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum ScreenCaptureBridge: AbiBridge {
+        public typealias SwiftProjection = ScreenCapture
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIScreenCapture
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIScreenCapture>?) -> ScreenCapture? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ScreenCaptureMaker: MakeFromAbi {
+    public typealias SwiftType = ScreenCapture
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ScreenCapture(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIScreenCapture: WindowsFoundation.IID = .init(
+        Data1: 0x89179EF7, Data2: 0xCD12, Data3: 0x4E0E, Data4: ( 0xA6,0xD4,0x5B,0x3D,0xE9,0x8B,0x2E,0x9B ) // 89179EF7-CD12-4E0E-A6D4-5B3DE98B2E9B
+    ) 
+
+    public class IScreenCapture: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIScreenCapture }
+
+        public func get_AudioSource() throws -> UWP.AnyIMediaSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIScreenCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioSource(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Media_Core.IMediaSourceWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_VideoSource() throws -> UWP.AnyIMediaSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIScreenCapture.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoSource(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Media_Core.IMediaSourceWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_IsAudioSuspended() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIScreenCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsAudioSuspended(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_IsVideoSuspended() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIScreenCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsVideoSuspended(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func add_SourceSuspensionChanged(_ handler: TypedEventHandler<UWP.ScreenCapture?, UWP.SourceSuspensionChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CScreenCapture___x_ABI_CWindows__CMedia__CCapture__CSourceSuspensionChangedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIScreenCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_SourceSuspensionChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_SourceSuspensionChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIScreenCapture.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_SourceSuspensionChanged(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIScreenCaptureStatics: WindowsFoundation.IID = .init(
+        Data1: 0xC898C3B0, Data2: 0xC8A5, Data3: 0x11E2, Data4: ( 0x8B,0x8B,0x08,0x00,0x20,0x0C,0x9A,0x66 ) // C898C3B0-C8A5-11E2-8B8B-0800200C9A66
+    ) 
+
+    public class IScreenCaptureStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIScreenCaptureStatics }
+
+        public func GetForCurrentView() throws -> UWP.ScreenCapture? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIScreenCaptureStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetForCurrentView(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture.ScreenCaptureBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - SourceSuspensionChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.sourcesuspensionchangedeventargs)
+public final class SourceSuspensionChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.ISourceSuspensionChangedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CISourceSuspensionChangedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.sourcesuspensionchangedeventargs.isaudiosuspended)
+    public var isAudioSuspended : Bool {
+        get { try! _default.get_IsAudioSuspended() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.sourcesuspensionchangedeventargs.isvideosuspended)
+    public var isVideoSuspended : Bool {
+        get { try! _default.get_IsVideoSuspended() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - SourceSuspensionChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum SourceSuspensionChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = SourceSuspensionChangedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CISourceSuspensionChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CISourceSuspensionChangedEventArgs>?) -> SourceSuspensionChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class SourceSuspensionChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = SourceSuspensionChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return SourceSuspensionChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CISourceSuspensionChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x2ECE7B5E, Data2: 0xD49B, Data3: 0x4394, Data4: ( 0xBC,0x32,0xF9,0x7D,0x6C,0xED,0xEC,0x1C ) // 2ECE7B5E-D49B-4394-BC32-F97D6CEDEC1C
+    ) 
+
+    public class ISourceSuspensionChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CISourceSuspensionChangedEventArgs }
+
+        public func get_IsAudioSuspended() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CISourceSuspensionChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsAudioSuspended(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_IsVideoSuspended() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CISourceSuspensionChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsVideoSuspended(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+}
+// MARK: - VideoStreamConfiguration
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.videostreamconfiguration)
+public final class VideoStreamConfiguration : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture.IVideoStreamConfiguration
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIVideoStreamConfiguration
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.videostreamconfiguration.inputproperties)
+    public var inputProperties : UWP.VideoEncodingProperties! {
+        get { try! _default.get_InputProperties() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.videostreamconfiguration.outputproperties)
+    public var outputProperties : UWP.VideoEncodingProperties! {
+        get { try! _default.get_OutputProperties() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - VideoStreamConfiguration Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture {
+    public enum VideoStreamConfigurationBridge: AbiBridge {
+        public typealias SwiftProjection = VideoStreamConfiguration
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CIVideoStreamConfiguration
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CIVideoStreamConfiguration>?) -> VideoStreamConfiguration? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class VideoStreamConfigurationMaker: MakeFromAbi {
+    public typealias SwiftType = VideoStreamConfiguration
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return VideoStreamConfiguration(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CIVideoStreamConfiguration: WindowsFoundation.IID = .init(
+        Data1: 0xD8770A6F, Data2: 0x4390, Data3: 0x4B5E, Data4: ( 0xAD,0x3E,0x0F,0x8A,0xF0,0x96,0x34,0x90 ) // D8770A6F-4390-4B5E-AD3E-0F8AF0963490
+    ) 
+
+    public class IVideoStreamConfiguration: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CIVideoStreamConfiguration }
+
+        public func get_InputProperties() throws -> UWP.VideoEncodingProperties? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIVideoStreamConfiguration.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_InputProperties(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_MediaProperties.VideoEncodingPropertiesBridge.from(abi: value)
+        }
+
+        public func get_OutputProperties() throws -> UWP.VideoEncodingProperties? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CIVideoStreamConfiguration.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_OutputProperties(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_MediaProperties.VideoEncodingPropertiesBridge.from(abi: value)
         }
 
     }

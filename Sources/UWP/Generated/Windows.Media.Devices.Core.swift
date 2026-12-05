@@ -329,6 +329,136 @@ extension __ABI_Windows_Media_Devices_Core {
     }
 
 }
+// MARK: - DepthCorrelatedCoordinateMapper
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.devices.core.depthcorrelatedcoordinatemapper)
+public final class DepthCorrelatedCoordinateMapper : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable {
+    private typealias SwiftABI = __ABI_Windows_Media_Devices_Core.IDepthCorrelatedCoordinateMapper
+    private typealias CABI = __x_ABI_CWindows_CMedia_CDevices_CCore_CIDepthCorrelatedCoordinateMapper
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.devices.core.depthcorrelatedcoordinatemapper.close)
+    public func close() throws {
+        try _IClosable.Close()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.devices.core.depthcorrelatedcoordinatemapper.unprojectpoint)
+    public func unprojectPoint(_ sourcePoint: WindowsFoundation.Point, _ targetCoordinateSystem: UWP.SpatialCoordinateSystem!) throws -> WindowsFoundation.Vector3 {
+        try _default.UnprojectPoint(sourcePoint, targetCoordinateSystem)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.devices.core.depthcorrelatedcoordinatemapper.unprojectpoints)
+    public func unprojectPoints(_ sourcePoints: [WindowsFoundation.Point], _ targetCoordinateSystem: UWP.SpatialCoordinateSystem!, _ results: inout [WindowsFoundation.Vector3]) throws {
+        try _default.UnprojectPoints(sourcePoints, targetCoordinateSystem, &results)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.devices.core.depthcorrelatedcoordinatemapper.mappoint)
+    public func mapPoint(_ sourcePoint: WindowsFoundation.Point, _ targetCoordinateSystem: UWP.SpatialCoordinateSystem!, _ targetCameraIntrinsics: CameraIntrinsics!) throws -> WindowsFoundation.Point {
+        try _default.MapPoint(sourcePoint, targetCoordinateSystem, targetCameraIntrinsics)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.devices.core.depthcorrelatedcoordinatemapper.mappoints)
+    public func mapPoints(_ sourcePoints: [WindowsFoundation.Point], _ targetCoordinateSystem: UWP.SpatialCoordinateSystem!, _ targetCameraIntrinsics: CameraIntrinsics!, _ results: inout [WindowsFoundation.Point]) throws {
+        try _default.MapPoints(sourcePoints, targetCoordinateSystem, targetCameraIntrinsics, &results)
+    }
+
+    deinit {
+        _IClosable = nil
+        _default = nil
+    }
+}
+
+// MARK: - DepthCorrelatedCoordinateMapper Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Devices_Core {
+    public enum DepthCorrelatedCoordinateMapperBridge: AbiBridge {
+        public typealias SwiftProjection = DepthCorrelatedCoordinateMapper
+        public typealias CABI = __x_ABI_CWindows_CMedia_CDevices_CCore_CIDepthCorrelatedCoordinateMapper
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CDevices_CCore_CIDepthCorrelatedCoordinateMapper>?) -> DepthCorrelatedCoordinateMapper? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class DepthCorrelatedCoordinateMapperMaker: MakeFromAbi {
+    public typealias SwiftType = DepthCorrelatedCoordinateMapper
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return DepthCorrelatedCoordinateMapper(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Devices_Core {
+    private static let IID___x_ABI_CWindows_CMedia_CDevices_CCore_CIDepthCorrelatedCoordinateMapper: WindowsFoundation.IID = .init(
+        Data1: 0xF95D89FB, Data2: 0x8AF0, Data3: 0x4CB0, Data4: ( 0x92,0x6D,0x69,0x68,0x66,0xE5,0x04,0x6A ) // F95D89FB-8AF0-4CB0-926D-696866E5046A
+    ) 
+
+    public class IDepthCorrelatedCoordinateMapper: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CDevices_CCore_CIDepthCorrelatedCoordinateMapper }
+
+        public func UnprojectPoint(_ sourcePoint: WindowsFoundation.Point, _ targetCoordinateSystem: UWP.SpatialCoordinateSystem?) throws -> WindowsFoundation.Vector3 {
+            var result: __x_ABI_CWindows_CFoundation_CNumerics_CVector3 = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CDevices_CCore_CIDepthCorrelatedCoordinateMapper.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.UnprojectPoint(pThis, .from(swift: sourcePoint), RawPointer(targetCoordinateSystem), &result))
+            }
+            return .from(abi: result)
+        }
+
+        public func UnprojectPoints(_ sourcePoints: [WindowsFoundation.Point], _ targetCoordinateSystem: UWP.SpatialCoordinateSystem?, _ results: inout [WindowsFoundation.Vector3]) throws {
+            try sourcePoints.toABI { _sourcePoints in
+                var _resultsBuffer = results.map { $0.toABI() }
+                try _resultsBuffer.withUnsafeMutableBufferPointer { buffer in
+                let _results: WinRTArrayAbi<__x_ABI_CWindows_CFoundation_CNumerics_CVector3> = (UInt32(buffer.count), buffer.baseAddress)
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CDevices_CCore_CIDepthCorrelatedCoordinateMapper.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.UnprojectPoints(pThis, _sourcePoints.count, _sourcePoints.start, RawPointer(targetCoordinateSystem), _results.count, _results.start))
+                }
+                    results = .from(abi: _results)
+            }
+            }
+        }
+
+        public func MapPoint(_ sourcePoint: WindowsFoundation.Point, _ targetCoordinateSystem: UWP.SpatialCoordinateSystem?, _ targetCameraIntrinsics: UWP.CameraIntrinsics?) throws -> WindowsFoundation.Point {
+            var result: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CDevices_CCore_CIDepthCorrelatedCoordinateMapper.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MapPoint(pThis, .from(swift: sourcePoint), RawPointer(targetCoordinateSystem), RawPointer(targetCameraIntrinsics), &result))
+            }
+            return .from(abi: result)
+        }
+
+        public func MapPoints(_ sourcePoints: [WindowsFoundation.Point], _ targetCoordinateSystem: UWP.SpatialCoordinateSystem?, _ targetCameraIntrinsics: UWP.CameraIntrinsics?, _ results: inout [WindowsFoundation.Point]) throws {
+            try sourcePoints.toABI { _sourcePoints in
+                var _resultsBuffer = results.map { $0.toABI() }
+                try _resultsBuffer.withUnsafeMutableBufferPointer { buffer in
+                let _results: WinRTArrayAbi<__x_ABI_CWindows_CFoundation_CPoint> = (UInt32(buffer.count), buffer.baseAddress)
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CDevices_CCore_CIDepthCorrelatedCoordinateMapper.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.MapPoints(pThis, _sourcePoints.count, _sourcePoints.start, RawPointer(targetCoordinateSystem), RawPointer(targetCameraIntrinsics), _results.count, _results.start))
+                }
+                    results = .from(abi: _results)
+            }
+            }
+        }
+
+    }
+
+}
 // MARK: - FrameControlCapabilities
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.devices.core.framecontrolcapabilities)

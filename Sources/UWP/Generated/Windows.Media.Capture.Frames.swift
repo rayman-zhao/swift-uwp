@@ -4,6 +4,45 @@ import Foundation
 @_spi(WinRTInternal) @_spi(WinRTImplements) import WindowsFoundation
 import CWinRT
 
+// MARK: - MediaFrameReaderAcquisitionMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereaderacquisitionmode)
+public typealias MediaFrameReaderAcquisitionMode = __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameReaderAcquisitionMode
+
+extension UWP.MediaFrameReaderAcquisitionMode {
+    public static var realtime : UWP.MediaFrameReaderAcquisitionMode {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameReaderAcquisitionMode_Realtime
+    }
+    public static var buffered : UWP.MediaFrameReaderAcquisitionMode {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameReaderAcquisitionMode_Buffered
+    }
+}
+extension UWP.MediaFrameReaderAcquisitionMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - MediaFrameReaderStartStatus
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereaderstartstatus)
+public typealias MediaFrameReaderStartStatus = __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameReaderStartStatus
+
+extension UWP.MediaFrameReaderStartStatus {
+    public static var success : UWP.MediaFrameReaderStartStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameReaderStartStatus_Success
+    }
+    public static var unknownFailure : UWP.MediaFrameReaderStartStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameReaderStartStatus_UnknownFailure
+    }
+    public static var deviceNotAvailable : UWP.MediaFrameReaderStartStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameReaderStartStatus_DeviceNotAvailable
+    }
+    public static var outputFormatNotSupported : UWP.MediaFrameReaderStartStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameReaderStartStatus_OutputFormatNotSupported
+    }
+    public static var exclusiveControlNotAvailable : UWP.MediaFrameReaderStartStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameReaderStartStatus_ExclusiveControlNotAvailable
+    }
+}
+extension UWP.MediaFrameReaderStartStatus: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - MediaFrameSourceGetPropertyStatus
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframesourcegetpropertystatus)
@@ -85,6 +124,367 @@ extension UWP.MediaFrameSourceSetPropertyStatus {
 }
 extension UWP.MediaFrameSourceSetPropertyStatus: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - MultiSourceMediaFrameReaderStartStatus
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframereaderstartstatus)
+public typealias MultiSourceMediaFrameReaderStartStatus = __x_ABI_CWindows_CMedia_CCapture_CFrames_CMultiSourceMediaFrameReaderStartStatus
+
+extension UWP.MultiSourceMediaFrameReaderStartStatus {
+    public static var success : UWP.MultiSourceMediaFrameReaderStartStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMultiSourceMediaFrameReaderStartStatus_Success
+    }
+    public static var notSupported : UWP.MultiSourceMediaFrameReaderStartStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMultiSourceMediaFrameReaderStartStatus_NotSupported
+    }
+    public static var insufficientResources : UWP.MultiSourceMediaFrameReaderStartStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMultiSourceMediaFrameReaderStartStatus_InsufficientResources
+    }
+    public static var deviceNotAvailable : UWP.MultiSourceMediaFrameReaderStartStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMultiSourceMediaFrameReaderStartStatus_DeviceNotAvailable
+    }
+    public static var unknownFailure : UWP.MultiSourceMediaFrameReaderStartStatus {
+        __x_ABI_CWindows_CMedia_CCapture_CFrames_CMultiSourceMediaFrameReaderStartStatus_UnknownFailure
+    }
+}
+extension UWP.MultiSourceMediaFrameReaderStartStatus: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - AudioMediaFrame
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.audiomediaframe)
+public final class AudioMediaFrame : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture_Frames.IAudioMediaFrame
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIAudioMediaFrame
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.audiomediaframe.getaudioframe)
+    public func getAudioFrame() throws -> UWP.AudioFrame! {
+        try _default.GetAudioFrame()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.audiomediaframe.audioencodingproperties)
+    public var audioEncodingProperties : UWP.AudioEncodingProperties! {
+        get { try! _default.get_AudioEncodingProperties() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.audiomediaframe.framereference)
+    public var frameReference : MediaFrameReference! {
+        get { try! _default.get_FrameReference() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AudioMediaFrame Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture_Frames {
+    public enum AudioMediaFrameBridge: AbiBridge {
+        public typealias SwiftProjection = AudioMediaFrame
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIAudioMediaFrame
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CFrames_CIAudioMediaFrame>?) -> AudioMediaFrame? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AudioMediaFrameMaker: MakeFromAbi {
+    public typealias SwiftType = AudioMediaFrame
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AudioMediaFrame(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture_Frames {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIAudioMediaFrame: WindowsFoundation.IID = .init(
+        Data1: 0xA3A9FEFF, Data2: 0x8021, Data3: 0x441B, Data4: ( 0x9A,0x46,0xE7,0xF0,0x13,0x7B,0x79,0x81 ) // A3A9FEFF-8021-441B-9A46-E7F0137B7981
+    ) 
+
+    public class IAudioMediaFrame: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIAudioMediaFrame }
+
+        public func get_FrameReference() throws -> UWP.MediaFrameReference? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIAudioMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FrameReference(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.MediaFrameReferenceBridge.from(abi: value)
+        }
+
+        public func get_AudioEncodingProperties() throws -> UWP.AudioEncodingProperties? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIAudioMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioEncodingProperties(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_MediaProperties.AudioEncodingPropertiesBridge.from(abi: value)
+        }
+
+        public func GetAudioFrame() throws -> UWP.AudioFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIAudioMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetAudioFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media.AudioFrameBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - BufferMediaFrame
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.buffermediaframe)
+public final class BufferMediaFrame : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture_Frames.IBufferMediaFrame
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIBufferMediaFrame
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.buffermediaframe.buffer)
+    public var buffer : UWP.AnyIBuffer! {
+        get { try! _default.get_Buffer() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.buffermediaframe.framereference)
+    public var frameReference : MediaFrameReference! {
+        get { try! _default.get_FrameReference() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - BufferMediaFrame Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture_Frames {
+    public enum BufferMediaFrameBridge: AbiBridge {
+        public typealias SwiftProjection = BufferMediaFrame
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIBufferMediaFrame
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CFrames_CIBufferMediaFrame>?) -> BufferMediaFrame? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class BufferMediaFrameMaker: MakeFromAbi {
+    public typealias SwiftType = BufferMediaFrame
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return BufferMediaFrame(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture_Frames {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIBufferMediaFrame: WindowsFoundation.IID = .init(
+        Data1: 0xB5B153C7, Data2: 0x9B84, Data3: 0x4062, Data4: ( 0xB7,0x9C,0xA3,0x65,0xB2,0x59,0x68,0x54 ) // B5B153C7-9B84-4062-B79C-A365B2596854
+    ) 
+
+    public class IBufferMediaFrame: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIBufferMediaFrame }
+
+        public func get_FrameReference() throws -> UWP.MediaFrameReference? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIBufferMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FrameReference(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.MediaFrameReferenceBridge.from(abi: value)
+        }
+
+        public func get_Buffer() throws -> UWP.AnyIBuffer? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIBufferMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Buffer(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Storage_Streams.IBufferWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - DepthMediaFrame
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.depthmediaframe)
+public final class DepthMediaFrame : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture_Frames.IDepthMediaFrame
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.depthmediaframe.trycreatecoordinatemapper)
+    public func tryCreateCoordinateMapper(_ cameraIntrinsics: UWP.CameraIntrinsics!, _ coordinateSystem: UWP.SpatialCoordinateSystem!) throws -> UWP.DepthCorrelatedCoordinateMapper! {
+        try _default.TryCreateCoordinateMapper(cameraIntrinsics, coordinateSystem)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.depthmediaframe.depthformat)
+    public var depthFormat : DepthMediaFrameFormat! {
+        get { try! _default.get_DepthFormat() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.depthmediaframe.framereference)
+    public var frameReference : MediaFrameReference! {
+        get { try! _default.get_FrameReference() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.depthmediaframe.videomediaframe)
+    public var videoMediaFrame : VideoMediaFrame! {
+        get { try! _default.get_VideoMediaFrame() }
+    }
+
+    private lazy var _IDepthMediaFrame2: __ABI_Windows_Media_Capture_Frames.IDepthMediaFrame2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.depthmediaframe.maxreliabledepth)
+    public var maxReliableDepth : UInt32 {
+        get { try! _IDepthMediaFrame2.get_MaxReliableDepth() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.depthmediaframe.minreliabledepth)
+    public var minReliableDepth : UInt32 {
+        get { try! _IDepthMediaFrame2.get_MinReliableDepth() }
+    }
+
+    deinit {
+        _default = nil
+        _IDepthMediaFrame2 = nil
+    }
+}
+
+// MARK: - DepthMediaFrame Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture_Frames {
+    public enum DepthMediaFrameBridge: AbiBridge {
+        public typealias SwiftProjection = DepthMediaFrame
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame>?) -> DepthMediaFrame? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class DepthMediaFrameMaker: MakeFromAbi {
+    public typealias SwiftType = DepthMediaFrame
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return DepthMediaFrame(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture_Frames {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame: WindowsFoundation.IID = .init(
+        Data1: 0x47135E4F, Data2: 0x8549, Data3: 0x45C0, Data4: ( 0x92,0x5B,0x80,0xD3,0x5E,0xFD,0xB1,0x0A ) // 47135E4F-8549-45C0-925B-80D35EFDB10A
+    ) 
+
+    public class IDepthMediaFrame: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame }
+
+        public func get_FrameReference() throws -> UWP.MediaFrameReference? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FrameReference(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.MediaFrameReferenceBridge.from(abi: value)
+        }
+
+        public func get_VideoMediaFrame() throws -> UWP.VideoMediaFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoMediaFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.VideoMediaFrameBridge.from(abi: value)
+        }
+
+        public func get_DepthFormat() throws -> UWP.DepthMediaFrameFormat? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DepthFormat(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.DepthMediaFrameFormatBridge.from(abi: value)
+        }
+
+        public func TryCreateCoordinateMapper(_ cameraIntrinsics: UWP.CameraIntrinsics?, _ coordinateSystem: UWP.SpatialCoordinateSystem?) throws -> UWP.DepthCorrelatedCoordinateMapper? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.TryCreateCoordinateMapper(pThis, RawPointer(cameraIntrinsics), RawPointer(coordinateSystem), &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Devices_Core.DepthCorrelatedCoordinateMapperBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame2: WindowsFoundation.IID = .init(
+        Data1: 0x6CCA473D, Data2: 0xC4A4, Data3: 0x4176, Data4: ( 0xB0,0xCD,0x33,0xEA,0xE3,0xB3,0x5A,0xA3 ) // 6CCA473D-C4A4-4176-B0CD-33EAE3B35AA3
+    ) 
+
+    public class IDepthMediaFrame2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame2 }
+
+        public func get_MaxReliableDepth() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxReliableDepth(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_MinReliableDepth() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIDepthMediaFrame2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinReliableDepth(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
 // MARK: - DepthMediaFrameFormat
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.depthmediaframeformat)
@@ -166,6 +566,163 @@ extension __ABI_Windows_Media_Capture_Frames {
             }
             return value
         }
+
+    }
+
+}
+// MARK: - InfraredMediaFrame
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.infraredmediaframe)
+public final class InfraredMediaFrame : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture_Frames.IInfraredMediaFrame
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIInfraredMediaFrame
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.infraredmediaframe.framereference)
+    public var frameReference : MediaFrameReference! {
+        get { try! _default.get_FrameReference() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.infraredmediaframe.isilluminated)
+    public var isIlluminated : Bool {
+        get { try! _default.get_IsIlluminated() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.infraredmediaframe.videomediaframe)
+    public var videoMediaFrame : VideoMediaFrame! {
+        get { try! _default.get_VideoMediaFrame() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - InfraredMediaFrame Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture_Frames {
+    public enum InfraredMediaFrameBridge: AbiBridge {
+        public typealias SwiftProjection = InfraredMediaFrame
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIInfraredMediaFrame
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CFrames_CIInfraredMediaFrame>?) -> InfraredMediaFrame? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class InfraredMediaFrameMaker: MakeFromAbi {
+    public typealias SwiftType = InfraredMediaFrame
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return InfraredMediaFrame(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture_Frames {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIInfraredMediaFrame: WindowsFoundation.IID = .init(
+        Data1: 0x3FD13503, Data2: 0x004B, Data3: 0x4F0E, Data4: ( 0x91,0xAC,0x46,0x52,0x99,0xB4,0x16,0x58 ) // 3FD13503-004B-4F0E-91AC-465299B41658
+    ) 
+
+    public class IInfraredMediaFrame: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIInfraredMediaFrame }
+
+        public func get_FrameReference() throws -> UWP.MediaFrameReference? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIInfraredMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FrameReference(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.MediaFrameReferenceBridge.from(abi: value)
+        }
+
+        public func get_VideoMediaFrame() throws -> UWP.VideoMediaFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIInfraredMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoMediaFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.VideoMediaFrameBridge.from(abi: value)
+        }
+
+        public func get_IsIlluminated() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIInfraredMediaFrame.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsIlluminated(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+}
+// MARK: - MediaFrameArrivedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframearrivedeventargs)
+public final class MediaFrameArrivedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture_Frames.IMediaFrameArrivedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameArrivedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MediaFrameArrivedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture_Frames {
+    public enum MediaFrameArrivedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = MediaFrameArrivedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameArrivedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameArrivedEventArgs>?) -> MediaFrameArrivedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaFrameArrivedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = MediaFrameArrivedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaFrameArrivedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture_Frames {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameArrivedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x0B430ADD, Data2: 0xA490, Data3: 0x4435, Data4: ( 0xAD,0xA1,0x9A,0xFF,0xD5,0x52,0x39,0xF7 ) // 0B430ADD-A490-4435-ADA1-9AFFD55239F7
+    ) 
+
+    public class IMediaFrameArrivedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameArrivedEventArgs }
 
     }
 
@@ -322,6 +879,379 @@ extension __ABI_Windows_Media_Capture_Frames {
                 }
             }
             return __IMPL_Windows_Media_MediaProperties.AudioEncodingPropertiesBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MediaFrameReader
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereader)
+public final class MediaFrameReader : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture_Frames.IMediaFrameReader
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereader.close)
+    public func close() throws {
+        try _IClosable.Close()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereader.tryacquirelatestframe)
+    public func tryAcquireLatestFrame() throws -> MediaFrameReference! {
+        try _default.TryAcquireLatestFrame()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereader.startasync)
+    public func startAsync() throws -> WindowsFoundation.AnyIAsyncOperation<MediaFrameReaderStartStatus>! {
+        try _default.StartAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereader.stopasync)
+    public func stopAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.StopAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereader.framearrived)
+    public lazy var frameArrived : Event<TypedEventHandler<MediaFrameReader?, MediaFrameArrivedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_FrameArrived($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_FrameArrived($0)
+       }
+      )
+    }()
+
+    private lazy var _IMediaFrameReader2: __ABI_Windows_Media_Capture_Frames.IMediaFrameReader2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereader.acquisitionmode)
+    public var acquisitionMode : MediaFrameReaderAcquisitionMode {
+        get { try! _IMediaFrameReader2.get_AcquisitionMode() }
+        set { try! _IMediaFrameReader2.put_AcquisitionMode(newValue) }
+    }
+
+    deinit {
+        _IClosable = nil
+        _default = nil
+        _IMediaFrameReader2 = nil
+    }
+}
+
+// MARK: - MediaFrameReader Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture_Frames {
+    public enum MediaFrameReaderBridge: AbiBridge {
+        public typealias SwiftProjection = MediaFrameReader
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader>?) -> MediaFrameReader? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaFrameReaderMaker: MakeFromAbi {
+    public typealias SwiftType = MediaFrameReader
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaFrameReader(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture_Frames {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader: WindowsFoundation.IID = .init(
+        Data1: 0xE4C94395, Data2: 0x2028, Data3: 0x48ED, Data4: ( 0x90,0xB0,0xD1,0xC1,0xB1,0x62,0xE2,0x4C ) // E4C94395-2028-48ED-90B0-D1C1B162E24C
+    ) 
+
+    public class IMediaFrameReader: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader }
+
+        public func add_FrameArrived(_ handler: TypedEventHandler<UWP.MediaFrameReader?, UWP.MediaFrameArrivedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CFrames__CMediaFrameReader___x_ABI_CWindows__CMedia__CCapture__CFrames__CMediaFrameArrivedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_FrameArrived(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_FrameArrived(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_FrameArrived(pThis, token))
+            }
+        }
+
+        public func TryAcquireLatestFrame() throws -> UWP.MediaFrameReference? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.TryAcquireLatestFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.MediaFrameReferenceBridge.from(abi: value)
+        }
+
+        public func StartAsync() throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MediaFrameReaderStartStatus>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartAsync(pThis, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CFrames__CMediaFrameReaderStartStatusWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func StopAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (action) = try ComPtrs.initialize { actionAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StopAsync(pThis, &actionAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: action)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader2: WindowsFoundation.IID = .init(
+        Data1: 0x871127B3, Data2: 0x8531, Data3: 0x4050, Data4: ( 0x87,0xCC,0xA1,0x37,0x33,0xCF,0x3E,0x9B ) // 871127B3-8531-4050-87CC-A13733CF3E9B
+    ) 
+
+    public class IMediaFrameReader2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader2 }
+
+        public func put_AcquisitionMode(_ value: UWP.MediaFrameReaderAcquisitionMode) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AcquisitionMode(pThis, value))
+            }
+        }
+
+        public func get_AcquisitionMode() throws -> UWP.MediaFrameReaderAcquisitionMode {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameReaderAcquisitionMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReader2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AcquisitionMode(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - MediaFrameReference
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereference)
+public final class MediaFrameReference : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture_Frames.IMediaFrameReference
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereference.close)
+    public func close() throws {
+        try _IClosable.Close()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereference.buffermediaframe)
+    public var bufferMediaFrame : BufferMediaFrame! {
+        get { try! _default.get_BufferMediaFrame() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereference.coordinatesystem)
+    public var coordinateSystem : UWP.SpatialCoordinateSystem! {
+        get { try! _default.get_CoordinateSystem() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereference.duration)
+    public var duration : WindowsFoundation.TimeSpan {
+        get { try! _default.get_Duration() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereference.format)
+    public var format : MediaFrameFormat! {
+        get { try! _default.get_Format() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereference.properties)
+    public var properties : WindowsFoundation.AnyIMapView<Foundation.UUID, Any?>! {
+        get { try! _default.get_Properties() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereference.sourcekind)
+    public var sourceKind : MediaFrameSourceKind {
+        get { try! _default.get_SourceKind() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereference.systemrelativetime)
+    public var systemRelativeTime : WindowsFoundation.TimeSpan? {
+        get { try! _default.get_SystemRelativeTime() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereference.videomediaframe)
+    public var videoMediaFrame : VideoMediaFrame! {
+        get { try! _default.get_VideoMediaFrame() }
+    }
+
+    private lazy var _IMediaFrameReference2: __ABI_Windows_Media_Capture_Frames.IMediaFrameReference2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.mediaframereference.audiomediaframe)
+    public var audioMediaFrame : AudioMediaFrame! {
+        get { try! _IMediaFrameReference2.get_AudioMediaFrame() }
+    }
+
+    deinit {
+        _IClosable = nil
+        _default = nil
+        _IMediaFrameReference2 = nil
+    }
+}
+
+// MARK: - MediaFrameReference Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture_Frames {
+    public enum MediaFrameReferenceBridge: AbiBridge {
+        public typealias SwiftProjection = MediaFrameReference
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference>?) -> MediaFrameReference? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaFrameReferenceMaker: MakeFromAbi {
+    public typealias SwiftType = MediaFrameReference
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaFrameReference(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture_Frames {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference: WindowsFoundation.IID = .init(
+        Data1: 0xF6B88641, Data2: 0xF0DC, Data3: 0x4044, Data4: ( 0x8D,0xC9,0x96,0x1C,0xED,0xD0,0x5B,0xAD ) // F6B88641-F0DC-4044-8DC9-961CEDD05BAD
+    ) 
+
+    public class IMediaFrameReference: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference }
+
+        public func get_SourceKind() throws -> UWP.MediaFrameSourceKind {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameSourceKind = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SourceKind(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_Format() throws -> UWP.MediaFrameFormat? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Format(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.MediaFrameFormatBridge.from(abi: value)
+        }
+
+        public func get_SystemRelativeTime() throws -> WindowsFoundation.TimeSpan? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SystemRelativeTime(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIReference_1___x_ABI_CWindows__CFoundation__CTimeSpanWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_Duration() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Duration(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_Properties() throws -> WindowsFoundation.AnyIMapView<Foundation.UUID, Any?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Properties(pThis, &valueAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIMapView_2_GUID_IInspectableWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_BufferMediaFrame() throws -> UWP.BufferMediaFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_BufferMediaFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.BufferMediaFrameBridge.from(abi: value)
+        }
+
+        public func get_VideoMediaFrame() throws -> UWP.VideoMediaFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoMediaFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.VideoMediaFrameBridge.from(abi: value)
+        }
+
+        public func get_CoordinateSystem() throws -> UWP.SpatialCoordinateSystem? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CoordinateSystem(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Perception_Spatial.SpatialCoordinateSystemBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference2: WindowsFoundation.IID = .init(
+        Data1: 0xDDBC3ECC, Data2: 0xD5B2, Data3: 0x49EF, Data4: ( 0x83,0x6A,0x94,0x7D,0x98,0x9B,0x80,0xC1 ) // DDBC3ECC-D5B2-49EF-836A-947D989B80C1
+    ) 
+
+    public class IMediaFrameReference2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference2 }
+
+        public func get_AudioMediaFrame() throws -> UWP.AudioMediaFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMediaFrameReference2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AudioMediaFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.AudioMediaFrameBridge.from(abi: value)
         }
 
     }
@@ -1110,6 +2040,487 @@ extension __ABI_Windows_Media_Capture_Frames {
                 }
             }
             return UWP.__x_ABI_C__FIVectorView_1___x_ABI_CWindows__CMedia__CCapture__CMediaCaptureVideoProfileMediaDescriptionWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MultiSourceMediaFrameArrivedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframearrivedeventargs)
+public final class MultiSourceMediaFrameArrivedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture_Frames.IMultiSourceMediaFrameArrivedEventArgs
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameArrivedEventArgs
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MultiSourceMediaFrameArrivedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture_Frames {
+    public enum MultiSourceMediaFrameArrivedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = MultiSourceMediaFrameArrivedEventArgs
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameArrivedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameArrivedEventArgs>?) -> MultiSourceMediaFrameArrivedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MultiSourceMediaFrameArrivedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = MultiSourceMediaFrameArrivedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MultiSourceMediaFrameArrivedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture_Frames {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameArrivedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x63115E01, Data2: 0xCF51, Data3: 0x48FD, Data4: ( 0xAA,0xB0,0x6D,0x69,0x3E,0xB4,0x81,0x27 ) // 63115E01-CF51-48FD-AAB0-6D693EB48127
+    ) 
+
+    public class IMultiSourceMediaFrameArrivedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameArrivedEventArgs }
+
+    }
+
+}
+// MARK: - MultiSourceMediaFrameReader
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframereader)
+public final class MultiSourceMediaFrameReader : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture_Frames.IMultiSourceMediaFrameReader
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframereader.close)
+    public func close() throws {
+        try _IClosable.Close()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframereader.tryacquirelatestframe)
+    public func tryAcquireLatestFrame() throws -> MultiSourceMediaFrameReference! {
+        try _default.TryAcquireLatestFrame()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframereader.startasync)
+    public func startAsync() throws -> WindowsFoundation.AnyIAsyncOperation<MultiSourceMediaFrameReaderStartStatus>! {
+        try _default.StartAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframereader.stopasync)
+    public func stopAsync() throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.StopAsync()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframereader.framearrived)
+    public lazy var frameArrived : Event<TypedEventHandler<MultiSourceMediaFrameReader?, MultiSourceMediaFrameArrivedEventArgs?>> = {
+      .init(
+        add: { [weak self] in
+          guard let this = self?._default else { return .init() }
+          return try! this.add_FrameArrived($0)
+        },
+        remove: { [weak self] in
+         try? self?._default.remove_FrameArrived($0)
+       }
+      )
+    }()
+
+    private lazy var _IMultiSourceMediaFrameReader2: __ABI_Windows_Media_Capture_Frames.IMultiSourceMediaFrameReader2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframereader.acquisitionmode)
+    public var acquisitionMode : MediaFrameReaderAcquisitionMode {
+        get { try! _IMultiSourceMediaFrameReader2.get_AcquisitionMode() }
+        set { try! _IMultiSourceMediaFrameReader2.put_AcquisitionMode(newValue) }
+    }
+
+    deinit {
+        _IClosable = nil
+        _default = nil
+        _IMultiSourceMediaFrameReader2 = nil
+    }
+}
+
+// MARK: - MultiSourceMediaFrameReader Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture_Frames {
+    public enum MultiSourceMediaFrameReaderBridge: AbiBridge {
+        public typealias SwiftProjection = MultiSourceMediaFrameReader
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader>?) -> MultiSourceMediaFrameReader? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MultiSourceMediaFrameReaderMaker: MakeFromAbi {
+    public typealias SwiftType = MultiSourceMediaFrameReader
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MultiSourceMediaFrameReader(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture_Frames {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader: WindowsFoundation.IID = .init(
+        Data1: 0x8D144402, Data2: 0xF763, Data3: 0x488D, Data4: ( 0x98,0xF2,0xB4,0x37,0xBC,0xF0,0x75,0xE7 ) // 8D144402-F763-488D-98F2-B437BCF075E7
+    ) 
+
+    public class IMultiSourceMediaFrameReader: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader }
+
+        public func add_FrameArrived(_ handler: TypedEventHandler<UWP.MultiSourceMediaFrameReader?, UWP.MultiSourceMediaFrameArrivedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = UWP.__x_ABI_C__FITypedEventHandler_2___x_ABI_CWindows__CMedia__CCapture__CFrames__CMultiSourceMediaFrameReader___x_ABI_CWindows__CMedia__CCapture__CFrames__CMultiSourceMediaFrameArrivedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_FrameArrived(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_FrameArrived(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_FrameArrived(pThis, token))
+            }
+        }
+
+        public func TryAcquireLatestFrame() throws -> UWP.MultiSourceMediaFrameReference? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.TryAcquireLatestFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.MultiSourceMediaFrameReferenceBridge.from(abi: value)
+        }
+
+        public func StartAsync() throws -> WindowsFoundation.AnyIAsyncOperation<UWP.MultiSourceMediaFrameReaderStartStatus>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartAsync(pThis, &operationAbi))
+                }
+            }
+            return UWP.__x_ABI_C__FIAsyncOperation_1___x_ABI_CWindows__CMedia__CCapture__CFrames__CMultiSourceMediaFrameReaderStartStatusWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func StopAsync() throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (action) = try ComPtrs.initialize { actionAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StopAsync(pThis, &actionAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: action)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader2: WindowsFoundation.IID = .init(
+        Data1: 0xEF5C8ABD, Data2: 0xFC5C, Data3: 0x4C6B, Data4: ( 0x9D,0x81,0x3C,0xB9,0xCC,0x63,0x7C,0x26 ) // EF5C8ABD-FC5C-4C6B-9D81-3CB9CC637C26
+    ) 
+
+    public class IMultiSourceMediaFrameReader2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader2 }
+
+        public func put_AcquisitionMode(_ value: UWP.MediaFrameReaderAcquisitionMode) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AcquisitionMode(pThis, value))
+            }
+        }
+
+        public func get_AcquisitionMode() throws -> UWP.MediaFrameReaderAcquisitionMode {
+            var value: __x_ABI_CWindows_CMedia_CCapture_CFrames_CMediaFrameReaderAcquisitionMode = .init(0)
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReader2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AcquisitionMode(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - MultiSourceMediaFrameReference
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframereference)
+public final class MultiSourceMediaFrameReference : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture_Frames.IMultiSourceMediaFrameReference
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReference
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframereference.close)
+    public func close() throws {
+        try _IClosable.Close()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.multisourcemediaframereference.trygetframereferencebysourceid)
+    public func tryGetFrameReferenceBySourceId(_ sourceId: String) throws -> MediaFrameReference! {
+        try _default.TryGetFrameReferenceBySourceId(sourceId)
+    }
+
+    deinit {
+        _IClosable = nil
+        _default = nil
+    }
+}
+
+// MARK: - MultiSourceMediaFrameReference Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture_Frames {
+    public enum MultiSourceMediaFrameReferenceBridge: AbiBridge {
+        public typealias SwiftProjection = MultiSourceMediaFrameReference
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReference
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReference>?) -> MultiSourceMediaFrameReference? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MultiSourceMediaFrameReferenceMaker: MakeFromAbi {
+    public typealias SwiftType = MultiSourceMediaFrameReference
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MultiSourceMediaFrameReference(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture_Frames {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReference: WindowsFoundation.IID = .init(
+        Data1: 0x21964B1A, Data2: 0x7FE2, Data3: 0x44D6, Data4: ( 0x92,0xE5,0x29,0x8E,0x6D,0x28,0x10,0xE9 ) // 21964B1A-7FE2-44D6-92E5-298E6D2810E9
+    ) 
+
+    public class IMultiSourceMediaFrameReference: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReference }
+
+        public func TryGetFrameReferenceBySourceId(_ sourceId: String) throws -> UWP.MediaFrameReference? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _sourceId = try! HString(sourceId)
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIMultiSourceMediaFrameReference.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.TryGetFrameReferenceBySourceId(pThis, _sourceId.get(), &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.MediaFrameReferenceBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - VideoMediaFrame
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.videomediaframe)
+public final class VideoMediaFrame : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Windows_Media_Capture_Frames.IVideoMediaFrame
+    private typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.videomediaframe.getvideoframe)
+    public func getVideoFrame() throws -> UWP.VideoFrame! {
+        try _default.GetVideoFrame()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.videomediaframe.cameraintrinsics)
+    public var cameraIntrinsics : UWP.CameraIntrinsics! {
+        get { try! _default.get_CameraIntrinsics() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.videomediaframe.depthmediaframe)
+    public var depthMediaFrame : DepthMediaFrame! {
+        get { try! _default.get_DepthMediaFrame() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.videomediaframe.direct3dsurface)
+    public var direct3DSurface : UWP.AnyIDirect3DSurface! {
+        get { try! _default.get_Direct3DSurface() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.videomediaframe.framereference)
+    public var frameReference : MediaFrameReference! {
+        get { try! _default.get_FrameReference() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.videomediaframe.infraredmediaframe)
+    public var infraredMediaFrame : InfraredMediaFrame! {
+        get { try! _default.get_InfraredMediaFrame() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.videomediaframe.softwarebitmap)
+    public var softwareBitmap : UWP.SoftwareBitmap! {
+        get { try! _default.get_SoftwareBitmap() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.capture.frames.videomediaframe.videoformat)
+    public var videoFormat : VideoMediaFrameFormat! {
+        get { try! _default.get_VideoFormat() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - VideoMediaFrame Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_Capture_Frames {
+    public enum VideoMediaFrameBridge: AbiBridge {
+        public typealias SwiftProjection = VideoMediaFrame
+        public typealias CABI = __x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame>?) -> VideoMediaFrame? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class VideoMediaFrameMaker: MakeFromAbi {
+    public typealias SwiftType = VideoMediaFrame
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return VideoMediaFrame(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_Capture_Frames {
+    private static let IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame: WindowsFoundation.IID = .init(
+        Data1: 0x00DD4CCB, Data2: 0x32BD, Data3: 0x4FE1, Data4: ( 0xA0,0x13,0x7C,0xC1,0x3C,0xF5,0xDB,0xCF ) // 00DD4CCB-32BD-4FE1-A013-7CC13CF5DBCF
+    ) 
+
+    public class IVideoMediaFrame: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame }
+
+        public func get_FrameReference() throws -> UWP.MediaFrameReference? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FrameReference(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.MediaFrameReferenceBridge.from(abi: value)
+        }
+
+        public func get_VideoFormat() throws -> UWP.VideoMediaFrameFormat? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VideoFormat(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.VideoMediaFrameFormatBridge.from(abi: value)
+        }
+
+        public func get_SoftwareBitmap() throws -> UWP.SoftwareBitmap? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SoftwareBitmap(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Graphics_Imaging.SoftwareBitmapBridge.from(abi: value)
+        }
+
+        public func get_Direct3DSurface() throws -> UWP.AnyIDirect3DSurface? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Direct3DSurface(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Graphics_DirectX_Direct3D11.IDirect3DSurfaceWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_CameraIntrinsics() throws -> UWP.CameraIntrinsics? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CameraIntrinsics(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Devices_Core.CameraIntrinsicsBridge.from(abi: value)
+        }
+
+        public func get_InfraredMediaFrame() throws -> UWP.InfraredMediaFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_InfraredMediaFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.InfraredMediaFrameBridge.from(abi: value)
+        }
+
+        public func get_DepthMediaFrame() throws -> UWP.DepthMediaFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DepthMediaFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Capture_Frames.DepthMediaFrameBridge.from(abi: value)
+        }
+
+        public func GetVideoFrame() throws -> UWP.VideoFrame? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CCapture_CFrames_CIVideoMediaFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetVideoFrame(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media.VideoFrameBridge.from(abi: value)
         }
 
     }

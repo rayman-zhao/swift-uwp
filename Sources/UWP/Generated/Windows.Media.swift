@@ -223,6 +223,128 @@ extension __x_ABI_CWindows_CMedia_CMediaTimeRange {
         .init(Start: .from(swift: swift.start), End: .from(swift: swift.end))
     }
 }
+// MARK: - IMediaExtension
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.imediaextension)
+public protocol IMediaExtension : WinRTInterface {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.imediaextension.setproperties)
+    func setProperties(_ configuration: WindowsFoundation.AnyIPropertySet!) throws
+}
+
+extension IMediaExtension {
+    public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Windows_Media.IMediaExtensionWrapper.IID:
+                let wrapper = __ABI_Windows_Media.IMediaExtensionWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyIMediaExtension = any IMediaExtension
+
+// MARK: - IMediaExtension Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media {
+    public enum IMediaExtensionBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CWindows_CMedia_CIMediaExtension
+        public typealias SwiftABI = __ABI_Windows_Media.IMediaExtension
+        public typealias SwiftProjection = AnyIMediaExtension
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return IMediaExtensionImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Windows_Media.IMediaExtensionVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class IMediaExtensionImpl: IMediaExtension, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = IMediaExtensionBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate var thisPtr: WindowsFoundation.IInspectable { _default }
+        fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.imediaextension.setproperties)
+        fileprivate func setProperties(_ configuration: WindowsFoundation.AnyIPropertySet!) throws {
+            try _default.SetProperties(configuration)
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media {
+    private static let IID___x_ABI_CWindows_CMedia_CIMediaExtension: WindowsFoundation.IID = .init(
+        Data1: 0x07915118, Data2: 0x45DF, Data3: 0x442B, Data4: ( 0x8A,0x3F,0xF7,0x82,0x6A,0x63,0x70,0xAB ) // 07915118-45DF-442B-8A3F-F7826A6370AB
+    ) 
+
+    public class IMediaExtension: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CIMediaExtension }
+
+        open func SetProperties(_ configuration: WindowsFoundation.AnyIPropertySet?) throws {
+            let configurationWrapper = __ABI_Windows_Foundation_Collections.IPropertySetWrapper(configuration)
+            let _configuration = try! configurationWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CIMediaExtension.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetProperties(pThis, _configuration))
+            }
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var IMediaExtensionVTable: __x_ABI_CWindows_CMedia_CIMediaExtensionVtbl = .init(
+        QueryInterface: { IMediaExtensionWrapper.queryInterface($0, $1, $2) },
+        AddRef: { IMediaExtensionWrapper.addRef($0) },
+        Release: { IMediaExtensionWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 3).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Windows_Media.IMediaExtensionWrapper.IID
+            $1!.pointee = 3
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Windows.Media.IMediaExtension").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        SetProperties: {
+            do {
+                guard let __unwrapped__instance = IMediaExtensionWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let configuration: WindowsFoundation.AnyIPropertySet? = __ABI_Windows_Foundation_Collections.IPropertySetWrapper.unwrapFrom(abi: ComPtr($1))
+                try __unwrapped__instance.setProperties(configuration)
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+
+    public typealias IMediaExtensionWrapper = InterfaceWrapperBase<__IMPL_Windows_Media.IMediaExtensionBridge>
+}
+@_spi(WinRTInternal)
+public class IMediaExtensionMaker: MakeFromAbi {
+    public typealias SwiftType = AnyIMediaExtension
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Windows_Media.IMediaExtension = try! abi.QueryInterface()
+        return __IMPL_Windows_Media.IMediaExtensionBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
 // MARK: - IMediaFrame
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.imediaframe)
@@ -3059,6 +3181,292 @@ extension __ABI_Windows_Media {
                 }
             }
             return UWP.__x_ABI_C__FIVector_1_HSTRINGWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - VideoFrame
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe)
+public final class VideoFrame : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable, IMediaFrame {
+    private typealias SwiftABI = __ABI_Windows_Media.IVideoFrame
+    private typealias CABI = __x_ABI_CWindows_CMedia_CIVideoFrame
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static let _IVideoFrameFactory: __ABI_Windows_Media.IVideoFrameFactory = try! RoGetActivationFactory("Windows.Media.VideoFrame")
+    public init(_ format: UWP.BitmapPixelFormat, _ width: Int32, _ height: Int32) {
+        super.init(try! Self._IVideoFrameFactory.Create(format, width, height))
+    }
+
+    public init(_ format: UWP.BitmapPixelFormat, _ width: Int32, _ height: Int32, _ alpha: UWP.BitmapAlphaMode) {
+        super.init(try! Self._IVideoFrameFactory.CreateWithAlpha(format, width, height, alpha))
+    }
+
+    private static let _IVideoFrameStatics: __ABI_Windows_Media.IVideoFrameStatics = try! RoGetActivationFactory("Windows.Media.VideoFrame")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.createasdirect3d11surfacebacked)
+    public static func createAsDirect3D11SurfaceBacked(_ format: UWP.DirectXPixelFormat, _ width: Int32, _ height: Int32) throws -> VideoFrame! {
+        return try _IVideoFrameStatics.CreateAsDirect3D11SurfaceBacked(format, width, height)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.createasdirect3d11surfacebacked)
+    public static func createAsDirect3D11SurfaceBacked(_ format: UWP.DirectXPixelFormat, _ width: Int32, _ height: Int32, _ device: UWP.AnyIDirect3DDevice!) throws -> VideoFrame! {
+        return try _IVideoFrameStatics.CreateAsDirect3D11SurfaceBackedWithDevice(format, width, height, device)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.createwithsoftwarebitmap)
+    public static func createWithSoftwareBitmap(_ bitmap: UWP.SoftwareBitmap!) throws -> VideoFrame! {
+        return try _IVideoFrameStatics.CreateWithSoftwareBitmap(bitmap)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.createwithdirect3d11surface)
+    public static func createWithDirect3D11Surface(_ surface: UWP.AnyIDirect3DSurface!) throws -> VideoFrame! {
+        return try _IVideoFrameStatics.CreateWithDirect3D11Surface(surface)
+    }
+
+    private lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.close)
+    public func close() throws {
+        try _IClosable.Close()
+    }
+
+    private lazy var _IMediaFrame: __ABI_Windows_Media.IMediaFrame! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.duration)
+    public var duration : WindowsFoundation.TimeSpan? {
+        get { try! _IMediaFrame.get_Duration() }
+        set { try! _IMediaFrame.put_Duration(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.extendedproperties)
+    public var extendedProperties : WindowsFoundation.AnyIPropertySet! {
+        get { try! _IMediaFrame.get_ExtendedProperties() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.isdiscontinuous)
+    public var isDiscontinuous : Bool {
+        get { try! _IMediaFrame.get_IsDiscontinuous() }
+        set { try! _IMediaFrame.put_IsDiscontinuous(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.isreadonly)
+    public var isReadOnly : Bool {
+        get { try! _IMediaFrame.get_IsReadOnly() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.relativetime)
+    public var relativeTime : WindowsFoundation.TimeSpan? {
+        get { try! _IMediaFrame.get_RelativeTime() }
+        set { try! _IMediaFrame.put_RelativeTime(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.systemrelativetime)
+    public var systemRelativeTime : WindowsFoundation.TimeSpan? {
+        get { try! _IMediaFrame.get_SystemRelativeTime() }
+        set { try! _IMediaFrame.put_SystemRelativeTime(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.type)
+    public var type : String {
+        get { try! _IMediaFrame.get_Type() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.copytoasync)
+    public func copyToAsync(_ frame: VideoFrame!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.CopyToAsync(frame)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.direct3dsurface)
+    public var direct3DSurface : UWP.AnyIDirect3DSurface! {
+        get { try! _default.get_Direct3DSurface() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.softwarebitmap)
+    public var softwareBitmap : UWP.SoftwareBitmap! {
+        get { try! _default.get_SoftwareBitmap() }
+    }
+
+    private lazy var _IVideoFrame2: __ABI_Windows_Media.IVideoFrame2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.videoframe.copytoasync)
+    public func copyToAsync(_ frame: VideoFrame!, _ sourceBounds: UWP.BitmapBounds?, _ destinationBounds: UWP.BitmapBounds?) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _IVideoFrame2.CopyToWithBoundsAsync(frame, sourceBounds, destinationBounds)
+    }
+
+    deinit {
+        _IClosable = nil
+        _IMediaFrame = nil
+        _default = nil
+        _IVideoFrame2 = nil
+    }
+}
+
+// MARK: - VideoFrame Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media {
+    public enum VideoFrameBridge: AbiBridge {
+        public typealias SwiftProjection = VideoFrame
+        public typealias CABI = __x_ABI_CWindows_CMedia_CIVideoFrame
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CIVideoFrame>?) -> VideoFrame? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class VideoFrameMaker: MakeFromAbi {
+    public typealias SwiftType = VideoFrame
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return VideoFrame(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media {
+    private static let IID___x_ABI_CWindows_CMedia_CIVideoFrame: WindowsFoundation.IID = .init(
+        Data1: 0x0CC06625, Data2: 0x90FC, Data3: 0x4C92, Data4: ( 0xBD,0x95,0x7D,0xED,0x21,0x81,0x9D,0x1C ) // 0CC06625-90FC-4C92-BD95-7DED21819D1C
+    ) 
+
+    public class IVideoFrame: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CIVideoFrame }
+
+        public func get_SoftwareBitmap() throws -> UWP.SoftwareBitmap? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CIVideoFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SoftwareBitmap(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Graphics_Imaging.SoftwareBitmapBridge.from(abi: value)
+        }
+
+        public func CopyToAsync(_ frame: UWP.VideoFrame?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CIVideoFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CopyToAsync(pThis, RawPointer(frame), &valueAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_Direct3DSurface() throws -> UWP.AnyIDirect3DSurface? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CIVideoFrame.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Direct3DSurface(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Windows_Graphics_DirectX_Direct3D11.IDirect3DSurfaceWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CIVideoFrame2: WindowsFoundation.IID = .init(
+        Data1: 0x3837840D, Data2: 0x336C, Data3: 0x4366, Data4: ( 0x8D,0x46,0x06,0x07,0x98,0x73,0x6C,0x5D ) // 3837840D-336C-4366-8D46-060798736C5D
+    ) 
+
+    public class IVideoFrame2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CIVideoFrame2 }
+
+        public func CopyToWithBoundsAsync(_ frame: UWP.VideoFrame?, _ sourceBounds: UWP.BitmapBounds?, _ destinationBounds: UWP.BitmapBounds?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                let sourceBoundsWrapper = UWP.__x_ABI_C__FIReference_1___x_ABI_CWindows__CGraphics__CImaging__CBitmapBoundsWrapper(sourceBounds)
+                let _sourceBounds = try! sourceBoundsWrapper?.toABI { $0 }
+                let destinationBoundsWrapper = UWP.__x_ABI_C__FIReference_1___x_ABI_CWindows__CGraphics__CImaging__CBitmapBoundsWrapper(destinationBounds)
+                let _destinationBounds = try! destinationBoundsWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CIVideoFrame2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CopyToWithBoundsAsync(pThis, RawPointer(frame), _sourceBounds, _destinationBounds, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CIVideoFrameFactory: WindowsFoundation.IID = .init(
+        Data1: 0x014B6D69, Data2: 0x2228, Data3: 0x4C92, Data4: ( 0x92,0xFF,0x50,0xC3,0x80,0xD3,0xE7,0x76 ) // 014B6D69-2228-4C92-92FF-50C380D3E776
+    ) 
+
+    public class IVideoFrameFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CIVideoFrameFactory }
+
+        public func Create(_ format: UWP.BitmapPixelFormat, _ width: Int32, _ height: Int32) throws -> IVideoFrame {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CIVideoFrameFactory.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.Create(pThis, format, width, height, &valueAbi))
+                }
+            }
+            return IVideoFrame(value!)
+        }
+
+        public func CreateWithAlpha(_ format: UWP.BitmapPixelFormat, _ width: Int32, _ height: Int32, _ alpha: UWP.BitmapAlphaMode) throws -> IVideoFrame {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CIVideoFrameFactory.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateWithAlpha(pThis, format, width, height, alpha, &valueAbi))
+                }
+            }
+            return IVideoFrame(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CIVideoFrameStatics: WindowsFoundation.IID = .init(
+        Data1: 0xAB2A556F, Data2: 0x6111, Data3: 0x4B33, Data4: ( 0x8E,0xC3,0x2B,0x20,0x9A,0x02,0xE1,0x7A ) // AB2A556F-6111-4B33-8EC3-2B209A02E17A
+    ) 
+
+    public class IVideoFrameStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CIVideoFrameStatics }
+
+        public func CreateAsDirect3D11SurfaceBacked(_ format: UWP.DirectXPixelFormat, _ width: Int32, _ height: Int32) throws -> UWP.VideoFrame? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CIVideoFrameStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateAsDirect3D11SurfaceBacked(pThis, format, width, height, &resultAbi))
+                }
+            }
+            return __IMPL_Windows_Media.VideoFrameBridge.from(abi: result)
+        }
+
+        public func CreateAsDirect3D11SurfaceBackedWithDevice(_ format: UWP.DirectXPixelFormat, _ width: Int32, _ height: Int32, _ device: UWP.AnyIDirect3DDevice?) throws -> UWP.VideoFrame? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                let deviceWrapper = __ABI_Windows_Graphics_DirectX_Direct3D11.IDirect3DDeviceWrapper(device)
+                let _device = try! deviceWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CIVideoFrameStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateAsDirect3D11SurfaceBackedWithDevice(pThis, format, width, height, _device, &resultAbi))
+                }
+            }
+            return __IMPL_Windows_Media.VideoFrameBridge.from(abi: result)
+        }
+
+        public func CreateWithSoftwareBitmap(_ bitmap: UWP.SoftwareBitmap?) throws -> UWP.VideoFrame? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CIVideoFrameStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateWithSoftwareBitmap(pThis, RawPointer(bitmap), &resultAbi))
+                }
+            }
+            return __IMPL_Windows_Media.VideoFrameBridge.from(abi: result)
+        }
+
+        public func CreateWithDirect3D11Surface(_ surface: UWP.AnyIDirect3DSurface?) throws -> UWP.VideoFrame? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                let surfaceWrapper = __ABI_Windows_Graphics_DirectX_Direct3D11.IDirect3DSurfaceWrapper(surface)
+                let _surface = try! surfaceWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CIVideoFrameStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateWithDirect3D11Surface(pThis, _surface, &resultAbi))
+                }
+            }
+            return __IMPL_Windows_Media.VideoFrameBridge.from(abi: result)
         }
 
     }

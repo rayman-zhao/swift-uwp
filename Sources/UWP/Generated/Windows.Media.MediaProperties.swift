@@ -26,6 +26,24 @@ extension UWP.AudioEncodingQuality {
 }
 extension UWP.AudioEncodingQuality: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - MediaMirroringOptions
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediamirroringoptions)
+public typealias MediaMirroringOptions = __x_ABI_CWindows_CMedia_CMediaProperties_CMediaMirroringOptions
+
+extension UWP.MediaMirroringOptions {
+    public static var none : UWP.MediaMirroringOptions {
+        __x_ABI_CWindows_CMedia_CMediaProperties_CMediaMirroringOptions_None
+    }
+    public static var horizontal : UWP.MediaMirroringOptions {
+        __x_ABI_CWindows_CMedia_CMediaProperties_CMediaMirroringOptions_Horizontal
+    }
+    public static var vertical : UWP.MediaMirroringOptions {
+        __x_ABI_CWindows_CMedia_CMediaProperties_CMediaMirroringOptions_Vertical
+    }
+}
+extension UWP.MediaMirroringOptions: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - MediaPixelFormat
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediapixelformat)
@@ -821,6 +839,420 @@ extension __ABI_Windows_Media_MediaProperties {
     }
 
 }
+// MARK: - H264ProfileIds
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.h264profileids)
+public final class H264ProfileIds {
+    private static let _IH264ProfileIdsStatics: __ABI_Windows_Media_MediaProperties.IH264ProfileIdsStatics = try! RoGetActivationFactory("Windows.Media.MediaProperties.H264ProfileIds")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.h264profileids.baseline)
+    public static var baseline : Int32 {
+        get { try! _IH264ProfileIdsStatics.get_Baseline() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.h264profileids.constrainedbaseline)
+    public static var constrainedBaseline : Int32 {
+        get { try! _IH264ProfileIdsStatics.get_ConstrainedBaseline() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.h264profileids.extended)
+    public static var extended : Int32 {
+        get { try! _IH264ProfileIdsStatics.get_Extended() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.h264profileids.high)
+    public static var high : Int32 {
+        get { try! _IH264ProfileIdsStatics.get_High() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.h264profileids.high10)
+    public static var high10 : Int32 {
+        get { try! _IH264ProfileIdsStatics.get_High10() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.h264profileids.high422)
+    public static var high422 : Int32 {
+        get { try! _IH264ProfileIdsStatics.get_High422() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.h264profileids.high444)
+    public static var high444 : Int32 {
+        get { try! _IH264ProfileIdsStatics.get_High444() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.h264profileids.main)
+    public static var main : Int32 {
+        get { try! _IH264ProfileIdsStatics.get_Main() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.h264profileids.multiviewhigh)
+    public static var multiviewHigh : Int32 {
+        get { try! _IH264ProfileIdsStatics.get_MultiviewHigh() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.h264profileids.stereohigh)
+    public static var stereoHigh : Int32 {
+        get { try! _IH264ProfileIdsStatics.get_StereoHigh() }
+    }
+
+}
+
+// MARK: - H264ProfileIds Internals
+
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_MediaProperties {
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics: WindowsFoundation.IID = .init(
+        Data1: 0x38654CA7, Data2: 0x846A, Data3: 0x4F97, Data4: ( 0xA2,0xE5,0xC3,0xA1,0x5B,0xBF,0x70,0xFD ) // 38654CA7-846A-4F97-A2E5-C3A15BBF70FD
+    ) 
+
+    public class IH264ProfileIdsStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics }
+
+        public func get_ConstrainedBaseline() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ConstrainedBaseline(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_Baseline() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Baseline(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_Extended() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Extended(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_Main() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Main(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_High() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_High(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_High10() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_High10(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_High422() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_High422(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_High444() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_High444(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_StereoHigh() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_StereoHigh(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_MultiviewHigh() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIH264ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MultiviewHigh(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - ImageEncodingProperties
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties)
+public final class ImageEncodingProperties : WinRTClass, @unchecked Sendable, IMediaEncodingProperties {
+    private typealias SwiftABI = __ABI_Windows_Media_MediaProperties.IImageEncodingProperties
+    private typealias CABI = __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties
+    private lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Windows.Media.MediaProperties.ImageEncodingProperties")
+    override public init() {
+        super.init(try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static let _IImageEncodingPropertiesStatics: __ABI_Windows_Media_MediaProperties.IImageEncodingPropertiesStatics = try! RoGetActivationFactory("Windows.Media.MediaProperties.ImageEncodingProperties")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.createjpeg)
+    public static func createJpeg() throws -> ImageEncodingProperties! {
+        return try _IImageEncodingPropertiesStatics.CreateJpeg()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.createpng)
+    public static func createPng() throws -> ImageEncodingProperties! {
+        return try _IImageEncodingPropertiesStatics.CreatePng()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.createjpegxr)
+    public static func createJpegXR() throws -> ImageEncodingProperties! {
+        return try _IImageEncodingPropertiesStatics.CreateJpegXR()
+    }
+
+    private static let _IImageEncodingPropertiesStatics2: __ABI_Windows_Media_MediaProperties.IImageEncodingPropertiesStatics2 = try! RoGetActivationFactory("Windows.Media.MediaProperties.ImageEncodingProperties")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.createuncompressed)
+    public static func createUncompressed(_ format: MediaPixelFormat) throws -> ImageEncodingProperties! {
+        return try _IImageEncodingPropertiesStatics2.CreateUncompressed(format)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.createbmp)
+    public static func createBmp() throws -> ImageEncodingProperties! {
+        return try _IImageEncodingPropertiesStatics2.CreateBmp()
+    }
+
+    private static let _IImageEncodingPropertiesStatics3: __ABI_Windows_Media_MediaProperties.IImageEncodingPropertiesStatics3 = try! RoGetActivationFactory("Windows.Media.MediaProperties.ImageEncodingProperties")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.createheif)
+    public static func createHeif() throws -> ImageEncodingProperties! {
+        return try _IImageEncodingPropertiesStatics3.CreateHeif()
+    }
+
+    private lazy var _IMediaEncodingProperties: __ABI_Windows_Media_MediaProperties.IMediaEncodingProperties! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.properties)
+    public var properties : MediaPropertySet! {
+        get { try! _IMediaEncodingProperties.get_Properties() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.subtype)
+    public var subtype : String {
+        get { try! _IMediaEncodingProperties.get_Subtype() }
+        set { try! _IMediaEncodingProperties.put_Subtype(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.type)
+    public var type : String {
+        get { try! _IMediaEncodingProperties.get_Type() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.height)
+    public var height : UInt32 {
+        get { try! _default.get_Height() }
+        set { try! _default.put_Height(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.width)
+    public var width : UInt32 {
+        get { try! _default.get_Width() }
+        set { try! _default.put_Width(newValue) }
+    }
+
+    private lazy var _IImageEncodingProperties2: __ABI_Windows_Media_MediaProperties.IImageEncodingProperties2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.imageencodingproperties.copy)
+    public func copy() throws -> ImageEncodingProperties! {
+        try _IImageEncodingProperties2.Copy()
+    }
+
+    deinit {
+        _IMediaEncodingProperties = nil
+        _default = nil
+        _IImageEncodingProperties2 = nil
+    }
+}
+
+// MARK: - ImageEncodingProperties Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Windows_Media_MediaProperties {
+    public enum ImageEncodingPropertiesBridge: AbiBridge {
+        public typealias SwiftProjection = ImageEncodingProperties
+        public typealias CABI = __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties
+        public static func from(abi: consuming ComPtr<__x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties>?) -> ImageEncodingProperties? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ImageEncodingPropertiesMaker: MakeFromAbi {
+    public typealias SwiftType = ImageEncodingProperties
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ImageEncodingProperties(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_MediaProperties {
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties: WindowsFoundation.IID = .init(
+        Data1: 0x78625635, Data2: 0xF331, Data3: 0x4189, Data4: ( 0xB1,0xC3,0xB4,0x8D,0x5A,0xE0,0x34,0xF1 ) // 78625635-F331-4189-B1C3-B48D5AE034F1
+    ) 
+
+    public class IImageEncodingProperties: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties }
+
+        public func put_Width(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Width(pThis, value))
+            }
+        }
+
+        public func get_Width() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Width(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Height(_ value: UInt32) throws {
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Height(pThis, value))
+            }
+        }
+
+        public func get_Height() throws -> UInt32 {
+            var value: UINT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Height(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties2: WindowsFoundation.IID = .init(
+        Data1: 0xC854A2DF, Data2: 0xC923, Data3: 0x469B, Data4: ( 0xAC,0x8E,0x6A,0x9F,0x3C,0x1C,0xD9,0xE3 ) // C854A2DF-C923-469B-AC8E-6A9F3C1CD9E3
+    ) 
+
+    public class IImageEncodingProperties2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties2 }
+
+        public func Copy() throws -> UWP.ImageEncodingProperties? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingProperties2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.Copy(pThis, &resultAbi))
+                }
+            }
+            return __IMPL_Windows_Media_MediaProperties.ImageEncodingPropertiesBridge.from(abi: result)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics: WindowsFoundation.IID = .init(
+        Data1: 0x257C68DC, Data2: 0x8B99, Data3: 0x439E, Data4: ( 0xAA,0x59,0x91,0x3A,0x36,0x16,0x12,0x97 ) // 257C68DC-8B99-439E-AA59-913A36161297
+    ) 
+
+    public class IImageEncodingPropertiesStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics }
+
+        public func CreateJpeg() throws -> UWP.ImageEncodingProperties? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateJpeg(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_MediaProperties.ImageEncodingPropertiesBridge.from(abi: value)
+        }
+
+        public func CreatePng() throws -> UWP.ImageEncodingProperties? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreatePng(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_MediaProperties.ImageEncodingPropertiesBridge.from(abi: value)
+        }
+
+        public func CreateJpegXR() throws -> UWP.ImageEncodingProperties? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateJpegXR(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_MediaProperties.ImageEncodingPropertiesBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics2: WindowsFoundation.IID = .init(
+        Data1: 0xF6C25B29, Data2: 0x3824, Data3: 0x46B0, Data4: ( 0x95,0x6E,0x50,0x13,0x29,0xE1,0xBE,0x3C ) // F6C25B29-3824-46B0-956E-501329E1BE3C
+    ) 
+
+    public class IImageEncodingPropertiesStatics2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics2 }
+
+        public func CreateUncompressed(_ format: UWP.MediaPixelFormat) throws -> UWP.ImageEncodingProperties? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateUncompressed(pThis, format, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_MediaProperties.ImageEncodingPropertiesBridge.from(abi: value)
+        }
+
+        public func CreateBmp() throws -> UWP.ImageEncodingProperties? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateBmp(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_MediaProperties.ImageEncodingPropertiesBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics3: WindowsFoundation.IID = .init(
+        Data1: 0x48F4814D, Data2: 0xA2FF, Data3: 0x48DC, Data4: ( 0x8E,0xA0,0xE9,0x06,0x80,0x66,0x36,0x56 ) // 48F4814D-A2FF-48DC-8EA0-E90680663656
+    ) 
+
+    public class IImageEncodingPropertiesStatics3: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics3 }
+
+        public func CreateHeif() throws -> UWP.ImageEncodingProperties? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIImageEncodingPropertiesStatics3.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateHeif(pThis, &resultAbi))
+                }
+            }
+            return __IMPL_Windows_Media_MediaProperties.ImageEncodingPropertiesBridge.from(abi: result)
+        }
+
+    }
+
+}
 // MARK: - MediaEncodingProfile
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingprofile)
@@ -1252,6 +1684,835 @@ extension __ABI_Windows_Media_MediaProperties {
     }
 
 }
+// MARK: - MediaEncodingSubtypes
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes)
+public final class MediaEncodingSubtypes {
+    private static let _IMediaEncodingSubtypesStatics: __ABI_Windows_Media_MediaProperties.IMediaEncodingSubtypesStatics = try! RoGetActivationFactory("Windows.Media.MediaProperties.MediaEncodingSubtypes")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.aac)
+    public static var aac : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Aac() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.aacadts)
+    public static var aacAdts : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_AacAdts() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.ac3)
+    public static var ac3 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Ac3() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.amrnb)
+    public static var amrNb : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_AmrNb() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.amrwb)
+    public static var amrWb : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_AmrWb() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.argb32)
+    public static var argb32 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Argb32() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.asf)
+    public static var asf : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Asf() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.avi)
+    public static var avi : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Avi() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.bgra8)
+    public static var bgra8 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Bgra8() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.bmp)
+    public static var bmp : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Bmp() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.eac3)
+    public static var eac3 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Eac3() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.float)
+    public static var float : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Float() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.gif)
+    public static var gif : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Gif() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.h263)
+    public static var h263 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_H263() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.h264)
+    public static var h264 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_H264() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.h264es)
+    public static var h264Es : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_H264Es() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.hevc)
+    public static var hevc : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Hevc() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.hevces)
+    public static var hevcEs : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_HevcEs() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.iyuv)
+    public static var iyuv : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Iyuv() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.jpeg)
+    public static var jpeg : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Jpeg() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.jpegxr)
+    public static var jpegXr : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_JpegXr() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.mjpg)
+    public static var mjpg : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Mjpg() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.mp3)
+    public static var mp3 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Mp3() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.mpeg)
+    public static var mpeg : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Mpeg() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.mpeg1)
+    public static var mpeg1 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Mpeg1() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.mpeg2)
+    public static var mpeg2 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Mpeg2() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.mpeg4)
+    public static var mpeg4 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Mpeg4() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.nv12)
+    public static var nv12 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Nv12() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.pcm)
+    public static var pcm : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Pcm() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.png)
+    public static var png : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Png() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.rgb24)
+    public static var rgb24 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Rgb24() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.rgb32)
+    public static var rgb32 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Rgb32() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.tiff)
+    public static var tiff : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Tiff() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.wave)
+    public static var wave : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Wave() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.wma8)
+    public static var wma8 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Wma8() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.wma9)
+    public static var wma9 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Wma9() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.wmv3)
+    public static var wmv3 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Wmv3() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.wvc1)
+    public static var wvc1 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Wvc1() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.yuy2)
+    public static var yuy2 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Yuy2() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.yv12)
+    public static var yv12 : String {
+        get { try! _IMediaEncodingSubtypesStatics.get_Yv12() }
+    }
+
+    private static let _IMediaEncodingSubtypesStatics2: __ABI_Windows_Media_MediaProperties.IMediaEncodingSubtypesStatics2 = try! RoGetActivationFactory("Windows.Media.MediaProperties.MediaEncodingSubtypes")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.d16)
+    public static var d16 : String {
+        get { try! _IMediaEncodingSubtypesStatics2.get_D16() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.l16)
+    public static var l16 : String {
+        get { try! _IMediaEncodingSubtypesStatics2.get_L16() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.l8)
+    public static var l8 : String {
+        get { try! _IMediaEncodingSubtypesStatics2.get_L8() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.vp9)
+    public static var vp9 : String {
+        get { try! _IMediaEncodingSubtypesStatics2.get_Vp9() }
+    }
+
+    private static let _IMediaEncodingSubtypesStatics3: __ABI_Windows_Media_MediaProperties.IMediaEncodingSubtypesStatics3 = try! RoGetActivationFactory("Windows.Media.MediaProperties.MediaEncodingSubtypes")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.alac)
+    public static var alac : String {
+        get { try! _IMediaEncodingSubtypesStatics3.get_Alac() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.flac)
+    public static var flac : String {
+        get { try! _IMediaEncodingSubtypesStatics3.get_Flac() }
+    }
+
+    private static let _IMediaEncodingSubtypesStatics4: __ABI_Windows_Media_MediaProperties.IMediaEncodingSubtypesStatics4 = try! RoGetActivationFactory("Windows.Media.MediaProperties.MediaEncodingSubtypes")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.p010)
+    public static var p010 : String {
+        get { try! _IMediaEncodingSubtypesStatics4.get_P010() }
+    }
+
+    private static let _IMediaEncodingSubtypesStatics5: __ABI_Windows_Media_MediaProperties.IMediaEncodingSubtypesStatics5 = try! RoGetActivationFactory("Windows.Media.MediaProperties.MediaEncodingSubtypes")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediaencodingsubtypes.heif)
+    public static var heif : String {
+        get { try! _IMediaEncodingSubtypesStatics5.get_Heif() }
+    }
+
+}
+
+// MARK: - MediaEncodingSubtypes Internals
+
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_MediaProperties {
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics: WindowsFoundation.IID = .init(
+        Data1: 0x37B6580E, Data2: 0xA171, Data3: 0x4464, Data4: ( 0xBA,0x5A,0x53,0x18,0x9E,0x48,0xC1,0xC8 ) // 37B6580E-A171-4464-BA5A-53189E48C1C8
+    ) 
+
+    public class IMediaEncodingSubtypesStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics }
+
+        public func get_Aac() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Aac(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_AacAdts() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AacAdts(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Ac3() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Ac3(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_AmrNb() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AmrNb(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_AmrWb() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AmrWb(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Argb32() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Argb32(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Asf() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Asf(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Avi() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Avi(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Bgra8() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Bgra8(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Bmp() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Bmp(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Eac3() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Eac3(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Float() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Float(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Gif() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Gif(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_H263() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_H263(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_H264() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_H264(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_H264Es() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_H264Es(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Hevc() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Hevc(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_HevcEs() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HevcEs(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Iyuv() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Iyuv(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Jpeg() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Jpeg(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_JpegXr() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_JpegXr(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Mjpg() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Mjpg(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Mpeg() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Mpeg(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Mpeg1() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Mpeg1(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Mpeg2() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Mpeg2(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Mp3() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Mp3(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Mpeg4() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Mpeg4(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Nv12() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Nv12(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Pcm() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Pcm(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Png() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Png(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Rgb24() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Rgb24(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Rgb32() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Rgb32(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Tiff() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Tiff(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Wave() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Wave(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Wma8() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Wma8(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Wma9() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Wma9(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Wmv3() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Wmv3(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Wvc1() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Wvc1(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Yuy2() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Yuy2(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Yv12() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Yv12(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics2: WindowsFoundation.IID = .init(
+        Data1: 0x4B7CD23D, Data2: 0x42FF, Data3: 0x4D33, Data4: ( 0x85,0x31,0x06,0x26,0xBE,0xE4,0xB5,0x2D ) // 4B7CD23D-42FF-4D33-8531-0626BEE4B52D
+    ) 
+
+    public class IMediaEncodingSubtypesStatics2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics2 }
+
+        public func get_Vp9() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Vp9(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_L8() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_L8(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_L16() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_L16(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_D16() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_D16(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics3: WindowsFoundation.IID = .init(
+        Data1: 0xBA2414E4, Data2: 0x883D, Data3: 0x464E, Data4: ( 0xA4,0x4F,0x09,0x7D,0xA0,0x8E,0xF7,0xFF ) // BA2414E4-883D-464E-A44F-097DA08EF7FF
+    ) 
+
+    public class IMediaEncodingSubtypesStatics3: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics3 }
+
+        public func get_Alac() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Alac(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_Flac() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics3.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Flac(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics4: WindowsFoundation.IID = .init(
+        Data1: 0xDDECE58A, Data2: 0x3949, Data3: 0x4644, Data4: ( 0x8A,0x2C,0x59,0xEF,0x02,0xC6,0x42,0xFA ) // DDECE58A-3949-4644-8A2C-59EF02C642FA
+    ) 
+
+    public class IMediaEncodingSubtypesStatics4: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics4 }
+
+        public func get_P010() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics4.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_P010(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics5: WindowsFoundation.IID = .init(
+        Data1: 0x5AD4A007, Data2: 0xFFCE, Data3: 0x4760, Data4: ( 0x98,0x28,0x5D,0x0C,0x99,0x63,0x7E,0x6A ) // 5AD4A007-FFCE-4760-9828-5D0C99637E6A
+    ) 
+
+    public class IMediaEncodingSubtypesStatics5: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics5 }
+
+        public func get_Heif() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaEncodingSubtypesStatics5.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Heif(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+}
 // MARK: - MediaPropertySet
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mediapropertyset)
@@ -1445,6 +2706,92 @@ extension __ABI_Windows_Media_MediaProperties {
             var value: UINT32 = 0
             _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMediaRatio.self) { pThis in
                 try CHECKED(pThis.pointee.lpVtbl.pointee.get_Denominator(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - Mpeg2ProfileIds
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mpeg2profileids)
+public final class Mpeg2ProfileIds {
+    private static let _IMpeg2ProfileIdsStatics: __ABI_Windows_Media_MediaProperties.IMpeg2ProfileIdsStatics = try! RoGetActivationFactory("Windows.Media.MediaProperties.Mpeg2ProfileIds")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mpeg2profileids.high)
+    public static var high : Int32 {
+        get { try! _IMpeg2ProfileIdsStatics.get_High() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mpeg2profileids.main)
+    public static var main : Int32 {
+        get { try! _IMpeg2ProfileIdsStatics.get_Main() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mpeg2profileids.signalnoiseratioscalable)
+    public static var signalNoiseRatioScalable : Int32 {
+        get { try! _IMpeg2ProfileIdsStatics.get_SignalNoiseRatioScalable() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mpeg2profileids.simple)
+    public static var simple : Int32 {
+        get { try! _IMpeg2ProfileIdsStatics.get_Simple() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.mediaproperties.mpeg2profileids.spatiallyscalable)
+    public static var spatiallyScalable : Int32 {
+        get { try! _IMpeg2ProfileIdsStatics.get_SpatiallyScalable() }
+    }
+
+}
+
+// MARK: - Mpeg2ProfileIds Internals
+
+@_spi(WinRTInternal)
+extension __ABI_Windows_Media_MediaProperties {
+    private static let IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMpeg2ProfileIdsStatics: WindowsFoundation.IID = .init(
+        Data1: 0xA461FF85, Data2: 0xE57A, Data3: 0x4128, Data4: ( 0x9B,0x21,0xD5,0x33,0x1B,0x04,0x23,0x5C ) // A461FF85-E57A-4128-9B21-D5331B04235C
+    ) 
+
+    public class IMpeg2ProfileIdsStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CWindows_CMedia_CMediaProperties_CIMpeg2ProfileIdsStatics }
+
+        public func get_Simple() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMpeg2ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Simple(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_Main() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMpeg2ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Main(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_SignalNoiseRatioScalable() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMpeg2ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SignalNoiseRatioScalable(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_SpatiallyScalable() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMpeg2ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SpatiallyScalable(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_High() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CWindows_CMedia_CMediaProperties_CIMpeg2ProfileIdsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_High(pThis, &value))
             }
             return value
         }

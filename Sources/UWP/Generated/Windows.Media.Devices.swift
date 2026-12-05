@@ -58,6 +58,27 @@ extension UWP.AutoFocusRange {
 }
 extension UWP.AutoFocusRange: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - CameraStreamState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.devices.camerastreamstate)
+public typealias CameraStreamState = __x_ABI_CWindows_CMedia_CDevices_CCameraStreamState
+
+extension UWP.CameraStreamState {
+    public static var notStreaming : UWP.CameraStreamState {
+        __x_ABI_CWindows_CMedia_CDevices_CCameraStreamState_NotStreaming
+    }
+    public static var streaming : UWP.CameraStreamState {
+        __x_ABI_CWindows_CMedia_CDevices_CCameraStreamState_Streaming
+    }
+    public static var blockedForPrivacy : UWP.CameraStreamState {
+        __x_ABI_CWindows_CMedia_CDevices_CCameraStreamState_BlockedForPrivacy
+    }
+    public static var shutdown : UWP.CameraStreamState {
+        __x_ABI_CWindows_CMedia_CDevices_CCameraStreamState_Shutdown
+    }
+}
+extension UWP.CameraStreamState: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - CaptureSceneMode
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.devices.capturescenemode)
@@ -357,6 +378,21 @@ extension UWP.MediaCaptureOptimization {
     }
 }
 extension UWP.MediaCaptureOptimization: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - MediaCapturePauseBehavior
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/uwp/api/windows.media.devices.mediacapturepausebehavior)
+public typealias MediaCapturePauseBehavior = __x_ABI_CWindows_CMedia_CDevices_CMediaCapturePauseBehavior
+
+extension UWP.MediaCapturePauseBehavior {
+    public static var retainHardwareResources : UWP.MediaCapturePauseBehavior {
+        __x_ABI_CWindows_CMedia_CDevices_CMediaCapturePauseBehavior_RetainHardwareResources
+    }
+    public static var releaseHardwareResources : UWP.MediaCapturePauseBehavior {
+        __x_ABI_CWindows_CMedia_CDevices_CMediaCapturePauseBehavior_ReleaseHardwareResources
+    }
+}
+extension UWP.MediaCapturePauseBehavior: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
 // MARK: - OpticalImageStabilizationMode
 
