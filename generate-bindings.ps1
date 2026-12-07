@@ -55,6 +55,9 @@ function Restore-Nuget {
 
 function Get-WinMDInputs() {
     param(
+        # A null $Package turns the path below into ".packages\.\", which matches every winmd in the
+        # cache; the generator keeps the first definition it sees, so stale packages would win.
+        [Parameter(Mandatory = $true)]
         $Package
     )
     $Id = $Package.Id
@@ -102,19 +105,25 @@ function Invoke-SwiftWinRT() {
     }
 
     if ($Projections.Package) {
-        Get-WinMDInputs -Package $Package | ForEach-Object {
+        Get-WinMDInputs -Package $Projections.Package | ForEach-Object {
             $RspParams += "-input $($_.FullName)`n"
         }
     }
 
-    $Projections.Packages | ForEach-Object {
-        Get-WinMDInputs -Package $Package | ForEach-Object {
-            $RspParams += "-input $($_.FullName)`n"
+    # "packages" and "dependencies" are optional, and piping $null into ForEach-Object still runs
+    # its block once
+    if ($Projections.Packages) {
+        $Projections.Packages | ForEach-Object {
+            Get-WinMDInputs -Package $_ | ForEach-Object {
+                $RspParams += "-input $($_.FullName)`n"
+            }
         }
     }
-    $Projections.Dependencies | ForEach-Object {
-        Get-WinMDInputs -Package $Package | ForEach-Object {
-            $RspParams += "-input $($_.FullName)`n"
+    if ($Projections.Dependencies) {
+        $Projections.Dependencies | ForEach-Object {
+            Get-WinMDInputs -Package $_ | ForEach-Object {
+                $RspParams += "-input $($_.FullName)`n"
+            }
         }
     }
 
